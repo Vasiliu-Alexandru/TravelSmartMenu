@@ -1,4 +1,4 @@
-package com.example.travelsmartmenu
+package com.example.travelsmartmenu.ui.theme
 
 data class ScreenStrings(
     val headline: String,

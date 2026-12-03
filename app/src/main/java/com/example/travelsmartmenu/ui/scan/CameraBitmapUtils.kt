@@ -1,4 +1,4 @@
-package com.example.travelsmartmenu
+package com.example.travelsmartmenu.ui.scan
 
 import android.graphics.Bitmap
 import android.graphics.Matrix

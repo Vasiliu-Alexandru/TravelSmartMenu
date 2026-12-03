@@ -1,0 +1,578 @@
+{
+  "_note": "Hand-written starter content. Needs human review before release, especially allergens. Flavours 0..5. Allergens are what the dish USUALLY contains.",
+  "dishes": [
+    {
+      "zh": "宫保鸡丁", "aliases": ["宫爆鸡丁", "宫保鸡"], "en": "Kung Pao Chicken", "category": "POULTRY", "origin": "SC",
+      "overview": "Diced chicken stir-fried with dried chilies, Sichuan pepper, scallion and crisp peanuts in a glossy sauce that is lightly sweet and sour.",
+      "history": "Named after Ding Baozhen (19th century), a Guizhou-born official who served as governor of Sichuan; 'Gongbao' was his honorary title.",
+      "ingredients": ["chicken", "peanuts", "dried chilies", "Sichuan pepper", "scallion", "soy sauce", "vinegar", "sugar"],
+      "flavours": {"SPICY": 3, "NUMBING": 2, "SWEET": 2, "SOUR": 2, "SALTY": 2, "UMAMI": 3, "SMOKY": 1},
+      "allergens": ["PEANUTS", "SOY", "GLUTEN"], "diet": ["POULTRY"],
+      "variations": [
+        {"region": "SC", "local": "宫保鸡丁", "title": "Sichuan classic", "description": "Scallion chunks, crisp peanuts and a 'lychee-flavoured' sweet-sour sauce; clearly numbing.", "flavours": {"SPICY": 3, "NUMBING": 3, "SWEET": 2, "SOUR": 2, "UMAMI": 3}},
+        {"region": "GZ", "local": "宫保鸡", "title": "Guizhou style", "description": "Made with ciba chili paste (pounded soaked chilies), so it is redder and more fragrantly spicy, with less Sichuan pepper.", "flavours": {"SPICY": 4, "NUMBING": 1, "SWEET": 2, "SOUR": 2, "UMAMI": 3}},
+        {"region": "SD", "local": "宫保鸡丁", "title": "Shandong style", "description": "Leans on sweet bean sauce and is usually much milder, closer to a savoury-sweet stir-fry.", "flavours": {"SPICY": 1, "SWEET": 3, "SALTY": 3, "UMAMI": 3}}
+      ]
+    },
+    {
+      "zh": "麻婆豆腐", "aliases": [], "en": "Mapo Tofu", "category": "TOFU", "origin": "SC",
+      "overview": "Soft tofu simmered in a red, oily sauce of chili bean paste, fermented black beans and minced meat, finished with ground Sichuan pepper.",
+      "history": "Traditionally credited to a pockmarked ('ma') old woman ('po') who ran a restaurant in Chengdu in the late Qing dynasty.",
+      "ingredients": ["tofu", "minced beef or pork", "chili bean paste (doubanjiang)", "fermented black beans", "Sichuan pepper", "garlic shoots"],
+      "flavours": {"SPICY": 4, "NUMBING": 4, "SALTY": 3, "UMAMI": 3, "RICH": 3},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["BEEF"],
+      "variations": [
+        {"region": "SC", "local": "麻婆豆腐", "title": "Chengdu original", "description": "Minced beef, very numbing and oily-red; served bubbling hot.", "flavours": {"SPICY": 4, "NUMBING": 5, "SALTY": 3, "UMAMI": 3, "RICH": 4}, "diet": ["BEEF"]},
+        {"region": "GD", "local": "麻婆豆腐", "title": "Cantonese restaurant style", "description": "Usually pork mince, sweeter and much milder, with little Sichuan pepper.", "flavours": {"SPICY": 2, "NUMBING": 1, "SWEET": 1, "SALTY": 3, "UMAMI": 3, "RICH": 2}, "diet": ["PORK"]}
+      ]
+    },
+    {
+      "zh": "鱼香肉丝", "aliases": [], "en": "Yu-Shiang Shredded Pork", "category": "MEAT", "origin": "SC",
+      "overview": "Shredded pork with wood ear mushroom and bamboo shoots or carrot in a 'fish-fragrant' sauce of pickled chili, garlic, ginger, sugar and vinegar. Contains no fish.",
+      "history": "The 'fish-fragrant' seasoning comes from Sichuan, where the same flavourings were traditionally used to cook fish.",
+      "ingredients": ["pork", "wood ear mushroom", "bamboo shoots or carrot", "pickled chilies", "garlic", "ginger", "vinegar", "sugar"],
+      "flavours": {"SPICY": 2, "SWEET": 3, "SOUR": 3, "SALTY": 2, "PUNGENT": 3, "UMAMI": 2},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SC", "local": "鱼香肉丝", "title": "Sichuan original", "description": "Built on pickled chilies (paojiao), with a balanced sweet-sour-spicy sauce.", "flavours": {"SPICY": 3, "SWEET": 3, "SOUR": 3, "PUNGENT": 3}},
+        {"region": "BJ", "local": "鱼香肉丝", "title": "Northern restaurant style", "description": "Often with carrot and green pepper, sweeter and less spicy.", "flavours": {"SPICY": 1, "SWEET": 4, "SOUR": 2, "PUNGENT": 2}}
+      ]
+    },
+    {
+      "zh": "回锅肉", "aliases": ["连山回锅肉"], "en": "Twice-Cooked Pork", "category": "MEAT", "origin": "SC",
+      "overview": "Pork belly that is first boiled, then sliced thin and stir-fried with chili bean paste, sweet bean sauce and garlic shoots until the edges curl.",
+      "history": "A Sichuan home-cooking classic, traditionally made after pork had been boiled for ancestral offerings.",
+      "ingredients": ["pork belly", "chili bean paste", "sweet bean sauce", "fermented black beans", "garlic shoots or leeks"],
+      "flavours": {"SPICY": 3, "SALTY": 3, "RICH": 4, "UMAMI": 3, "SWEET": 1},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SC", "local": "回锅肉", "title": "Chengdu home style", "description": "Thin slices fried until they curl into 'lamp-dish' shapes, with garlic shoots.", "flavours": {"SPICY": 3, "SALTY": 3, "RICH": 4, "UMAMI": 3}},
+        {"region": "SC", "local": "连山回锅肉", "title": "Lianshan style (Guanghan)", "description": "Huge, very thin slices served with crusty guokui flatbread to soak up the oil.", "flavours": {"SPICY": 3, "SALTY": 3, "RICH": 5, "UMAMI": 3}}
+      ]
+    },
+    {
+      "zh": "水煮鱼", "aliases": ["水煮鱼片"], "en": "Fish Poached in Chili Oil", "category": "SEAFOOD", "origin": "CQ",
+      "overview": "Tender fish slices poached in broth and served under a thick layer of hot oil with dried chilies and Sichuan pepper, over bean sprouts. You eat the fish, not the oil.",
+      "history": "Became famous in Chongqing (Yubei district) in the 1980s and spread across China.",
+      "ingredients": ["grass carp or other white fish", "bean sprouts", "dried chilies", "Sichuan pepper", "chili bean paste"],
+      "flavours": {"SPICY": 5, "NUMBING": 4, "RICH": 4, "SALTY": 2, "UMAMI": 3},
+      "allergens": ["FISH", "SOY", "GLUTEN"], "diet": ["FISH"],
+      "variations": [
+        {"region": "CQ", "local": "水煮鱼", "title": "Chongqing style", "description": "A basin of red oil topped with fried chilies and peppercorns; very numbing.", "flavours": {"SPICY": 5, "NUMBING": 5, "RICH": 5, "UMAMI": 3}}
+      ]
+    },
+    {
+      "zh": "酸菜鱼", "aliases": ["老坛酸菜鱼"], "en": "Fish with Pickled Mustard Greens", "category": "SEAFOOD", "origin": "CQ",
+      "overview": "Fish slices in a sour, savoury broth of pickled mustard greens, with chili and Sichuan pepper. Sour first, spicy second.",
+      "history": "Associated with the Jiangjin area of Chongqing; one of the most popular restaurant dishes in modern China.",
+      "ingredients": ["white fish", "pickled mustard greens", "pickled chilies", "Sichuan pepper", "garlic"],
+      "flavours": {"SOUR": 4, "SPICY": 2, "SALTY": 2, "UMAMI": 3, "FERMENTED": 2},
+      "allergens": ["FISH"], "diet": ["FISH"],
+      "variations": [
+        {"region": "CQ", "local": "酸菜鱼", "title": "Chongqing style", "description": "Clear-ish sour broth with dried chilies and peppercorns sizzled on top.", "flavours": {"SOUR": 4, "SPICY": 3, "NUMBING": 2, "UMAMI": 3}},
+        {"region": "SC", "local": "金汤酸菜鱼", "title": "'Golden soup' chain-restaurant style", "description": "Yellow broth coloured with pickled yellow chilies or pumpkin: sour and milder.", "flavours": {"SOUR": 4, "SPICY": 1, "UMAMI": 3}}
+      ]
+    },
+    {
+      "zh": "红烧肉", "aliases": ["毛氏红烧肉", "本帮红烧肉"], "en": "Red-Braised Pork Belly", "category": "MEAT", "origin": null,
+      "overview": "Cubes of pork belly slowly braised with soy sauce, rock sugar and rice wine until soft and glossy. Found all over China, made very differently by region.",
+      "history": null,
+      "ingredients": ["pork belly", "soy sauce", "rock sugar", "Shaoxing rice wine", "ginger", "star anise"],
+      "flavours": {"SWEET": 3, "SALTY": 3, "UMAMI": 3, "RICH": 5},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK", "ALCOHOL"],
+      "variations": [
+        {"region": "SH", "local": "本帮红烧肉", "title": "Shanghai (Benbang)", "description": "Dark, sticky and clearly sweet, with plenty of soy sauce and sugar.", "flavours": {"SWEET": 4, "SALTY": 3, "UMAMI": 3, "RICH": 5}},
+        {"region": "HN", "local": "毛氏红烧肉", "title": "Hunan (Mao family style)", "description": "Coloured with caramelised sugar instead of soy sauce, with dried chilies and spices; less sweet, a little spicy.", "flavours": {"SWEET": 2, "SPICY": 2, "SALTY": 3, "RICH": 5}, "allergens": []}
+      ]
+    },
+    {
+      "zh": "东坡肉", "aliases": [], "en": "Dongpo Pork", "category": "MEAT", "origin": "ZJ",
+      "overview": "Large squares of pork belly braised for hours in Shaoxing wine and soy sauce until they wobble; very rich and sweet-savoury.",
+      "history": "Named after the Song-dynasty poet Su Dongpo, linked to his time as an official in Hangzhou.",
+      "ingredients": ["pork belly", "Shaoxing rice wine", "soy sauce", "rock sugar", "scallion", "ginger"],
+      "flavours": {"SWEET": 3, "SALTY": 3, "RICH": 5, "UMAMI": 3},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK", "ALCOHOL"],
+      "variations": []
+    },
+    {
+      "zh": "糖醋排骨", "aliases": ["糖醋小排"], "en": "Sweet and Sour Spare Ribs", "category": "MEAT", "origin": "SH",
+      "overview": "Short pork ribs fried and glazed in a dark, sticky sauce of sugar and black vinegar.",
+      "history": null,
+      "ingredients": ["pork spare ribs", "sugar", "black vinegar", "soy sauce", "sesame seeds"],
+      "flavours": {"SWEET": 4, "SOUR": 3, "SALTY": 2, "RICH": 3},
+      "allergens": ["SOY", "GLUTEN", "SESAME"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SH", "local": "糖醋小排", "title": "Shanghai / Jiangnan", "description": "Dark and glossy, often served at room temperature as a starter.", "flavours": {"SWEET": 5, "SOUR": 3, "SALTY": 2, "RICH": 3}},
+        {"region": "SC", "local": "糖醋排骨", "title": "Sichuan home style", "description": "Lighter colour, more vinegar, often sprinkled with sesame and served cold.", "flavours": {"SWEET": 3, "SOUR": 4, "SALTY": 2, "RICH": 2}}
+      ]
+    },
+    {
+      "zh": "锅包肉", "aliases": ["锅爆肉"], "en": "Guobao Rou (Crispy Sweet and Sour Pork)", "category": "MEAT", "origin": "HL",
+      "overview": "Thin slices of pork in potato-starch batter, double-fried until very crisp, then tossed in a sweet-sour sauce.",
+      "history": "Created in Harbin in the early 20th century to suit the taste of Russian visitors.",
+      "ingredients": ["pork tenderloin", "potato starch", "sugar", "vinegar", "ginger", "carrot", "coriander"],
+      "flavours": {"SWEET": 4, "SOUR": 4, "RICH": 3},
+      "allergens": [], "diet": ["PORK"],
+      "variations": [
+        {"region": "HL", "local": "锅包肉", "title": "Harbin original", "description": "Pale golden, with a clear vinegar-and-sugar sauce and slivers of ginger and carrot.", "flavours": {"SWEET": 4, "SOUR": 4, "RICH": 3}},
+        {"region": "LN", "local": "锅包肉", "title": "Liaoning style", "description": "Often made with ketchup, so it is reddish and sweeter.", "flavours": {"SWEET": 5, "SOUR": 3, "RICH": 3}}
+      ]
+    },
+    {
+      "zh": "北京烤鸭", "aliases": ["烤鸭", "北京片皮鸭", "片皮鸭"], "en": "Peking Roast Duck", "category": "POULTRY", "origin": "BJ",
+      "overview": "Duck roasted until the skin is lacquered and crisp, carved at the table and wrapped in thin pancakes with scallion, cucumber and sweet bean sauce.",
+      "history": "Developed in imperial kitchens; restaurants like Bianyifang (closed oven) and Quanjude (hung oven) made it famous in Beijing.",
+      "ingredients": ["duck", "thin wheat pancakes", "scallion", "cucumber", "sweet bean sauce"],
+      "flavours": {"SWEET": 2, "SALTY": 2, "RICH": 4, "UMAMI": 4, "SMOKY": 2},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["POULTRY"],
+      "variations": [
+        {"region": "BJ", "local": "挂炉烤鸭", "title": "Hung-oven style", "description": "Roasted hanging over fruit-wood fire: crisp skin with a light smoky note.", "flavours": {"SWEET": 2, "SALTY": 2, "RICH": 4, "UMAMI": 4, "SMOKY": 3}},
+        {"region": "BJ", "local": "焖炉烤鸭", "title": "Closed-oven style", "description": "Roasted in a sealed oven without open flame: juicier meat, no smoky taste.", "flavours": {"SWEET": 2, "SALTY": 2, "RICH": 4, "UMAMI": 4}}
+      ]
+    },
+    {
+      "zh": "小笼包", "aliases": ["小笼包子", "小笼", "南翔小笼包", "灌汤包"], "en": "Xiaolongbao (Soup Dumplings)", "category": "DUMPLINGS", "origin": "SH",
+      "overview": "Small steamed dumplings filled with pork and hot jellied broth that melts during steaming. Bite a hole, sip the soup, then eat with vinegar and ginger.",
+      "history": "Traced to Nanxiang, a town near Shanghai, in the 19th century.",
+      "ingredients": ["wheat wrapper", "pork", "pork-skin aspic", "ginger", "black vinegar for dipping"],
+      "flavours": {"SALTY": 2, "UMAMI": 4, "SWEET": 1, "RICH": 3},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SH", "local": "南翔小笼包", "title": "Shanghai (Nanxiang)", "description": "Thin, pleated skin, savoury pork filling; crab-roe versions are common.", "flavours": {"SALTY": 2, "UMAMI": 4, "RICH": 3}},
+        {"region": "JS", "local": "无锡小笼包", "title": "Wuxi style", "description": "Noticeably sweet filling, typical of Wuxi cooking.", "flavours": {"SWEET": 3, "SALTY": 2, "UMAMI": 3, "RICH": 3}},
+        {"region": "HA", "local": "开封灌汤包", "title": "Kaifeng soup buns (Henan)", "description": "Larger buns with very thin skin and lots of soup.", "flavours": {"SALTY": 2, "UMAMI": 4, "RICH": 3}}
+      ]
+    },
+    {
+      "zh": "饺子", "aliases": ["水饺"], "en": "Jiaozi (Dumplings)", "category": "DUMPLINGS", "origin": null,
+      "overview": "Crescent-shaped wheat dumplings, usually boiled, with fillings such as pork and cabbage, chives and egg, or lamb. Eaten with vinegar, garlic and chili oil.",
+      "history": "Eaten in northern China for many centuries; the essential food of the Chinese New Year in the north.",
+      "ingredients": ["wheat wrapper", "pork (most common)", "cabbage or chives", "ginger", "scallion"],
+      "flavours": {"SALTY": 2, "UMAMI": 3, "RICH": 2},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"],
+      "variations": [
+        {"region": "LN", "local": "酸菜饺子", "title": "Northeastern", "description": "Pork and sauerkraut filling, sour and hearty.", "flavours": {"SOUR": 3, "SALTY": 2, "UMAMI": 3, "RICH": 3}},
+        {"region": "SD", "local": "鲅鱼饺子", "title": "Shandong coast", "description": "Spanish mackerel filling, light and fresh.", "flavours": {"SALTY": 2, "UMAMI": 4}, "allergens": ["GLUTEN", "FISH"], "diet": ["FISH"]},
+        {"region": "BJ", "local": "猪肉大葱饺子", "title": "Beijing", "description": "Pork and scallion, dipped in vinegar with raw garlic.", "flavours": {"SALTY": 2, "UMAMI": 3, "PUNGENT": 2, "RICH": 2}}
+      ]
+    },
+    {
+      "zh": "馄饨", "aliases": ["云吞", "抄手", "扁食", "红油抄手"], "en": "Wontons", "category": "DUMPLINGS", "origin": null,
+      "overview": "Thin-skinned dumplings, usually served in broth. Each region has its own name and style.",
+      "history": null,
+      "ingredients": ["thin wheat wrapper", "pork", "broth"],
+      "flavours": {"SALTY": 2, "UMAMI": 3},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SC", "local": "红油抄手", "title": "Sichuan chaoshou", "description": "Served in chili oil with a little sugar and garlic rather than in broth.", "flavours": {"SPICY": 4, "NUMBING": 1, "SWEET": 1, "SALTY": 2, "UMAMI": 3, "RICH": 3}, "allergens": ["GLUTEN", "SOY", "SESAME"]},
+        {"region": "GD", "local": "鲜虾云吞", "title": "Cantonese wonton", "description": "Shrimp and pork, in light broth, often with thin egg noodles.", "flavours": {"SALTY": 2, "UMAMI": 4}, "allergens": ["GLUTEN", "EGGS", "CRUSTACEANS"], "diet": ["PORK", "SEAFOOD"]},
+        {"region": "FJ", "local": "沙县扁食", "title": "Fujian bianshi", "description": "Tiny, very thin wontons; often eaten with peanut-sauce noodles.", "flavours": {"SALTY": 2, "UMAMI": 3}, "allergens": ["GLUTEN", "SOY", "PEANUTS"]},
+        {"region": "SH", "local": "荠菜大馄饨", "title": "Shanghai large wontons", "description": "Big wontons filled with pork and shepherd's purse greens.", "flavours": {"SALTY": 2, "UMAMI": 3}}
+      ]
+    },
+    {
+      "zh": "担担面", "aliases": ["担担面条"], "en": "Dan Dan Noodles", "category": "NOODLES", "origin": "SC",
+      "overview": "A small bowl of thin noodles with crispy minced pork, preserved mustard greens, chili oil and Sichuan pepper; toss before eating.",
+      "history": "Sold by street vendors in Zigong and Chengdu who carried their kitchen on a shoulder pole ('dan').",
+      "ingredients": ["wheat noodles", "minced pork", "preserved mustard greens (yacai)", "chili oil", "Sichuan pepper", "sesame paste or peanuts"],
+      "flavours": {"SPICY": 3, "NUMBING": 3, "SALTY": 3, "UMAMI": 3, "RICH": 3},
+      "allergens": ["GLUTEN", "SOY", "SESAME", "PEANUTS"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SC", "local": "担担面", "title": "Chengdu style", "description": "Almost no soup: a small, intense bowl.", "flavours": {"SPICY": 3, "NUMBING": 3, "SALTY": 3, "UMAMI": 3, "RICH": 3}}
+      ]
+    },
+    {
+      "zh": "兰州牛肉面", "aliases": ["兰州拉面", "牛肉拉面", "兰州牛肉拉面"], "en": "Lanzhou Beef Noodle Soup", "category": "NOODLES", "origin": "GS",
+      "overview": "Hand-pulled noodles in a clear beef broth with slices of beef, white radish, chili oil and fresh coriander. Halal; you choose the noodle thickness.",
+      "history": "A Hui Muslim speciality of Lanzhou, described by the saying 'clear soup, white radish, red chili oil, green herbs'.",
+      "ingredients": ["hand-pulled wheat noodles", "beef broth", "beef", "white radish", "chili oil", "coriander", "garlic shoots"],
+      "flavours": {"SPICY": 2, "SALTY": 2, "UMAMI": 4, "PUNGENT": 1},
+      "allergens": ["GLUTEN"], "diet": ["BEEF"],
+      "variations": [
+        {"region": "GS", "local": "兰州牛肉面", "title": "Lanzhou original", "description": "Ask for noodle thickness from 'maoxi' (hair-thin) to 'dakuan' (wide belt).", "flavours": {"SPICY": 2, "SALTY": 2, "UMAMI": 4}}
+      ]
+    },
+    {
+      "zh": "热干面", "aliases": ["武汉热干面"], "en": "Wuhan Hot Dry Noodles", "category": "NOODLES", "origin": "HB",
+      "overview": "Springy alkaline noodles tossed in thick sesame paste with pickled radish, scallion and a little chili. A Wuhan breakfast.",
+      "history": "A Wuhan street breakfast since the early 20th century.",
+      "ingredients": ["alkaline wheat noodles", "sesame paste", "pickled radish", "scallion", "soy sauce", "chili oil"],
+      "flavours": {"SALTY": 3, "RICH": 4, "UMAMI": 3, "SPICY": 1},
+      "allergens": ["GLUTEN", "SESAME", "SOY"], "diet": [],
+      "variations": []
+    },
+    {
+      "zh": "炸酱面", "aliases": ["老北京炸酱面"], "en": "Zhajiang Noodles", "category": "NOODLES", "origin": "BJ",
+      "overview": "Thick wheat noodles topped with a salty fried soybean-paste and pork sauce and plenty of fresh vegetable shreds such as cucumber.",
+      "history": null,
+      "ingredients": ["wheat noodles", "yellow soybean paste", "sweet bean sauce", "minced pork", "cucumber", "bean sprouts"],
+      "flavours": {"SALTY": 4, "UMAMI": 3, "RICH": 2},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"],
+      "variations": []
+    },
+    {
+      "zh": "过桥米线", "aliases": ["云南过桥米线"], "en": "Crossing-the-Bridge Rice Noodles", "category": "NOODLES", "origin": "YN",
+      "overview": "A bowl of extremely hot chicken broth sealed with a layer of oil, into which you add raw meat slices, quail egg, vegetables and rice noodles yourself.",
+      "history": "From Mengzi, Yunnan; legend says a wife kept her scholar husband's soup hot with oil as she crossed a bridge to bring him lunch.",
+      "ingredients": ["rice noodles", "chicken broth", "thin slices of pork, chicken or fish", "quail egg", "vegetables"],
+      "flavours": {"SALTY": 2, "UMAMI": 4, "RICH": 3},
+      "allergens": ["EGGS"], "diet": ["POULTRY", "PORK"],
+      "variations": []
+    },
+    {
+      "zh": "螺蛳粉", "aliases": ["柳州螺蛳粉"], "en": "Luosifen (River Snail Rice Noodles)", "category": "NOODLES", "origin": "GX",
+      "overview": "Rice noodles in a spicy broth made from river snails, topped with pungent fermented bamboo shoots, peanuts and fried tofu skin. Famous for its strong smell.",
+      "history": "A Liuzhou street food from the late 20th century, now sold as instant packs all over China.",
+      "ingredients": ["rice noodles", "river snail and pork bone broth", "fermented bamboo shoots", "peanuts", "fried tofu skin", "chili oil"],
+      "flavours": {"SPICY": 4, "SOUR": 3, "FERMENTED": 5, "RICH": 3, "UMAMI": 3},
+      "allergens": ["MOLLUSCS", "PEANUTS", "SOY"], "diet": ["SEAFOOD", "PORK"],
+      "variations": []
+    },
+    {
+      "zh": "桂林米粉", "aliases": [], "en": "Guilin Rice Noodles", "category": "NOODLES", "origin": "GX",
+      "overview": "Round rice noodles with slices of braised meat, crunchy peanuts and pickled beans, moistened with a spiced brine; add chili and broth to taste.",
+      "history": null,
+      "ingredients": ["rice noodles", "spiced brine (lushui)", "braised beef or pork", "peanuts", "pickled beans", "scallion"],
+      "flavours": {"SALTY": 3, "UMAMI": 3, "SPICY": 1, "SOUR": 1},
+      "allergens": ["PEANUTS", "SOY"], "diet": ["BEEF", "PORK"],
+      "variations": []
+    },
+    {
+      "zh": "肠粉", "aliases": ["布拉肠", "拉肠", "布拉肠粉"], "en": "Cheung Fun (Rice Noodle Rolls)", "category": "NOODLES", "origin": "GD",
+      "overview": "Silky sheets of steamed rice batter rolled around fillings such as shrimp, beef or egg, served with sweet soy sauce.",
+      "history": null,
+      "ingredients": ["rice batter", "shrimp, beef, pork or egg", "sweet soy sauce"],
+      "flavours": {"SALTY": 2, "SWEET": 1, "UMAMI": 3},
+      "allergens": ["SOY"], "diet": ["PORK", "SEAFOOD"],
+      "variations": [
+        {"region": "GD", "local": "布拉肠", "title": "Guangzhou 'cloth-pulled' style", "description": "Steamed on a cloth: very thin, smooth sheets with simple fillings.", "flavours": {"SALTY": 2, "SWEET": 1, "UMAMI": 3}},
+        {"region": "GD", "local": "潮汕肠粉", "title": "Chaoshan style", "description": "Thicker, with many fillings in one roll and a richer, often peanut-based sauce.", "flavours": {"SALTY": 3, "UMAMI": 3, "RICH": 2}, "allergens": ["SOY", "PEANUTS"]}
+      ]
+    },
+    {
+      "zh": "白切鸡", "aliases": ["白斩鸡", "文昌鸡"], "en": "White-Cut Chicken", "category": "POULTRY", "origin": "GD",
+      "overview": "Whole chicken gently poached, chilled and chopped, so the meat stays silky; dipped in ginger-scallion oil. All about the quality of the chicken.",
+      "history": null,
+      "ingredients": ["chicken", "ginger", "scallion", "oil", "soy sauce"],
+      "flavours": {"UMAMI": 3, "SALTY": 1, "PUNGENT": 2},
+      "allergens": ["SOY"], "diet": ["POULTRY"],
+      "variations": [
+        {"region": "GD", "local": "白切鸡", "title": "Cantonese", "description": "Served slightly pink at the bone with ginger-scallion oil.", "flavours": {"UMAMI": 3, "SALTY": 1, "PUNGENT": 2}},
+        {"region": "HI", "local": "文昌鸡", "title": "Hainan Wenchang chicken", "description": "Made with Wenchang chickens and served with a dip of calamansi lime, chili and garlic; ancestor of 'Hainanese chicken rice'.", "flavours": {"UMAMI": 3, "SOUR": 2, "SPICY": 1, "PUNGENT": 2}}
+      ]
+    },
+    {
+      "zh": "叉烧", "aliases": ["叉烧肉", "蜜汁叉烧"], "en": "Char Siu (Cantonese Barbecued Pork)", "category": "MEAT", "origin": "GD",
+      "overview": "Strips of pork marinated in a sweet, savoury sauce and roasted with a honey glaze until caramelised at the edges.",
+      "history": null,
+      "ingredients": ["pork shoulder or belly", "honey or maltose", "soy sauce", "hoisin or char siu sauce", "five-spice"],
+      "flavours": {"SWEET": 4, "SALTY": 2, "UMAMI": 3, "SMOKY": 2, "RICH": 3},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"],
+      "variations": []
+    },
+    {
+      "zh": "煲仔饭", "aliases": ["腊味煲仔饭"], "en": "Claypot Rice", "category": "RICE", "origin": "GD",
+      "overview": "Rice cooked in a clay pot with toppings such as Chinese sausage and cured pork, drizzled with sweet soy; the crispy rice crust at the bottom is the best part.",
+      "history": null,
+      "ingredients": ["rice", "Chinese sausage", "cured pork", "sweet soy sauce", "greens"],
+      "flavours": {"SALTY": 3, "SWEET": 2, "UMAMI": 3, "SMOKY": 2, "RICH": 3},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"],
+      "variations": []
+    },
+    {
+      "zh": "皮蛋瘦肉粥", "aliases": [], "en": "Century Egg and Pork Congee", "category": "RICE", "origin": "GD",
+      "overview": "Smooth rice porridge cooked with lean pork and preserved 'century' egg; a classic breakfast, often with fried dough sticks.",
+      "history": null,
+      "ingredients": ["rice", "lean pork", "century egg", "ginger", "scallion"],
+      "flavours": {"SALTY": 2, "UMAMI": 3, "FERMENTED": 1},
+      "allergens": ["EGGS"], "diet": ["PORK"],
+      "variations": [
+        {"region": "GD", "local": "皮蛋瘦肉粥", "title": "Cantonese", "description": "Rice cooked until it almost dissolves: silky and smooth.", "flavours": {"SALTY": 2, "UMAMI": 3}},
+        {"region": "GD", "local": "潮汕砂锅粥", "title": "Chaoshan claypot congee", "description": "Grains stay whole; usually cooked with seafood such as shrimp and crab.", "flavours": {"SALTY": 2, "UMAMI": 4}, "allergens": ["CRUSTACEANS"], "diet": ["SEAFOOD"]}
+      ]
+    },
+    {
+      "zh": "火锅", "aliases": ["重庆火锅", "四川火锅", "涮羊肉", "老北京涮羊肉", "牛肉火锅", "潮汕牛肉火锅", "鸳鸯锅", "菌汤火锅"], "en": "Hotpot", "category": "HOTPOT", "origin": "CQ",
+      "overview": "A pot of simmering broth at the table in which you cook raw meat, offal, tofu and vegetables yourself, then dip them in sauce. The broth decides everything.",
+      "history": null,
+      "ingredients": ["broth", "thinly sliced meat", "offal (tripe etc.)", "tofu", "vegetables", "dipping sauce"],
+      "flavours": {"SPICY": 4, "NUMBING": 3, "RICH": 4, "UMAMI": 3, "SALTY": 2},
+      "allergens": ["SOY", "SESAME", "GLUTEN"], "diet": ["BEEF", "OFFAL"],
+      "variations": [
+        {"region": "CQ", "local": "重庆火锅", "title": "Chongqing", "description": "Beef-tallow broth thick with chilies and Sichuan pepper; tripe and duck intestines are classics. Ask for 'yuanyang' (half spicy, half mild).", "flavours": {"SPICY": 5, "NUMBING": 5, "RICH": 5, "UMAMI": 3}, "diet": ["BEEF", "OFFAL"]},
+        {"region": "SC", "local": "四川火锅", "title": "Chengdu", "description": "Usually vegetable-oil based, a bit lighter than Chongqing, with sesame-oil and garlic dips.", "flavours": {"SPICY": 4, "NUMBING": 4, "RICH": 4, "UMAMI": 3}},
+        {"region": "BJ", "local": "老北京涮羊肉", "title": "Beijing copper-pot lamb", "description": "Clear, mild broth in a charcoal copper pot; thin lamb slices dipped in sesame sauce.", "flavours": {"UMAMI": 3, "SALTY": 2, "RICH": 2}, "allergens": ["SESAME", "SOY", "GLUTEN"], "diet": ["LAMB"]},
+        {"region": "GD", "local": "潮汕牛肉火锅", "title": "Chaoshan beef hotpot", "description": "Light beef broth; each cut of freshly sliced beef cooked for seconds, dipped in shacha sauce.", "flavours": {"UMAMI": 4, "SALTY": 2}, "allergens": ["SOY", "PEANUTS", "CRUSTACEANS", "FISH"], "diet": ["BEEF"]},
+        {"region": "YN", "local": "菌汤火锅", "title": "Yunnan wild mushroom hotpot", "description": "Chicken broth with wild mushrooms; staff time the cooking because some mushrooms must be fully cooked.", "flavours": {"UMAMI": 5, "SALTY": 2}, "allergens": [], "diet": ["POULTRY"]}
+      ]
+    },
+    {
+      "zh": "羊肉串", "aliases": ["烤羊肉串", "新疆羊肉串"], "en": "Lamb Skewers", "category": "BBQ", "origin": "XJ",
+      "overview": "Chunks of lamb with fat grilled over charcoal and seasoned with cumin, chili flakes and salt.",
+      "history": "Spread from Xinjiang's Uyghur street food to night markets all over China.",
+      "ingredients": ["lamb", "lamb fat", "cumin", "chili flakes", "salt"],
+      "flavours": {"SPICY": 2, "PUNGENT": 4, "SMOKY": 4, "RICH": 3, "SALTY": 3},
+      "allergens": [], "diet": ["LAMB"],
+      "variations": [
+        {"region": "XJ", "local": "红柳烤肉", "title": "Xinjiang", "description": "Big chunks on long skewers (sometimes red-willow branches), mostly cumin and salt.", "flavours": {"SPICY": 1, "PUNGENT": 4, "SMOKY": 4, "RICH": 4, "SALTY": 3}},
+        {"region": "LN", "local": "东北烧烤", "title": "Northeastern barbecue", "description": "Small skewers, more chili and sesame, eaten in bulk with beer.", "flavours": {"SPICY": 3, "PUNGENT": 3, "SMOKY": 4, "RICH": 3, "SALTY": 3}, "allergens": ["SESAME"]}
+      ]
+    },
+    {
+      "zh": "大盘鸡", "aliases": ["新疆大盘鸡"], "en": "Big Plate Chicken", "category": "POULTRY", "origin": "XJ",
+      "overview": "A large platter of chicken pieces stewed with potatoes, peppers, chilies and Sichuan pepper; wide hand-pulled noodles are added at the end to soak up the sauce.",
+      "history": "Created in Shawan, Xinjiang, in the 1980s, reportedly by cooks from Sichuan.",
+      "ingredients": ["chicken", "potatoes", "green peppers", "dried chilies", "Sichuan pepper", "wide noodles"],
+      "flavours": {"SPICY": 3, "NUMBING": 1, "SALTY": 3, "UMAMI": 3, "RICH": 3},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["POULTRY"],
+      "variations": []
+    },
+    {
+      "zh": "肉夹馍", "aliases": ["腊汁肉夹馍", "白吉馍"], "en": "Roujiamo (Chinese Meat Bun)", "category": "BREAD", "origin": "SN",
+      "overview": "A crusty flatbread stuffed with finely chopped meat that has been braised for hours in a spiced broth.",
+      "history": null,
+      "ingredients": ["baijimo flatbread", "braised pork (or beef/lamb in Muslim areas)", "spiced braising liquid", "green pepper"],
+      "flavours": {"SALTY": 3, "UMAMI": 4, "RICH": 3},
+      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"],
+      "variations": [
+        {"region": "SN", "local": "腊汁肉夹馍", "title": "Xi'an pork", "description": "Pork braised in a spiced master stock, chopped with some of its juices.", "flavours": {"SALTY": 3, "UMAMI": 4, "RICH": 4}},
+        {"region": "SN", "local": "牛肉夹馍", "title": "Xi'an Muslim Quarter", "description": "Halal beef or lamb version, sometimes with cumin and peppers.", "flavours": {"SALTY": 3, "UMAMI": 4, "RICH": 3, "PUNGENT": 2}, "diet": ["BEEF"]}
+      ]
+    },
+    {
+      "zh": "凉皮", "aliases": ["面皮", "米皮", "秦镇米皮", "汉中面皮"], "en": "Liangpi (Cold Skin Noodles)", "category": "NOODLES", "origin": "SN",
+      "overview": "Slippery, wide noodles served cold with chili oil, black vinegar, garlic water, cucumber and spongy gluten pieces. A summer favourite.",
+      "history": null,
+      "ingredients": ["wheat-starch or rice sheets", "chili oil", "black vinegar", "garlic", "cucumber", "wheat gluten"],
+      "flavours": {"SPICY": 3, "SOUR": 3, "PUNGENT": 2, "SALTY": 2},
+      "allergens": ["GLUTEN", "SOY"], "diet": [],
+      "variations": [
+        {"region": "SN", "local": "秦镇米皮", "title": "Qinzhen rice sheets", "description": "Made from rice instead of wheat starch; chewier and very spicy.", "flavours": {"SPICY": 4, "SOUR": 2, "PUNGENT": 2}},
+        {"region": "SN", "local": "麻酱凉皮", "title": "Xi'an sesame style", "description": "Dressed with sesame paste: creamier and milder.", "flavours": {"SPICY": 2, "SOUR": 2, "RICH": 3}, "allergens": ["GLUTEN", "SOY", "SESAME"]}
+      ]
+    },
+    {
+      "zh": "煎饼果子", "aliases": ["天津煎饼果子"], "en": "Jianbing Guozi (Breakfast Crepe)", "category": "BREAD", "origin": "TJ",
+      "overview": "A thin crepe cooked on a griddle with egg, brushed with sweet bean sauce and chili, scattered with scallion and coriander and folded around a crisp fried dough.",
+      "history": null,
+      "ingredients": ["mung-bean and wheat batter", "egg", "fried dough (youtiao or crisp sheet)", "sweet bean sauce", "scallion", "coriander"],
+      "flavours": {"SALTY": 2, "SWEET": 1, "UMAMI": 2, "RICH": 2},
+      "allergens": ["GLUTEN", "EGGS", "SOY"], "diet": [],
+      "variations": [
+        {"region": "TJ", "local": "煎饼果子", "title": "Tianjin original", "description": "Mung-bean batter; purists insist on only fried dough inside, no lettuce or ham.", "flavours": {"SALTY": 2, "SWEET": 1, "UMAMI": 2, "RICH": 2}},
+        {"region": "SD", "local": "山东煎饼", "title": "Shandong jianbing", "description": "A very thin, dry pancake of millet or corn, rolled around scallion and sauce.", "flavours": {"SALTY": 2, "PUNGENT": 2}}
+      ]
+    },
+    {
+      "zh": "豆腐脑", "aliases": ["豆花", "豆腐花"], "en": "Tofu Pudding", "category": "TOFU", "origin": null,
+      "overview": "Very soft, freshly set tofu served warm. Whether it is savoury, sweet or spicy is one of China's great food debates.",
+      "history": null,
+      "ingredients": ["fresh soft tofu", "toppings depend on region"],
+      "flavours": {"SALTY": 2, "UMAMI": 2},
+      "allergens": ["SOY"], "diet": [],
+      "variations": [
+        {"region": "BJ", "local": "豆腐脑", "title": "Northern savoury", "description": "Topped with a thick, salty gravy with mushrooms and egg.", "flavours": {"SALTY": 3, "UMAMI": 3}, "allergens": ["SOY", "EGGS", "GLUTEN"]},
+        {"region": "GD", "local": "豆腐花", "title": "Southern sweet", "description": "Served with ginger syrup or brown sugar.", "flavours": {"SWEET": 4, "PUNGENT": 1}},
+        {"region": "SC", "local": "豆花", "title": "Sichuan spicy", "description": "With chili oil, Sichuan pepper, peanuts and preserved vegetables.", "flavours": {"SPICY": 3, "NUMBING": 2, "SALTY": 2, "UMAMI": 2}, "allergens": ["SOY", "PEANUTS"]}
+      ]
+    },
+    {
+      "zh": "粽子", "aliases": ["肉粽", "嘉兴粽子"], "en": "Zongzi (Sticky Rice in Leaves)", "category": "RICE", "origin": null,
+      "overview": "Glutinous rice with a filling, wrapped in bamboo or reed leaves and boiled. Eaten especially at the Dragon Boat Festival; sweet in the north, savoury in the south.",
+      "history": "Associated with the poet Qu Yuan, commemorated at the Dragon Boat Festival.",
+      "ingredients": ["glutinous rice", "bamboo leaves", "filling depends on region"],
+      "flavours": {"SWEET": 2, "SALTY": 2},
+      "allergens": ["SOY"], "diet": ["PORK"],
+      "variations": [
+        {"region": "BJ", "local": "红枣粽子", "title": "Northern sweet", "description": "Plain sticky rice with red dates or red bean paste, dipped in sugar.", "flavours": {"SWEET": 4}, "allergens": [], "diet": []},
+        {"region": "ZJ", "local": "嘉兴肉粽", "title": "Jiaxing pork zongzi", "description": "Rice marinated in soy sauce around a piece of fatty pork.", "flavours": {"SALTY": 3, "UMAMI": 3, "RICH": 3}, "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"]},
+        {"region": "GD", "local": "咸肉粽", "title": "Cantonese savoury", "description": "Salted egg yolk, mung beans and pork belly.", "flavours": {"SALTY": 3, "UMAMI": 3, "RICH": 3}, "allergens": ["EGGS", "SOY"], "diet": ["PORK"]}
+      ]
+    },
+    {
+      "zh": "汤圆", "aliases": ["元宵", "宁波汤圆", "黑芝麻汤圆"], "en": "Tangyuan (Sweet Rice Balls)", "category": "DESSERT", "origin": null,
+      "overview": "Chewy glutinous rice balls served in hot water or syrup, usually filled with black sesame, peanut or red bean paste. Eaten at the Lantern Festival.",
+      "history": null,
+      "ingredients": ["glutinous rice flour", "black sesame, peanut or red bean filling", "sugar"],
+      "flavours": {"SWEET": 4, "RICH": 2},
+      "allergens": ["SESAME"], "diet": [],
+      "variations": [
+        {"region": "ZJ", "local": "宁波汤圆", "title": "Ningbo", "description": "Black sesame filling traditionally made with lard: rich and runny.", "flavours": {"SWEET": 4, "RICH": 4}, "allergens": ["SESAME"], "diet": ["PORK"]},
+        {"region": "BJ", "local": "元宵", "title": "Northern yuanxiao", "description": "Filling is rolled in dry rice flour rather than wrapped, so the outside is firmer.", "flavours": {"SWEET": 4, "RICH": 2}, "allergens": ["SESAME", "PEANUTS"]}
+      ]
+    },
+    {
+      "zh": "臭豆腐", "aliases": ["长沙臭豆腐", "绍兴臭豆腐"], "en": "Stinky Tofu", "category": "TOFU", "origin": null,
+      "overview": "Tofu fermented in a brine until it smells strongly, then usually deep-fried and eaten with chili sauce. It tastes much milder than it smells.",
+      "history": null,
+      "ingredients": ["fermented tofu", "chili sauce", "garlic", "pickled vegetables"],
+      "flavours": {"FERMENTED": 5, "SPICY": 2, "SALTY": 2, "RICH": 2},
+      "allergens": ["SOY"], "diet": [],
+      "variations": [
+        {"region": "HN", "local": "长沙臭豆腐", "title": "Changsha black", "description": "Jet-black squares, fried and filled with spicy garlic-chili sauce.", "flavours": {"FERMENTED": 5, "SPICY": 4, "SALTY": 2, "PUNGENT": 2}},
+        {"region": "ZJ", "local": "绍兴臭豆腐", "title": "Shaoxing golden", "description": "Golden fried cubes with sweet chili sauce.", "flavours": {"FERMENTED": 4, "SPICY": 1, "SWEET": 2}},
+        {"region": "TW", "local": "臭豆腐", "title": "Taiwanese night market", "description": "Fried and served with pickled cabbage, or steamed in a spicy broth.", "flavours": {"FERMENTED": 5, "SOUR": 2, "SPICY": 2}}
+      ]
+    },
+    {
+      "zh": "西红柿炒鸡蛋", "aliases": ["番茄炒蛋", "西红柿炒蛋", "番茄炒鸡蛋"], "en": "Tomato and Egg Stir-Fry", "category": "VEGETABLE", "origin": null,
+      "overview": "Soft scrambled egg and juicy tomato stir-fried into a sweet-sour sauce. The everyday home dish that almost everyone in China grew up with; great over rice.",
+      "history": null,
+      "ingredients": ["eggs", "tomatoes", "scallion", "sugar", "salt"],
+      "flavours": {"SWEET": 2, "SOUR": 2, "SALTY": 2, "UMAMI": 2},
+      "allergens": ["EGGS"], "diet": [],
+      "variations": []
+    },
+    {
+      "zh": "地三鲜", "aliases": [], "en": "Di San Xian (Aubergine, Potato and Pepper)", "category": "VEGETABLE", "origin": "LN",
+      "overview": "Aubergine, potato and green pepper, each fried, then tossed in a garlicky soy-based sauce. Rich, savoury and vegetarian.",
+      "history": "A Northeastern home-style classic; the name means 'three fresh things from the earth'.",
+      "ingredients": ["aubergine", "potato", "green pepper", "garlic", "soy sauce"],
+      "flavours": {"SALTY": 3, "UMAMI": 3, "RICH": 3, "SWEET": 1, "PUNGENT": 2},
+      "allergens": ["SOY", "GLUTEN"], "diet": [],
+      "variations": []
+    },
+    {
+      "zh": "剁椒鱼头", "aliases": [], "en": "Steamed Fish Head with Chopped Chilies", "category": "SEAFOOD", "origin": "HN",
+      "overview": "A large fish head steamed under a thick layer of salted chopped red chilies. Eat the tender cheek meat, then mix noodles into the juices.",
+      "history": null,
+      "ingredients": ["bighead carp head", "salted chopped chilies", "ginger", "garlic", "scallion"],
+      "flavours": {"SPICY": 4, "SALTY": 3, "SOUR": 1, "UMAMI": 3, "PUNGENT": 2},
+      "allergens": ["FISH"], "diet": ["FISH"],
+      "variations": []
+    },
+    {
+      "zh": "小炒肉", "aliases": ["农家小炒肉", "辣椒炒肉", "湖南小炒肉"], "en": "Hunan Stir-Fried Pork with Chilies", "category": "MEAT", "origin": "HN",
+      "overview": "Sliced pork stir-fried over high heat with lots of fresh green and red chilies, garlic and fermented black beans. Smoky, salty and spicy: perfect with rice.",
+      "history": null,
+      "ingredients": ["pork belly and lean pork", "fresh hot peppers", "garlic", "fermented black beans", "soy sauce"],
+      "flavours": {"SPICY": 4, "SALTY": 3, "SMOKY": 2, "RICH": 3, "UMAMI": 3},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"],
+      "variations": []
+    },
+    {
+      "zh": "佛跳墙", "aliases": [], "en": "Buddha Jumps Over the Wall", "category": "SOUP", "origin": "FJ",
+      "overview": "A luxurious, slow-simmered soup of abalone, sea cucumber, fish maw, scallops, chicken, ham and mushrooms in Shaoxing wine. Expensive and often ordered for banquets.",
+      "history": "From Fuzhou; the name suggests the smell was so good a monk would jump over the wall to taste it.",
+      "ingredients": ["abalone", "sea cucumber", "fish maw", "dried scallops", "chicken", "ham", "mushrooms", "Shaoxing wine"],
+      "flavours": {"UMAMI": 5, "RICH": 4, "SALTY": 2},
+      "allergens": ["MOLLUSCS", "FISH", "GLUTEN"], "diet": ["SEAFOOD", "FISH", "POULTRY", "PORK", "ALCOHOL"],
+      "variations": []
+    },
+    {
+      "zh": "毛血旺", "aliases": [], "en": "Mao Xue Wang (Spicy Blood Tofu Stew)", "category": "HOTPOT", "origin": "CQ",
+      "overview": "A fiery, numbing stew of duck blood tofu, tripe, luncheon meat, eel and bean sprouts under a layer of chili oil.",
+      "history": "Chongqing street food from the mid-20th century.",
+      "ingredients": ["duck blood tofu", "beef tripe", "luncheon meat", "eel", "bean sprouts", "dried chilies", "Sichuan pepper"],
+      "flavours": {"SPICY": 5, "NUMBING": 4, "RICH": 4, "SALTY": 3, "UMAMI": 3},
+      "allergens": ["FISH", "SOY", "GLUTEN"], "diet": ["OFFAL", "POULTRY", "BEEF", "PORK", "FISH"],
+      "variations": []
+    },
+    {
+      "zh": "口水鸡", "aliases": [], "en": "Saliva Chicken (Cold Chicken in Chili Oil)", "category": "COLD", "origin": "SC",
+      "overview": "Cold poached chicken in a sauce of chili oil, Sichuan pepper, sesame, garlic and a little sugar and vinegar. The name means 'mouth-watering'.",
+      "history": null,
+      "ingredients": ["poached chicken", "chili oil", "Sichuan pepper", "sesame", "peanuts", "garlic", "vinegar", "sugar"],
+      "flavours": {"SPICY": 4, "NUMBING": 3, "SWEET": 2, "SOUR": 1, "UMAMI": 3, "RICH": 2},
+      "allergens": ["SESAME", "PEANUTS", "SOY", "GLUTEN"], "diet": ["POULTRY"],
+      "variations": []
+    },
+    {
+      "zh": "夫妻肺片", "aliases": [], "en": "Fuqi Feipian (Sliced Beef and Offal in Chili Oil)", "category": "COLD", "origin": "SC",
+      "overview": "Thin slices of beef, tripe and tongue served cold in chili oil with Sichuan pepper, peanuts and sesame. Despite the name, there is usually no lung.",
+      "history": "Named after a husband-and-wife ('fuqi') pair who sold it in Chengdu in the 1930s.",
+      "ingredients": ["beef shank", "beef tripe", "beef tongue", "chili oil", "Sichuan pepper", "peanuts", "sesame"],
+      "flavours": {"SPICY": 4, "NUMBING": 3, "RICH": 3, "UMAMI": 3, "SALTY": 2},
+      "allergens": ["PEANUTS", "SESAME", "SOY", "GLUTEN"], "diet": ["BEEF", "OFFAL"],
+      "variations": []
+    },
+    {
+      "zh": "酸辣粉", "aliases": ["重庆酸辣粉"], "en": "Hot and Sour Glass Noodles", "category": "NOODLES", "origin": "CQ",
+      "overview": "Chewy sweet-potato starch noodles in a hot, sour broth of chili oil and black vinegar, topped with crisp peanuts and soybeans.",
+      "history": null,
+      "ingredients": ["sweet-potato starch noodles", "chili oil", "black vinegar", "Sichuan pepper", "peanuts", "soybeans"],
+      "flavours": {"SPICY": 4, "SOUR": 4, "NUMBING": 2, "SALTY": 2},
+      "allergens": ["PEANUTS", "SOY", "GLUTEN"], "diet": [],
+      "variations": []
+    },
+    {
+      "zh": "扬州炒饭", "aliases": ["扬州蛋炒饭"], "en": "Yangzhou Fried Rice", "category": "RICE", "origin": "JS",
+      "overview": "Fried rice with egg, shrimp, ham, peas and scallion, where every grain should be separate and coated in egg.",
+      "history": null,
+      "ingredients": ["rice", "egg", "shrimp", "ham", "peas", "scallion"],
+      "flavours": {"SALTY": 2, "UMAMI": 3, "SMOKY": 1},
+      "allergens": ["EGGS", "CRUSTACEANS"], "diet": ["PORK", "SEAFOOD"],
+      "variations": [
+        {"region": "JS", "local": "扬州炒饭", "title": "Yangzhou", "description": "Light colour, no soy sauce; the rice should stay fluffy and separate.", "flavours": {"SALTY": 2, "UMAMI": 3, "SMOKY": 1}},
+        {"region": "HK", "local": "福建炒饭", "title": "'Fujian' fried rice (Hong Kong / Cantonese restaurants)", "description": "Fried rice covered with a thick seafood-and-meat gravy.", "flavours": {"SALTY": 2, "UMAMI": 4, "RICH": 2}, "allergens": ["EGGS", "CRUSTACEANS", "MOLLUSCS", "SOY"], "diet": ["SEAFOOD", "PORK"]}
+      ]
+    },
+    {
+      "zh": "酸汤鱼", "aliases": ["凯里酸汤鱼", "红酸汤鱼"], "en": "Guizhou Sour Soup Fish", "category": "SEAFOOD", "origin": "GZ",
+      "overview": "Fish simmered at the table in a bright red sour soup made from fermented tomatoes and chilies; Miao and Dong minority cooking.",
+      "history": "Associated with the Miao people around Kaili, Guizhou.",
+      "ingredients": ["carp or catfish", "red sour soup (fermented tomato and chili)", "wood ginger (mujiangzi)", "vegetables"],
+      "flavours": {"SOUR": 4, "SPICY": 3, "FERMENTED": 3, "UMAMI": 3},
+      "allergens": ["FISH"], "diet": ["FISH"],
+      "variations": []
+    },
+    {
+      "zh": "手抓饭", "aliases": ["抓饭", "新疆抓饭", "羊肉抓饭"], "en": "Xinjiang Polo (Lamb Pilaf)", "category": "RICE", "origin": "XJ",
+      "overview": "Rice cooked in lamb fat with chunks of lamb, sweet yellow carrots and onion. Uyghur celebration food, traditionally eaten by hand.",
+      "history": null,
+      "ingredients": ["rice", "lamb", "yellow carrots", "onion", "lamb fat"],
+      "flavours": {"RICH": 4, "SWEET": 1, "SALTY": 2, "UMAMI": 3},
+      "allergens": [], "diet": ["LAMB"],
+      "variations": []
+    },
+    {
+      "zh": "虾饺", "aliases": ["水晶虾饺", "虾饺皇"], "en": "Har Gow (Shrimp Dumplings)", "category": "DUMPLINGS", "origin": "GD",
+      "overview": "Dim sum dumplings with a translucent wheat-starch skin wrapped around whole shrimp, usually with a little pork fat and bamboo shoot.",
+      "history": null,
+      "ingredients": ["wheat starch and tapioca wrapper", "shrimp", "pork fat", "bamboo shoots"],
+      "flavours": {"UMAMI": 4, "SALTY": 1, "SWEET": 1},
+      "allergens": ["CRUSTACEANS", "GLUTEN"], "diet": ["SEAFOOD", "PORK"],
+      "variations": []
+    },
+    {
+      "zh": "烧卖", "aliases": ["烧麦", "糯米烧卖", "羊肉烧麦"], "en": "Shaomai (Open-Top Dumplings)", "category": "DUMPLINGS", "origin": null,
+      "overview": "Steamed dumplings with an open, frilled top. The filling changes completely from region to region.",
+      "history": null,
+      "ingredients": ["thin wrapper", "filling depends on region"],
+      "flavours": {"SALTY": 2, "UMAMI": 3},
+      "allergens": ["GLUTEN"], "diet": ["PORK"],
+      "variations": [
+        {"region": "GD", "local": "干蒸烧卖", "title": "Cantonese dim sum", "description": "Pork and shrimp in a yellow egg wrapper, topped with roe or carrot.", "flavours": {"SALTY": 2, "UMAMI": 4}, "allergens": ["GLUTEN", "EGGS", "CRUSTACEANS"], "diet": ["PORK", "SEAFOOD"]},
+        {"region": "NM", "local": "羊肉烧麦", "title": "Hohhot lamb shaomai", "description": "Lamb and scallion; a big breakfast eaten with brick tea.", "flavours": {"SALTY": 2, "UMAMI": 3, "RICH": 3, "PUNGENT": 2}, "diet": ["LAMB"]},
+        {"region": "SH", "local": "糯米烧卖", "title": "Shanghai / Jiangnan sticky rice", "description": "Filled with soy-seasoned glutinous rice and a little pork.", "flavours": {"SALTY": 3, "SWEET": 1, "UMAMI": 2}, "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"]}
+      ]
+    },
+    {
+      "zh": "蚂蚁上树", "aliases": [], "en": "Ants Climbing a Tree", "category": "NOODLES", "origin": "SC",
+      "overview": "Glass noodles cooked with spicy minced pork; the bits of meat clinging to the noodles look like ants on branches.",
+      "history": null,
+      "ingredients": ["mung-bean glass noodles", "minced pork", "chili bean paste", "soy sauce", "scallion"],
+      "flavours": {"SPICY": 2, "SALTY": 3, "UMAMI": 3, "RICH": 2},
+      "allergens": ["SOY", "GLUTEN"], "diet": ["PORK"],
+      "variations": []
+    },
+    {
+      "zh": "拍黄瓜", "aliases": ["凉拌黄瓜"], "en": "Smashed Cucumber Salad", "category": "COLD", "origin": null,
+      "overview": "Cucumber smashed with a cleaver and dressed with garlic, vinegar, sesame oil and sometimes chili oil. A refreshing starter served everywhere.",
+      "history": null,
+      "ingredients": ["cucumber", "garlic", "black vinegar", "sesame oil", "chili oil"],
+      "flavours": {"SOUR": 2, "PUNGENT": 3, "SALTY": 2, "SPICY": 1},
+      "allergens": ["SESAME", "SOY"], "diet": [],
+      "variations": []
+    },
+    {
+      "zh": "干煸四季豆", "aliases": ["干煸豆角"], "en": "Dry-Fried Green Beans", "category": "VEGETABLE", "origin": "SC",
+      "overview": "Green beans fried until blistered and wrinkled, then tossed with chilies, Sichuan pepper, preserved mustard greens and often a little minced pork.",
+      "history": null,
+      "ingredients": ["green beans", "dried chilies", "Sichuan pepper", "preserved mustard greens", "minced pork (often)"],
+      "flavours": {"SPICY": 3, "NUMBING": 1, "SALTY": 3, "SMOKY": 2, "UMAMI": 2},
+      "allergens": ["SOY"], "diet": ["PORK"],
+      "variations": []
+    }
+  ]
+}

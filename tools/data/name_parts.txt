@@ -1,0 +1,833 @@
+# Building blocks of Chinese dish names, used to explain names that are not in the database.
+# term | kind | meaning (English, used in explanations) | flavours | allergens | diet | region | category
+# kind: METHOD, FLAVOUR, INGREDIENT, CUT, FORM, STYLE, REGION, HEADER
+# flavours: FLAVOUR=0..5 (contribution); allergens: EU-14 codes "usually contains"; diet: PORK BEEF LAMB POULTRY FISH SEAFOOD OFFAL OTHER_MEAT ALCOHOL
+# Please review: these are general tendencies, not guarantees for a specific restaurant.
+
+# ---------- cooking methods ----------
+炒|METHOD|stir-fried|SMOKY=1||||
+小炒|METHOD|quick home-style stir-fry, often with chilies|SPICY=2,SMOKY=1||||
+爆炒|METHOD|flash-fried over very high heat|SMOKY=2||||
+清炒|METHOD|simply stir-fried with garlic and salt|SALTY=1,PUNGENT=1||||
+生炒|METHOD|stir-fried from raw|SMOKY=1||||
+干煸|METHOD|dry-fried until slightly crisp, with chilies|SPICY=3,NUMBING=1,SMOKY=2|||SC|
+干锅|METHOD|served sizzling in a dry pot with chilies and spices|SPICY=3,RICH=3,PUNGENT=2|SOY||HN|
+干炒|METHOD|dry stir-fried|SMOKY=2,SALTY=2|SOY|||
+干烧|METHOD|braised until the sauce cooks down, usually spicy|SPICY=2,SALTY=3,UMAMI=3|SOY,GLUTEN||SC|
+煸|METHOD|dry-fried|SMOKY=1||||
+炸|METHOD|deep-fried|RICH=2||||
+干炸|METHOD|deep-fried in batter until dry and crisp|RICH=2|GLUTEN,EGGS|||
+软炸|METHOD|deep-fried in a soft egg batter|RICH=2|GLUTEN,EGGS|||
+酥炸|METHOD|deep-fried until crisp|RICH=2|GLUTEN|||
+油炸|METHOD|deep-fried|RICH=2||||
+香酥|METHOD|crispy and fragrant (usually deep-fried)|RICH=2||||
+脆皮|METHOD|with crispy skin|RICH=2||||
+煎|METHOD|pan-fried|RICH=1||||
+香煎|METHOD|pan-fried until golden|RICH=1||||
+生煎|METHOD|pan-fried from raw (crisp bottom)|RICH=2|GLUTEN||SH|
+蒸|METHOD|steamed|||||
+清蒸|METHOD|steamed simply with ginger, scallion and a soy dressing|UMAMI=2,SALTY=1|SOY|||
+粉蒸|METHOD|steamed in a coating of seasoned rice powder|RICH=2,SALTY=2|SOY|||
+煮|METHOD|boiled|||||
+水煮|METHOD|poached in a fiery chili-oil broth|SPICY=5,NUMBING=3,RICH=4|SOY,GLUTEN||SC|
+白灼|METHOD|quickly blanched and served with a soy dressing|UMAMI=2|SOY||GD|
+白切|METHOD|poached, sliced and served with a ginger-scallion dip|UMAMI=2|SOY||GD|
+白斩|METHOD|poached, chopped and served with a dipping sauce|UMAMI=2|SOY||GD|
+炖|METHOD|slow-stewed|UMAMI=2||||
+清炖|METHOD|slow-stewed in a clear broth|UMAMI=3||||
+煨|METHOD|simmered for a long time|UMAMI=2||||
+煲|METHOD|slow-cooked in a clay pot|UMAMI=2|||GD|HOTPOT
+焖|METHOD|braised with a lid on|SALTY=2,UMAMI=2|SOY|||
+红烧|METHOD|red-braised in soy sauce and sugar|SWEET=2,SALTY=3,UMAMI=3,RICH=2|SOY,GLUTEN|||
+黄焖|METHOD|braised in a golden soy-based sauce|SALTY=3,UMAMI=3,RICH=2|SOY,GLUTEN|||
+红焖|METHOD|braised in a dark soy-based sauce|SALTY=3,UMAMI=3,RICH=2|SOY,GLUTEN|||
+烧|METHOD|braised|SALTY=2,UMAMI=2|SOY|||
+卤|METHOD|simmered in a spiced soy master stock|SALTY=3,UMAMI=3|SOY,GLUTEN|||
+卤水|METHOD|simmered in a spiced soy master stock|SALTY=3,UMAMI=3|SOY,GLUTEN||GD|
+酱|METHOD|cooked with fermented bean paste|SALTY=3,UMAMI=3|SOY,GLUTEN|||
+酱爆|METHOD|flash-fried with sweet bean sauce|SALTY=3,SWEET=2,UMAMI=3|SOY,GLUTEN||SD|
+酱香|FLAVOUR|savoury bean-paste flavour|SALTY=3,UMAMI=3|SOY,GLUTEN|||
+京酱|FLAVOUR|Beijing-style sweet bean sauce|SWEET=2,SALTY=3,UMAMI=3|SOY,GLUTEN||BJ|
+烤|METHOD|roasted or grilled|SMOKY=3||||BBQ
+烧烤|METHOD|barbecued|SMOKY=4||||BBQ
+炭烤|METHOD|charcoal-grilled|SMOKY=4||||BBQ
+叉烧|METHOD|Cantonese barbecued with a honey glaze|SWEET=3,SMOKY=2,UMAMI=3|SOY|PORK|GD|
+熏|METHOD|smoked|SMOKY=4||||
+腊|METHOD|cured (salted and air-dried or smoked)|SALTY=4,SMOKY=3,UMAMI=3||||
+腌|METHOD|salted or pickled|SALTY=3||||
+凉拌|METHOD|served cold, tossed in a dressing|SOUR=1,PUNGENT=1||||COLD
+拌|METHOD|tossed in a dressing|||||
+炝|METHOD|tossed with hot chili and Sichuan pepper oil|SPICY=2,NUMBING=1||||
+炝炒|METHOD|stir-fried with scorched chilies and Sichuan pepper|SPICY=2,NUMBING=1,SMOKY=1||||
+醉|METHOD|"drunken": marinated in rice wine|FERMENTED=2|GLUTEN|ALCOHOL|ZJ|
+糟|METHOD|marinated in fermented rice-wine lees|FERMENTED=3||ALCOHOL|SH|
+香糟|METHOD|marinated in fragrant rice-wine lees|FERMENTED=3||ALCOHOL|SH|
+滑|METHOD|velvety, silky texture|||||
+滑炒|METHOD|stir-fried until silky|||||
+溜|METHOD|fried then coated in a thick sauce|UMAMI=1||||
+熘|METHOD|fried then coated in a thick sauce|UMAMI=1||||
+焦熘|METHOD|crisp-fried and coated in sauce|RICH=2,UMAMI=1||||
+扒|METHOD|braised and glazed in a thick sauce|UMAMI=2||||
+烩|METHOD|stewed in a thickened sauce|UMAMI=2||||
+汆|METHOD|quickly poached in broth|||||
+氽|METHOD|quickly poached in broth|||||
+涮|METHOD|cooked by dipping in boiling broth at the table|||||HOTPOT
+焗|METHOD|baked|||||
+盐焗|METHOD|salt-baked|SALTY=3|||GD|
+铁板|METHOD|served on a sizzling iron plate|SMOKY=1,RICH=1||||
+石锅|METHOD|served in a hot stone pot|||||
+砂锅|METHOD|cooked and served in a clay pot|UMAMI=2||||HOTPOT
+锅仔|METHOD|served in a small pot kept hot at the table|UMAMI=2||||HOTPOT
+回锅|METHOD|twice-cooked (boiled, then stir-fried)|RICH=3|SOY,GLUTEN||SC|
+拔丝|METHOD|coated in hot pulled caramel|SWEET=5|||SD|DESSERT
+蜜汁|METHOD|honey-glazed|SWEET=4||||
+油泼|METHOD|topped with sizzling chili oil|SPICY=3,RICH=2,PUNGENT=2|||SN|
+手撕|METHOD|torn by hand|||||
+手抓|METHOD|eaten with the hands (Northwest style)|||||
+酿|METHOD|stuffed|||||
+扣|METHOD|steamed in a bowl, then turned out|RICH=3,SALTY=2|SOY|||
+炸酱|FLAVOUR|fried soybean-paste sauce with minced pork|SALTY=4,UMAMI=3|SOY,GLUTEN|PORK|BJ|
+上汤|METHOD|in superior stock|UMAMI=3||||
+高汤|METHOD|in rich stock|UMAMI=3||||
+清汤|METHOD|in clear broth|UMAMI=2||||SOUP
+浓汤|METHOD|in thick broth|UMAMI=3,RICH=2||||SOUP
+冰镇|METHOD|served chilled on ice|||||
+生|METHOD|raw or fresh|||||
+
+# ---------- flavours and sauces ----------
+麻辣|FLAVOUR|numbing and spicy (chili and Sichuan pepper)|SPICY=4,NUMBING=4,RICH=2|||SC|
+香辣|FLAVOUR|fragrant and spicy|SPICY=4,PUNGENT=2,RICH=2||||
+酸辣|FLAVOUR|hot and sour|SPICY=3,SOUR=4||||
+糖醋|FLAVOUR|sweet and sour|SWEET=4,SOUR=3||||
+宫保|FLAVOUR|Kung Pao: diced, with dried chilies, Sichuan pepper and peanuts in a light sweet-sour sauce|SPICY=3,NUMBING=1,SWEET=2,SOUR=1|PEANUTS,SOY,GLUTEN||SC|
+宫爆|FLAVOUR|Kung Pao: diced, with dried chilies, Sichuan pepper and peanuts in a light sweet-sour sauce|SPICY=3,NUMBING=1,SWEET=2,SOUR=1|PEANUTS,SOY,GLUTEN||SC|
+鱼香|FLAVOUR|"fish-fragrant": pickled chili, garlic, ginger, sweet-sour (no fish)|SPICY=2,SWEET=3,SOUR=2,PUNGENT=3|SOY,GLUTEN||SC|
+怪味|FLAVOUR|"strange flavour": spicy, numbing, sweet, sour and sesame together|SPICY=3,NUMBING=2,SWEET=2,SOUR=2|SESAME,SOY,GLUTEN||SC|
+椒麻|FLAVOUR|Sichuan pepper and scallion|NUMBING=4,PUNGENT=2|||SC|
+藤椒|FLAVOUR|green Sichuan pepper|NUMBING=4,SPICY=1|||SC|
+花椒|INGREDIENT|Sichuan pepper|NUMBING=4||||
+椒盐|FLAVOUR|salt and pepper, usually fried|SALTY=3,PUNGENT=1,RICH=2||||
+孜然|FLAVOUR|cumin-spiced|PUNGENT=3,SMOKY=1|||XJ|
+剁椒|FLAVOUR|topped with chopped salted chilies|SPICY=4,SALTY=3,SOUR=1|||HN|
+泡椒|FLAVOUR|with pickled chilies|SPICY=3,SOUR=2|||SC|
+野山椒|FLAVOUR|with pickled wild chilies|SPICY=4,SOUR=2||||
+酸菜|FLAVOUR|with pickled mustard greens or sauerkraut|SOUR=3,SALTY=2,FERMENTED=2||||
+酸汤|FLAVOUR|in a sour soup|SOUR=4,UMAMI=2|||GZ|SOUP
+金汤|FLAVOUR|in a golden broth (pumpkin or yellow chili)|UMAMI=3,SOUR=1||||
+蒜蓉|FLAVOUR|with lots of minced garlic|PUNGENT=4||||
+蒜茸|FLAVOUR|with lots of minced garlic|PUNGENT=4||||
+蒜泥|FLAVOUR|with a garlic-paste dressing|PUNGENT=4||||
+蒜香|FLAVOUR|garlic-flavoured|PUNGENT=3||||
+葱油|FLAVOUR|with scallion oil|PUNGENT=2,RICH=2||||
+葱爆|FLAVOUR|flash-fried with scallions|PUNGENT=3||||
+葱烧|FLAVOUR|braised with scallions|PUNGENT=2,SALTY=2|SOY|||
+姜葱|FLAVOUR|with ginger and scallion|PUNGENT=2||||
+葱姜|FLAVOUR|with ginger and scallion|PUNGENT=2||||
+红油|FLAVOUR|in chili oil|SPICY=3,RICH=2|||SC|
+辣子|FLAVOUR|with lots of dried chilies|SPICY=4||||
+辣椒|INGREDIENT|chili peppers|SPICY=4||||
+口水|FLAVOUR|"mouth-watering": chili oil, Sichuan pepper and sesame|SPICY=4,NUMBING=3,SWEET=1|SESAME,PEANUTS,SOY||SC|
+麻酱|FLAVOUR|with sesame paste|RICH=3,UMAMI=2|SESAME|||
+芝麻|INGREDIENT|sesame|RICH=1|SESAME|||
+豉汁|FLAVOUR|in black bean sauce|SALTY=4,UMAMI=3,FERMENTED=2|SOY||GD|
+豆豉|FLAVOUR|with fermented black beans|SALTY=4,FERMENTED=3|SOY|||
+豉油|FLAVOUR|with soy sauce|SALTY=3,UMAMI=2|SOY,GLUTEN|||
+酱油|FLAVOUR|with soy sauce|SALTY=3,UMAMI=2|SOY,GLUTEN|||
+蚝油|FLAVOUR|in oyster sauce|SALTY=3,UMAMI=4,SWEET=1|MOLLUSCS,SOY,GLUTEN|SEAFOOD||
+鲍汁|FLAVOUR|in abalone sauce|UMAMI=4,SALTY=2|MOLLUSCS,SOY|SEAFOOD|GD|
+咖喱|FLAVOUR|curry|SPICY=2,PUNGENT=3||||
+沙茶|FLAVOUR|in shacha sauce (dried shrimp, fish, garlic, sesame)|UMAMI=3,SALTY=2|CRUSTACEANS,FISH,SESAME,PEANUTS|SEAFOOD|FJ|
+麻婆|FLAVOUR|Mapo style: chili bean paste and Sichuan pepper|SPICY=4,NUMBING=4,RICH=3,SALTY=3|SOY,GLUTEN||SC|
+鲜|FLAVOUR|fresh, savoury|UMAMI=2||||
+香|FLAVOUR|fragrant|||||
+甜|FLAVOUR|sweet|SWEET=3||||
+酸|FLAVOUR|sour|SOUR=3||||
+辣|FLAVOUR|spicy|SPICY=3||||
+麻|FLAVOUR|numbing|NUMBING=3||||
+咸|FLAVOUR|salty|SALTY=3||||
+臭|FLAVOUR|"stinky" (strongly fermented)|FERMENTED=5||||
+五香|FLAVOUR|five-spice|PUNGENT=1,SALTY=1||||
+黑椒|FLAVOUR|with black pepper|PUNGENT=2,SPICY=1||||
+黑胡椒|FLAVOUR|with black pepper|PUNGENT=2,SPICY=1||||
+茄汁|FLAVOUR|in tomato sauce|SOUR=2,SWEET=2||||
+柠檬|FLAVOUR|lemon|SOUR=3||||
+三杯|FLAVOUR|"three cups": soy sauce, rice wine and sesame oil|SALTY=3,SWEET=2,UMAMI=3|SOY,SESAME,GLUTEN|ALCOHOL|TW|
+啤酒|FLAVOUR|cooked in beer||GLUTEN|ALCOHOL||
+花雕|FLAVOUR|with Shaoxing Huadiao rice wine|FERMENTED=1|GLUTEN|ALCOHOL|ZJ|
+陈皮|FLAVOUR|with dried tangerine peel|BITTER=1,SWEET=1|||GD|
+XO酱|FLAVOUR|in XO sauce (dried seafood and chili)|UMAMI=4,SPICY=2|CRUSTACEANS,MOLLUSCS,FISH|SEAFOOD|HK|
+鱼露|FLAVOUR|with fish sauce|SALTY=4,UMAMI=4|FISH|FISH||
+腐乳|FLAVOUR|with fermented tofu|SALTY=3,FERMENTED=4,UMAMI=3|SOY|||
+南乳|FLAVOUR|with red fermented tofu|SALTY=3,FERMENTED=3,SWEET=1|SOY||GD|
+芥末|FLAVOUR|with mustard / wasabi|PUNGENT=4|MUSTARD|||
+奶油|INGREDIENT|cream|RICH=3|MILK|||
+芝士|INGREDIENT|cheese|RICH=3|MILK|||
+奶酪|INGREDIENT|cheese|RICH=3|MILK|||
+牛奶|INGREDIENT|milk||MILK|||
+奶|INGREDIENT|milk|RICH=1|MILK|||
+椰汁|INGREDIENT|coconut milk|SWEET=2,RICH=2||||
+椰奶|INGREDIENT|coconut milk|SWEET=2,RICH=2||||
+蜂蜜|INGREDIENT|honey|SWEET=4||||
+冰糖|INGREDIENT|rock sugar|SWEET=4||||
+桂花|INGREDIENT|osmanthus flowers|SWEET=2||||
+
+# ---------- pork ----------
+猪|INGREDIENT|pork|||PORK||
+猪肉|INGREDIENT|pork|||PORK||MEAT
+肉|INGREDIENT|meat (usually pork)|||PORK||MEAT
+肉末|INGREDIENT|minced pork|||PORK||MEAT
+肉丝|INGREDIENT|shredded pork|||PORK||MEAT
+肉片|INGREDIENT|sliced pork|||PORK||MEAT
+五花肉|INGREDIENT|pork belly|RICH=3||PORK||MEAT
+瘦肉|INGREDIENT|lean pork|||PORK||MEAT
+里脊|INGREDIENT|pork tenderloin|||PORK||MEAT
+排骨|INGREDIENT|spare ribs|||PORK||MEAT
+小排|INGREDIENT|small spare ribs|||PORK||MEAT
+肘子|INGREDIENT|pork knuckle|RICH=4||PORK||MEAT
+肘|INGREDIENT|pork knuckle|RICH=4||PORK||MEAT
+猪蹄|INGREDIENT|pig's trotters|RICH=3||PORK||MEAT
+蹄花|INGREDIENT|pig's trotters|RICH=3||PORK||MEAT
+肥肠|INGREDIENT|pork intestines|RICH=3||PORK,OFFAL||MEAT
+大肠|INGREDIENT|pork intestines|RICH=3||PORK,OFFAL||MEAT
+腰花|INGREDIENT|pork kidney (scored)|||PORK,OFFAL||MEAT
+猪肝|INGREDIENT|pork liver|||PORK,OFFAL||MEAT
+肝|INGREDIENT|liver|||OFFAL||MEAT
+猪肚|INGREDIENT|pork tripe|||PORK,OFFAL||MEAT
+肚|INGREDIENT|tripe|||OFFAL||MEAT
+脆骨|INGREDIENT|cartilage|||PORK||MEAT
+猪耳|INGREDIENT|pig's ear|||PORK,OFFAL||MEAT
+耳朵|INGREDIENT|pig's ear|||PORK,OFFAL||MEAT
+腊肉|INGREDIENT|cured pork|SALTY=4,SMOKY=3||PORK||MEAT
+腊肠|INGREDIENT|Chinese sausage|SWEET=1,SALTY=3||PORK||MEAT
+香肠|INGREDIENT|sausage|SALTY=3||PORK||MEAT
+火腿|INGREDIENT|cured ham|SALTY=4,UMAMI=4||PORK||MEAT
+培根|INGREDIENT|bacon|SALTY=3,SMOKY=2||PORK||MEAT
+午餐肉|INGREDIENT|luncheon meat|SALTY=3||PORK||MEAT
+狮子头|INGREDIENT|"lion's head": large pork meatballs|RICH=3|SOY,GLUTEN|PORK|JS|MEAT
+酥肉|INGREDIENT|crispy fried pork strips|RICH=3|GLUTEN,EGGS|PORK|SC|MEAT
+肉丸|INGREDIENT|pork meatballs|||PORK||MEAT
+
+# ---------- beef and lamb ----------
+牛|INGREDIENT|beef|||BEEF||MEAT
+牛肉|INGREDIENT|beef|||BEEF||MEAT
+肥牛|INGREDIENT|thinly sliced fatty beef|RICH=3||BEEF||MEAT
+牛腩|INGREDIENT|beef brisket|RICH=2||BEEF||MEAT
+牛柳|INGREDIENT|beef tenderloin strips|||BEEF||MEAT
+牛排|INGREDIENT|beef steak|||BEEF||MEAT
+牛筋|INGREDIENT|beef tendon|||BEEF||MEAT
+蹄筋|INGREDIENT|tendon|||BEEF||MEAT
+牛尾|INGREDIENT|oxtail|RICH=3||BEEF||MEAT
+牛舌|INGREDIENT|ox tongue|||BEEF,OFFAL||MEAT
+毛肚|INGREDIENT|beef tripe|||BEEF,OFFAL||MEAT
+牛肚|INGREDIENT|beef tripe|||BEEF,OFFAL||MEAT
+黄喉|INGREDIENT|beef or pork aorta (crunchy)|||OFFAL||MEAT
+牛丸|INGREDIENT|beef balls|||BEEF|GD|MEAT
+羊|INGREDIENT|lamb / mutton|||LAMB||MEAT
+羊肉|INGREDIENT|lamb / mutton|||LAMB||MEAT
+羊排|INGREDIENT|lamb ribs|RICH=3||LAMB||MEAT
+羊腿|INGREDIENT|leg of lamb|||LAMB||MEAT
+羊蝎子|INGREDIENT|lamb spine|RICH=3||LAMB|BJ|MEAT
+羊杂|INGREDIENT|lamb offal|||LAMB,OFFAL||MEAT
+兔|INGREDIENT|rabbit|||OTHER_MEAT||MEAT
+兔肉|INGREDIENT|rabbit|||OTHER_MEAT||MEAT
+兔头|INGREDIENT|rabbit head|SPICY=2||OTHER_MEAT,OFFAL|SC|MEAT
+驴肉|INGREDIENT|donkey meat|||OTHER_MEAT|HE|MEAT
+牛蛙|INGREDIENT|bullfrog|||OTHER_MEAT||MEAT
+蛙|INGREDIENT|frog|||OTHER_MEAT||MEAT
+脑花|INGREDIENT|pig brain|RICH=3||PORK,OFFAL|SC|MEAT
+血旺|INGREDIENT|blood tofu (congealed blood)|||OFFAL|CQ|MEAT
+血|INGREDIENT|blood tofu|||OFFAL||MEAT
+
+# ---------- poultry and eggs ----------
+鸡|INGREDIENT|chicken|||POULTRY||POULTRY
+鸡肉|INGREDIENT|chicken|||POULTRY||POULTRY
+鸡丁|INGREDIENT|diced chicken|||POULTRY||POULTRY
+鸡丝|INGREDIENT|shredded chicken|||POULTRY||POULTRY
+鸡片|INGREDIENT|sliced chicken|||POULTRY||POULTRY
+鸡块|INGREDIENT|chicken pieces|||POULTRY||POULTRY
+鸡翅|INGREDIENT|chicken wings|||POULTRY||POULTRY
+鸡腿|INGREDIENT|chicken leg|||POULTRY||POULTRY
+鸡胸|INGREDIENT|chicken breast|||POULTRY||POULTRY
+鸡爪|INGREDIENT|chicken feet|||POULTRY||POULTRY
+凤爪|INGREDIENT|chicken feet ("phoenix claws")|||POULTRY|GD|POULTRY
+鸡胗|INGREDIENT|chicken gizzards|||POULTRY,OFFAL||POULTRY
+鸡杂|INGREDIENT|chicken offal|||POULTRY,OFFAL||POULTRY
+土鸡|INGREDIENT|free-range chicken|||POULTRY||POULTRY
+乌鸡|INGREDIENT|black-skinned silkie chicken|||POULTRY||POULTRY
+鸭|INGREDIENT|duck|RICH=2||POULTRY||POULTRY
+鸭肉|INGREDIENT|duck|RICH=2||POULTRY||POULTRY
+烤鸭|INGREDIENT|roast duck|RICH=3,SMOKY=2||POULTRY||POULTRY
+鸭脖|INGREDIENT|duck neck|SPICY=2||POULTRY|HB|POULTRY
+鸭掌|INGREDIENT|duck feet|||POULTRY||POULTRY
+鸭舌|INGREDIENT|duck tongues|||POULTRY,OFFAL||POULTRY
+鸭血|INGREDIENT|duck blood tofu|||POULTRY,OFFAL||POULTRY
+鸭肠|INGREDIENT|duck intestines|||POULTRY,OFFAL||POULTRY
+鹅|INGREDIENT|goose|RICH=2||POULTRY||POULTRY
+鹅肝|INGREDIENT|goose liver|RICH=4||POULTRY,OFFAL||POULTRY
+乳鸽|INGREDIENT|squab (young pigeon)|||POULTRY|GD|POULTRY
+鸽|INGREDIENT|pigeon|||POULTRY||POULTRY
+蛋|INGREDIENT|egg||EGGS|||
+鸡蛋|INGREDIENT|egg||EGGS|||
+蛋清|INGREDIENT|egg white||EGGS|||
+蛋黄|INGREDIENT|egg yolk|RICH=2|EGGS|||
+皮蛋|INGREDIENT|century egg (preserved egg)|FERMENTED=2,UMAMI=2|EGGS|||
+咸蛋|INGREDIENT|salted duck egg|SALTY=3|EGGS|||
+咸蛋黄|INGREDIENT|salted egg yolk|SALTY=3,RICH=3|EGGS|||
+鹌鹑蛋|INGREDIENT|quail eggs||EGGS|||
+鹑蛋|INGREDIENT|quail eggs||EGGS|||
+芙蓉|INGREDIENT|egg white ("hibiscus")||EGGS|||
+
+# ---------- fish and seafood ----------
+鱼|INGREDIENT|fish||FISH|FISH||SEAFOOD
+鱼片|INGREDIENT|fish slices||FISH|FISH||SEAFOOD
+鱼头|INGREDIENT|fish head||FISH|FISH||SEAFOOD
+鱼块|INGREDIENT|fish pieces||FISH|FISH||SEAFOOD
+鱼丸|INGREDIENT|fish balls||FISH|FISH||SEAFOOD
+鱼肚|INGREDIENT|fish maw||FISH|FISH||SEAFOOD
+鱼籽|INGREDIENT|fish roe||FISH|FISH||SEAFOOD
+鲈鱼|INGREDIENT|sea bass||FISH|FISH||SEAFOOD
+鲫鱼|INGREDIENT|crucian carp (bony)||FISH|FISH||SEAFOOD
+草鱼|INGREDIENT|grass carp||FISH|FISH||SEAFOOD
+鲤鱼|INGREDIENT|carp||FISH|FISH||SEAFOOD
+桂鱼|INGREDIENT|mandarin fish||FISH|FISH||SEAFOOD
+鳜鱼|INGREDIENT|mandarin fish||FISH|FISH||SEAFOOD
+黄鱼|INGREDIENT|yellow croaker||FISH|FISH||SEAFOOD
+带鱼|INGREDIENT|hairtail (ribbonfish)||FISH|FISH||SEAFOOD
+鳕鱼|INGREDIENT|cod||FISH|FISH||SEAFOOD
+银鳕鱼|INGREDIENT|black cod||FISH|FISH||SEAFOOD
+三文鱼|INGREDIENT|salmon||FISH|FISH||SEAFOOD
+石斑|INGREDIENT|grouper||FISH|FISH||SEAFOOD
+石斑鱼|INGREDIENT|grouper||FISH|FISH||SEAFOOD
+多宝鱼|INGREDIENT|turbot||FISH|FISH||SEAFOOD
+鲶鱼|INGREDIENT|catfish||FISH|FISH||SEAFOOD
+黑鱼|INGREDIENT|snakehead fish||FISH|FISH||SEAFOOD
+鲅鱼|INGREDIENT|Spanish mackerel||FISH|FISH|SD|SEAFOOD
+鳗鱼|INGREDIENT|eel||FISH|FISH||SEAFOOD
+鳝鱼|INGREDIENT|swamp eel||FISH|FISH||SEAFOOD
+鳝|INGREDIENT|swamp eel||FISH|FISH||SEAFOOD
+黄鳝|INGREDIENT|swamp eel||FISH|FISH||SEAFOOD
+鱿鱼|INGREDIENT|squid||MOLLUSCS|SEAFOOD||SEAFOOD
+墨鱼|INGREDIENT|cuttlefish||MOLLUSCS|SEAFOOD||SEAFOOD
+章鱼|INGREDIENT|octopus||MOLLUSCS|SEAFOOD||SEAFOOD
+八爪鱼|INGREDIENT|octopus||MOLLUSCS|SEAFOOD||SEAFOOD
+虾|INGREDIENT|shrimp / prawns||CRUSTACEANS|SEAFOOD||SEAFOOD
+虾仁|INGREDIENT|shelled shrimp||CRUSTACEANS|SEAFOOD||SEAFOOD
+虾球|INGREDIENT|prawn balls (curled prawns)||CRUSTACEANS|SEAFOOD||SEAFOOD
+大虾|INGREDIENT|king prawns||CRUSTACEANS|SEAFOOD||SEAFOOD
+明虾|INGREDIENT|prawns||CRUSTACEANS|SEAFOOD||SEAFOOD
+基围虾|INGREDIENT|greasyback shrimp||CRUSTACEANS|SEAFOOD|GD|SEAFOOD
+虾米|INGREDIENT|dried shrimp|UMAMI=3|CRUSTACEANS|SEAFOOD||SEAFOOD
+虾皮|INGREDIENT|tiny dried shrimp|UMAMI=2,SALTY=2|CRUSTACEANS|SEAFOOD||
+龙虾|INGREDIENT|lobster||CRUSTACEANS|SEAFOOD||SEAFOOD
+小龙虾|INGREDIENT|crayfish|SPICY=2|CRUSTACEANS|SEAFOOD|HB|SEAFOOD
+蟹|INGREDIENT|crab||CRUSTACEANS|SEAFOOD||SEAFOOD
+螃蟹|INGREDIENT|crab||CRUSTACEANS|SEAFOOD||SEAFOOD
+大闸蟹|INGREDIENT|hairy crab||CRUSTACEANS|SEAFOOD|JS|SEAFOOD
+蟹黄|INGREDIENT|crab roe|RICH=3,UMAMI=4|CRUSTACEANS|SEAFOOD||SEAFOOD
+蟹肉|INGREDIENT|crab meat||CRUSTACEANS|SEAFOOD||SEAFOOD
+贝|INGREDIENT|shellfish||MOLLUSCS|SEAFOOD||SEAFOOD
+扇贝|INGREDIENT|scallops||MOLLUSCS|SEAFOOD||SEAFOOD
+带子|INGREDIENT|scallops||MOLLUSCS|SEAFOOD||SEAFOOD
+干贝|INGREDIENT|dried scallops|UMAMI=4|MOLLUSCS|SEAFOOD||SEAFOOD
+蛤蜊|INGREDIENT|clams||MOLLUSCS|SEAFOOD||SEAFOOD
+花甲|INGREDIENT|clams||MOLLUSCS|SEAFOOD||SEAFOOD
+蛏子|INGREDIENT|razor clams||MOLLUSCS|SEAFOOD||SEAFOOD
+生蚝|INGREDIENT|oysters||MOLLUSCS|SEAFOOD||SEAFOOD
+蚝|INGREDIENT|oysters||MOLLUSCS|SEAFOOD||SEAFOOD
+牡蛎|INGREDIENT|oysters||MOLLUSCS|SEAFOOD||SEAFOOD
+鲍鱼|INGREDIENT|abalone|UMAMI=4|MOLLUSCS|SEAFOOD||SEAFOOD
+鲍|INGREDIENT|abalone|UMAMI=4|MOLLUSCS|SEAFOOD||SEAFOOD
+海参|INGREDIENT|sea cucumber|||SEAFOOD||SEAFOOD
+海蜇|INGREDIENT|jellyfish|||SEAFOOD||COLD
+蜇头|INGREDIENT|jellyfish head|||SEAFOOD||COLD
+螺|INGREDIENT|sea or river snails||MOLLUSCS|SEAFOOD||SEAFOOD
+田螺|INGREDIENT|river snails||MOLLUSCS|SEAFOOD||SEAFOOD
+螺蛳|INGREDIENT|river snails||MOLLUSCS|SEAFOOD|GX|SEAFOOD
+海鲜|INGREDIENT|seafood||FISH,CRUSTACEANS,MOLLUSCS|SEAFOOD||SEAFOOD
+鱼翅|INGREDIENT|shark fin||FISH|FISH||SEAFOOD
+燕窝|INGREDIENT|edible bird's nest|SWEET=1||||DESSERT
+
+# ---------- vegetables, tofu, nuts ----------
+豆腐|INGREDIENT|tofu||SOY|||TOFU
+嫩豆腐|INGREDIENT|silken tofu||SOY|||TOFU
+豆花|INGREDIENT|soft tofu pudding||SOY|||TOFU
+豆腐脑|INGREDIENT|soft tofu pudding||SOY|||TOFU
+臭豆腐|INGREDIENT|stinky tofu (fermented)|FERMENTED=5|SOY|||TOFU
+腐竹|INGREDIENT|tofu-skin sticks||SOY|||TOFU
+豆皮|INGREDIENT|tofu skin||SOY|||TOFU
+千张|INGREDIENT|thin tofu sheets||SOY|||TOFU
+百叶|INGREDIENT|tofu sheets (or tripe in some regions)||SOY|||
+豆干|INGREDIENT|pressed tofu||SOY|||TOFU
+香干|INGREDIENT|smoked pressed tofu||SOY|||TOFU
+油豆腐|INGREDIENT|fried tofu puffs||SOY|||TOFU
+豆浆|INGREDIENT|soy milk||SOY|||DRINK
+豆芽|INGREDIENT|bean sprouts|||||VEGETABLE
+黄豆|INGREDIENT|soybeans||SOY|||
+毛豆|INGREDIENT|edamame (green soybeans)||SOY|||VEGETABLE
+花生|INGREDIENT|peanuts||PEANUTS|||
+花生米|INGREDIENT|peanuts||PEANUTS|||
+腰果|INGREDIENT|cashews||TREE_NUTS|||
+核桃|INGREDIENT|walnuts||TREE_NUTS|||
+杏仁|INGREDIENT|almonds||TREE_NUTS|||
+松仁|INGREDIENT|pine nuts|||||
+栗子|INGREDIENT|chestnuts|SWEET=1||||
+白果|INGREDIENT|ginkgo nuts|BITTER=1||||
+莲子|INGREDIENT|lotus seeds|||||
+红枣|INGREDIENT|red dates (jujube)|SWEET=3||||
+枸杞|INGREDIENT|goji berries|SWEET=1||||
+红豆|INGREDIENT|red beans (sweet)|SWEET=3||||
+绿豆|INGREDIENT|mung beans|||||
+白菜|INGREDIENT|Chinese cabbage|||||VEGETABLE
+大白菜|INGREDIENT|Chinese cabbage|||||VEGETABLE
+娃娃菜|INGREDIENT|baby Chinese cabbage|||||VEGETABLE
+包菜|INGREDIENT|cabbage|||||VEGETABLE
+圆白菜|INGREDIENT|cabbage|||||VEGETABLE
+卷心菜|INGREDIENT|cabbage|||||VEGETABLE
+手撕包菜|INGREDIENT|hand-torn cabbage, stir-fried|SMOKY=2,SALTY=2,SPICY=1||||VEGETABLE
+辣白菜|INGREDIENT|kimchi-style spicy cabbage|SPICY=3,SOUR=3,FERMENTED=2|||JL|VEGETABLE
+菠菜|INGREDIENT|spinach|||||VEGETABLE
+生菜|INGREDIENT|lettuce|||||VEGETABLE
+油菜|INGREDIENT|bok choy / rapeseed greens|||||VEGETABLE
+青菜|INGREDIENT|leafy greens|||||VEGETABLE
+上海青|INGREDIENT|Shanghai bok choy|||||VEGETABLE
+菜心|INGREDIENT|choy sum (greens)|||||VEGETABLE
+菜胆|INGREDIENT|heart of greens|||||VEGETABLE
+芥兰|INGREDIENT|Chinese broccoli (gai lan)|BITTER=1||||VEGETABLE
+芥蓝|INGREDIENT|Chinese broccoli (gai lan)|BITTER=1||||VEGETABLE
+空心菜|INGREDIENT|water spinach|||||VEGETABLE
+茼蒿|INGREDIENT|crown daisy greens|||||VEGETABLE
+莴笋|INGREDIENT|celtuce (stem lettuce)|||||VEGETABLE
+茄子|INGREDIENT|aubergine (eggplant)|RICH=1||||VEGETABLE
+土豆|INGREDIENT|potato|||||VEGETABLE
+土豆丝|INGREDIENT|shredded potato|||||VEGETABLE
+马铃薯|INGREDIENT|potato|||||VEGETABLE
+豆角|INGREDIENT|long green beans|||||VEGETABLE
+四季豆|INGREDIENT|green beans|||||VEGETABLE
+荷兰豆|INGREDIENT|snow peas|||||VEGETABLE
+豌豆|INGREDIENT|peas|||||VEGETABLE
+蚕豆|INGREDIENT|broad beans|||||VEGETABLE
+西兰花|INGREDIENT|broccoli|||||VEGETABLE
+西兰|INGREDIENT|broccoli|||||VEGETABLE
+花菜|INGREDIENT|cauliflower|||||VEGETABLE
+菜花|INGREDIENT|cauliflower|||||VEGETABLE
+黄瓜|INGREDIENT|cucumber|||||VEGETABLE
+青瓜|INGREDIENT|cucumber|||||VEGETABLE
+拍黄瓜|INGREDIENT|smashed cucumber salad with garlic|SOUR=2,PUNGENT=3||||COLD
+苦瓜|INGREDIENT|bitter melon|BITTER=4||||VEGETABLE
+凉瓜|INGREDIENT|bitter melon|BITTER=4|||GD|VEGETABLE
+冬瓜|INGREDIENT|winter melon|||||VEGETABLE
+南瓜|INGREDIENT|pumpkin|SWEET=2||||VEGETABLE
+金瓜|INGREDIENT|pumpkin|SWEET=2||||VEGETABLE
+丝瓜|INGREDIENT|luffa (sponge gourd)|||||VEGETABLE
+西葫芦|INGREDIENT|courgette (zucchini)|||||VEGETABLE
+山药|INGREDIENT|Chinese yam|||||VEGETABLE
+莲藕|INGREDIENT|lotus root|||||VEGETABLE
+藕|INGREDIENT|lotus root|||||VEGETABLE
+木耳|INGREDIENT|wood ear mushroom|||||VEGETABLE
+黑木耳|INGREDIENT|wood ear mushroom|||||VEGETABLE
+银耳|INGREDIENT|white fungus|SWEET=1||||DESSERT
+香菇|INGREDIENT|shiitake mushrooms|UMAMI=3||||VEGETABLE
+花菇|INGREDIENT|flower shiitake mushrooms|UMAMI=3||||VEGETABLE
+蘑菇|INGREDIENT|mushrooms|UMAMI=2||||VEGETABLE
+菇|INGREDIENT|mushrooms|UMAMI=2||||VEGETABLE
+菌|INGREDIENT|wild mushrooms|UMAMI=3|||YN|VEGETABLE
+金针菇|INGREDIENT|enoki mushrooms|UMAMI=1||||VEGETABLE
+杏鲍菇|INGREDIENT|king oyster mushrooms|UMAMI=2||||VEGETABLE
+松茸|INGREDIENT|matsutake mushrooms|UMAMI=4|||YN|VEGETABLE
+竹笋|INGREDIENT|bamboo shoots|||||VEGETABLE
+笋|INGREDIENT|bamboo shoots|||||VEGETABLE
+冬笋|INGREDIENT|winter bamboo shoots|||||VEGETABLE
+酸笋|INGREDIENT|fermented bamboo shoots (pungent)|SOUR=3,FERMENTED=5|||GX|
+韭菜|INGREDIENT|garlic chives|PUNGENT=2||||VEGETABLE
+韭黄|INGREDIENT|yellow chives|PUNGENT=1||||VEGETABLE
+洋葱|INGREDIENT|onion|PUNGENT=1,SWEET=1||||VEGETABLE
+青椒|INGREDIENT|green bell pepper|||||VEGETABLE
+尖椒|INGREDIENT|hot green peppers|SPICY=2||||VEGETABLE
+虎皮青椒|INGREDIENT|blistered green peppers|SPICY=2,SMOKY=2|SOY|||VEGETABLE
+彩椒|INGREDIENT|bell peppers|||||VEGETABLE
+番茄|INGREDIENT|tomato|SOUR=2,SWEET=1||||VEGETABLE
+西红柿|INGREDIENT|tomato|SOUR=2,SWEET=1||||VEGETABLE
+玉米|INGREDIENT|corn|SWEET=1||||VEGETABLE
+胡萝卜|INGREDIENT|carrot|||||VEGETABLE
+萝卜|INGREDIENT|radish / turnip|||||VEGETABLE
+芹菜|INGREDIENT|Chinese celery||CELERY|||VEGETABLE
+西芹|INGREDIENT|celery||CELERY|||VEGETABLE
+香菜|INGREDIENT|coriander|PUNGENT=2||||
+芫荽|INGREDIENT|coriander|PUNGENT=2||||
+蒜|INGREDIENT|garlic|PUNGENT=3||||
+蒜苗|INGREDIENT|garlic shoots|PUNGENT=2||||VEGETABLE
+蒜薹|INGREDIENT|garlic scapes|PUNGENT=2||||VEGETABLE
+葱|INGREDIENT|scallion|PUNGENT=2||||
+姜|INGREDIENT|ginger|PUNGENT=2||||
+芋头|INGREDIENT|taro|||||VEGETABLE
+芋|INGREDIENT|taro|||||VEGETABLE
+红薯|INGREDIENT|sweet potato|SWEET=2||||VEGETABLE
+地瓜|INGREDIENT|sweet potato|SWEET=2||||VEGETABLE
+粉丝|INGREDIENT|glass noodles (mung bean)|||||NOODLES
+粉条|INGREDIENT|sweet-potato starch noodles|||||NOODLES
+海带|INGREDIENT|kelp|UMAMI=2||||VEGETABLE
+紫菜|INGREDIENT|laver seaweed|UMAMI=2||||
+海茸|INGREDIENT|seaweed|||||VEGETABLE
+雪菜|INGREDIENT|pickled mustard greens|SALTY=2,SOUR=1||||
+雪里蕻|INGREDIENT|pickled mustard greens|SALTY=2,SOUR=1||||
+榨菜|INGREDIENT|pickled mustard tuber|SALTY=3,SOUR=1|||CQ|
+梅菜|INGREDIENT|preserved mustard greens|SALTY=2,SWEET=1|||GD|
+芽菜|INGREDIENT|preserved mustard stems|SALTY=3,SWEET=1|||SC|
+泡菜|INGREDIENT|pickled vegetables|SOUR=3,FERMENTED=2||||
+秋葵|INGREDIENT|okra|||||VEGETABLE
+香椿|INGREDIENT|Chinese toon shoots|PUNGENT=2||||VEGETABLE
+地三鲜|INGREDIENT|aubergine, potato and pepper (the "three treasures of the earth")|SALTY=3,UMAMI=3|SOY,GLUTEN||LN|VEGETABLE
+面筋|INGREDIENT|wheat gluten||GLUTEN|||
+烤麸|INGREDIENT|braised wheat gluten (sweet)|SWEET=2|GLUTEN,SOY||SH|COLD
+年糕|INGREDIENT|rice cakes|||||RICE
+糯米|INGREDIENT|glutinous (sticky) rice|||||RICE
+小米|INGREDIENT|millet|||||RICE
+燕麦|INGREDIENT|oats||GLUTEN|||
+莜面|INGREDIENT|oat-flour noodles||GLUTEN||SX|NOODLES
+苹果|INGREDIENT|apple|SWEET=2||||
+香蕉|INGREDIENT|banana|SWEET=2||||
+菠萝|INGREDIENT|pineapple|SWEET=2,SOUR=1||||
+木瓜|INGREDIENT|papaya|SWEET=2||||
+芒果|INGREDIENT|mango|SWEET=3||||
+水果|INGREDIENT|fruit|SWEET=2||||DESSERT
+雪梨|INGREDIENT|snow pear|SWEET=2||||
+
+# ---------- dish forms ----------
+饭|FORM|rice dish|||||RICE
+米饭|FORM|steamed rice|||||RICE
+炒饭|FORM|fried rice|SMOKY=1|EGGS|||RICE
+盖饭|FORM|rice with a topping|||||RICE
+盖浇饭|FORM|rice with a topping|||||RICE
+煲仔饭|FORM|claypot rice with crispy crust|SALTY=2|SOY,GLUTEN||GD|RICE
+拌饭|FORM|mixed rice bowl|||||RICE
+炒米|FORM|fried rice|||||RICE
+粥|FORM|congee (rice porridge)|||||RICE
+面|FORM|noodles||GLUTEN|||NOODLES
+面条|FORM|noodles||GLUTEN|||NOODLES
+拉面|FORM|hand-pulled noodles||GLUTEN|||NOODLES
+刀削面|FORM|knife-shaved noodles||GLUTEN||SX|NOODLES
+拌面|FORM|tossed noodles (no soup)||GLUTEN|||NOODLES
+汤面|FORM|noodle soup||GLUTEN|||NOODLES
+炒面|FORM|fried noodles|SMOKY=1|GLUTEN|||NOODLES
+凉面|FORM|cold noodles||GLUTEN|||NOODLES
+捞面|FORM|tossed noodles (no soup)||GLUTEN||GD|NOODLES
+伊面|FORM|crispy-fried egg noodles||GLUTEN,EGGS||GD|NOODLES
+米线|FORM|round rice noodles|||||NOODLES
+米粉|FORM|rice noodles|||||NOODLES
+河粉|FORM|flat rice noodles|||||NOODLES
+粉|FORM|rice or starch noodles|||||NOODLES
+肠粉|FORM|steamed rice-noodle rolls|SALTY=1|SOY||GD|NOODLES
+凉粉|FORM|starch jelly noodles, served cold|SPICY=2|||SC|COLD
+凉皮|FORM|cold wheat-starch noodles|SOUR=2,SPICY=2|GLUTEN||SN|NOODLES
+饺子|FORM|dumplings||GLUTEN|||DUMPLINGS
+饺|FORM|dumplings||GLUTEN|||DUMPLINGS
+水饺|FORM|boiled dumplings||GLUTEN|||DUMPLINGS
+蒸饺|FORM|steamed dumplings||GLUTEN|||DUMPLINGS
+煎饺|FORM|pan-fried dumplings|RICH=1|GLUTEN|||DUMPLINGS
+锅贴|FORM|pan-fried dumplings (potstickers)|RICH=1|GLUTEN|||DUMPLINGS
+馄饨|FORM|wontons||GLUTEN|||DUMPLINGS
+云吞|FORM|wontons (Cantonese)||GLUTEN,EGGS||GD|DUMPLINGS
+抄手|FORM|wontons (Sichuan)||GLUTEN||SC|DUMPLINGS
+包子|FORM|steamed buns||GLUTEN|||DUMPLINGS
+包|FORM|bun||GLUTEN|||DUMPLINGS
+小笼包|FORM|soup dumplings||GLUTEN||SH|DUMPLINGS
+小笼|FORM|soup dumplings||GLUTEN||SH|DUMPLINGS
+汤包|FORM|soup-filled buns||GLUTEN|||DUMPLINGS
+烧卖|FORM|shaomai (open-top dumplings)||GLUTEN|||DUMPLINGS
+烧麦|FORM|shaomai (open-top dumplings)||GLUTEN|||DUMPLINGS
+馒头|FORM|plain steamed bun||GLUTEN|||BREAD
+花卷|FORM|twisted steamed roll||GLUTEN|||BREAD
+饼|FORM|flatbread or pancake||GLUTEN|||BREAD
+煎饼|FORM|thin crepe||GLUTEN,EGGS|||BREAD
+馅饼|FORM|stuffed pan-fried pie||GLUTEN|||BREAD
+烧饼|FORM|baked sesame flatbread||GLUTEN,SESAME|||BREAD
+葱油饼|FORM|scallion pancake|RICH=2,PUNGENT=1|GLUTEN|||BREAD
+油条|FORM|fried dough stick|RICH=2|GLUTEN|||BREAD
+馍|FORM|flatbread (Northwest)||GLUTEN||SN|BREAD
+锅盔|FORM|crusty baked flatbread||GLUTEN|||BREAD
+面包|FORM|bread||GLUTEN|||BREAD
+春卷|FORM|spring rolls|RICH=2|GLUTEN|||SNACK
+卷|FORM|roll|||||
+汤|FORM|soup|||||SOUP
+羹|FORM|thick soup|||||SOUP
+火锅|FORM|hotpot (cook raw ingredients at the table)|||||HOTPOT
+锅|FORM|pot (served in a pot)|||||HOTPOT
+煲仔|FORM|clay pot|||||HOTPOT
+冒菜|FORM|single-serving spicy hotpot|SPICY=4,NUMBING=3,RICH=3|||SC|HOTPOT
+麻辣烫|FORM|spicy skewers boiled in broth|SPICY=4,NUMBING=3|||SC|HOTPOT
+串|FORM|skewers|SMOKY=3||||BBQ
+串串|FORM|skewers cooked in spicy broth|SPICY=4,NUMBING=3|||SC|HOTPOT
+丸子|FORM|balls (meatballs)|||||
+丸|FORM|balls|||||
+糕|FORM|cake|SWEET=2||||DESSERT
+酥|FORM|flaky pastry|RICH=2|GLUTEN|||DESSERT
+汤圆|FORM|glutinous rice balls (sweet)|SWEET=4|SESAME|||DESSERT
+元宵|FORM|glutinous rice balls (sweet)|SWEET=4|SESAME|||DESSERT
+粽子|FORM|sticky rice wrapped in leaves|||||RICE
+粽|FORM|sticky rice wrapped in leaves|||||RICE
+冰粉|FORM|jelly dessert with brown sugar syrup|SWEET=3|||SC|DESSERT
+沙拉|FORM|salad|||||COLD
+拼盘|FORM|platter|||||COLD
+套餐|FORM|set meal|||||
+茶|FORM|tea|||||DRINK
+奶茶|FORM|milk tea|SWEET=3|MILK|||DRINK
+酒|FORM|alcoholic drink|||ALCOHOL||DRINK
+啤|FORM|beer||GLUTEN|ALCOHOL||DRINK
+汁|FORM|juice / sauce|||||
+果汁|FORM|fruit juice|SWEET=3||||DRINK
+
+# ---------- cuts and shapes ----------
+丁|CUT|diced|||||
+丝|CUT|shredded|||||
+片|CUT|sliced|||||
+块|CUT|in chunks|||||
+条|CUT|in strips|||||
+末|CUT|minced|||||
+碎|CUT|minced|||||
+球|CUT|in balls|||||
+段|CUT|in sections|||||
+柳|CUT|in strips|||||
+粒|CUT|in small cubes|||||
+泥|CUT|mashed|||||
+茸|CUT|finely minced|||||
+蓉|CUT|finely minced|||||
+排|CUT|cutlet / ribs|||||
+皮|CUT|skin|||||
+
+# ---------- marketing words, sizes, styles ----------
+招牌|STYLE|house special|||||
+特色|STYLE|house speciality|||||
+秘制|STYLE|secret-recipe|||||
+正宗|STYLE|authentic|||||
+家常|STYLE|home-style|||||
+农家|STYLE|farmhouse-style|||||
+私房|STYLE|private-kitchen recipe|||||
+精品|STYLE|premium|||||
+经典|STYLE|classic|||||
+风味|STYLE|local-style|||||
+传统|STYLE|traditional|||||
+老|STYLE|old-style|||||
+外婆|STYLE|grandma-style|||||
+妈妈|STYLE|mum-style|||||
+土|STYLE|rustic / free-range|||||
+野|STYLE|wild|||||
+时令|STYLE|seasonal|||||
+时蔬|INGREDIENT|seasonal vegetables|||||VEGETABLE
+本楼|STYLE|house|||||
+一品|STYLE|top-grade|||||
+八宝|STYLE|"eight treasures" (assorted ingredients)|||||
+三鲜|STYLE|"three delicacies" (assorted, often seafood or meat)|UMAMI=2||||
+什锦|STYLE|assorted|||||
+杂|STYLE|assorted|||||
+大份|STYLE|large portion|||||
+中份|STYLE|medium portion|||||
+小份|STYLE|small portion|||||
+例|STYLE|regular portion|||||
+份|STYLE|portion|||||
+大|STYLE|large|||||
+小|STYLE|small|||||
+碗|STYLE|bowl|||||
+盘|STYLE|plate|||||
+只|STYLE|whole (per piece)|||||
+斤|STYLE|priced per jin (500 g)|||||
+两|STYLE|priced per liang (50 g)|||||
+位|STYLE|per person|||||
+例牌|STYLE|regular portion|||||
+双|STYLE|double / two kinds|||||
+全|STYLE|whole|||||
+鸳鸯|STYLE|two-in-one (e.g. half spicy, half mild)|||||
+金牌|STYLE|gold-medal (house special)|||||
+干|STYLE|dry|||||
+嫩|STYLE|tender|||||
+脆|STYLE|crunchy|||||
+软|STYLE|soft|||||
+铁|STYLE|iron|||||
+素|STYLE|vegetarian|||||VEGETABLE
+
+# ---------- regional styles ----------
+川|REGION|Sichuan-style|SPICY=2,NUMBING=1|||SC|
+川式|REGION|Sichuan-style|SPICY=2,NUMBING=1|||SC|
+湘|REGION|Hunan-style|SPICY=2|||HN|
+湘味|REGION|Hunan-style|SPICY=2|||HN|
+粤|REGION|Cantonese-style||||GD|
+粤式|REGION|Cantonese-style||||GD|
+广式|REGION|Cantonese-style||||GD|
+港式|REGION|Hong Kong-style||||HK|
+台式|REGION|Taiwanese-style||||TW|
+潮式|REGION|Chaozhou (Teochew)-style||||GD|
+潮汕|REGION|Chaoshan (Teochew)-style||||GD|
+客家|REGION|Hakka-style||||GD|
+东江|REGION|Dongjiang (Hakka)-style||||GD|
+东北|REGION|Northeastern-style||||LN|
+北京|REGION|Beijing-style||||BJ|
+老北京|REGION|old Beijing-style||||BJ|
+京|REGION|Beijing-style||||BJ|
+天津|REGION|Tianjin-style||||TJ|
+上海|REGION|Shanghai-style|SWEET=1|||SH|
+本帮|REGION|Shanghai (Benbang)-style|SWEET=2|||SH|
+扬州|REGION|Yangzhou-style||||JS|
+苏式|REGION|Suzhou-style|SWEET=1|||JS|
+无锡|REGION|Wuxi-style|SWEET=2|||JS|
+南京|REGION|Nanjing-style||||JS|
+杭州|REGION|Hangzhou-style||||ZJ|
+西湖|REGION|West Lake (Hangzhou)-style||||ZJ|
+宁波|REGION|Ningbo-style||||ZJ|
+绍兴|REGION|Shaoxing-style||||ZJ|
+徽|REGION|Anhui-style||||AH|
+徽州|REGION|Huizhou (Anhui)-style||||AH|
+闽|REGION|Fujian-style||||FJ|
+福建|REGION|Fujian-style||||FJ|
+福州|REGION|Fuzhou-style||||FJ|
+沙县|REGION|Shaxian-style (Fujian snacks)||||FJ|
+鲁|REGION|Shandong-style||||SD|
+山东|REGION|Shandong-style||||SD|
+青岛|REGION|Qingdao-style||||SD|
+重庆|REGION|Chongqing-style|SPICY=2,NUMBING=2|||CQ|
+成都|REGION|Chengdu-style|SPICY=1,NUMBING=1|||SC|
+四川|REGION|Sichuan-style|SPICY=2,NUMBING=1|||SC|
+贵州|REGION|Guizhou-style|SPICY=2,SOUR=1|||GZ|
+云南|REGION|Yunnan-style||||YN|
+新疆|REGION|Xinjiang-style|PUNGENT=1|||XJ|
+兰州|REGION|Lanzhou-style||||GS|
+西安|REGION|Xi'an-style||||SN|
+陕西|REGION|Shaanxi-style||||SN|
+山西|REGION|Shanxi-style|SOUR=1|||SX|
+武汉|REGION|Wuhan-style||||HB|
+长沙|REGION|Changsha-style|SPICY=2|||HN|
+桂林|REGION|Guilin-style||||GX|
+柳州|REGION|Liuzhou-style||||GX|
+海南|REGION|Hainan-style||||HI|
+蒙古|REGION|Mongolian-style||||NM|
+内蒙|REGION|Inner Mongolian-style||||NM|
+藏式|REGION|Tibetan-style||||XZ|
+延边|REGION|Yanbian (Korean-Chinese)-style||||JL|
+哈尔滨|REGION|Harbin-style||||HL|
+大连|REGION|Dalian-style||||LN|
+澳门|REGION|Macau-style||||MO|
+葡式|REGION|Portuguese (Macau)-style||||MO|
+台湾|REGION|Taiwanese-style||||TW|
+宁夏|REGION|Ningxia-style||||NX|
+清真|STYLE|halal (Muslim)|||||
+
+# ---------- menu section headers (dropped from scans) ----------
+凉菜|HEADER|cold dishes|||||
+冷菜|HEADER|cold dishes|||||
+热菜|HEADER|hot dishes|||||
+主食|HEADER|staple foods|||||
+小吃|HEADER|snacks|||||
+汤类|HEADER|soups|||||
+汤品|HEADER|soups|||||
+汤羹|HEADER|soups|||||
+甜品|HEADER|desserts|||||
+点心|HEADER|dim sum / pastries|||||
+饮料|HEADER|drinks|||||
+饮品|HEADER|drinks|||||
+酒水|HEADER|drinks|||||
+酒水饮料|HEADER|drinks|||||
+特色菜|HEADER|house specialities|||||
+招牌菜|HEADER|house specials|||||
+推荐菜|HEADER|recommended dishes|||||
+店长推荐|HEADER|manager's recommendations|||||
+本店推荐|HEADER|our recommendations|||||
+菜单|HEADER|menu|||||
+菜谱|HEADER|menu|||||
+价目表|HEADER|price list|||||
+荤菜|HEADER|meat dishes|||||
+素菜|HEADER|vegetable dishes|||||
+海鲜类|HEADER|seafood|||||
+家常菜|HEADER|home-style dishes|||||
+烧烤类|HEADER|barbecue|||||
+面食|HEADER|noodles and wheat dishes|||||
+粉面|HEADER|noodles|||||
+早餐|HEADER|breakfast|||||
+锅底|HEADER|hotpot broth bases|||||
+涮菜|HEADER|hotpot ingredients|||||
+# Added after testing on real menu photos (Guangdong, Sichuan, Hong Kong cafes, Shanghai).
+炆|METHOD|braised (Cantonese style)|||||
+盖浇|FORM|served over rice|||||RICE
+浇头|FORM|topping for noodles or rice|||||
+钵钵鸡|FORM|chicken and vegetables on skewers in cold chili-pepper oil|SPICY=3,NUMBING=2,UMAMI=1|SESAME||SC|POULTRY
+臊子|INGREDIENT|minced pork topping|SALTY=2,UMAMI=1||PORK|SN|
+杂酱|INGREDIENT|minced pork in bean sauce|SALTY=2,UMAMI=2|SOY,GLUTEN|PORK|SC|
+海椒|INGREDIENT|chili peppers (Sichuan word)|SPICY=3||||
+虎皮|METHOD|blistered ("tiger skin")|||||
+菜尖|INGREDIENT|tender greens tops|||||VEGETABLE
+凤尾|INGREDIENT|tender lettuce-stem tips|||||VEGETABLE
+猪舌|INGREDIENT|pork tongue|||PORK,OFFAL||MEAT
+舌|INGREDIENT|tongue|||OFFAL||MEAT
+猪头肉|INGREDIENT|pig head meat|||PORK,OFFAL||MEAT
+猪手|INGREDIENT|pig trotters|||PORK||MEAT
+猪脚|INGREDIENT|pig trotters|||PORK||MEAT
+猪颈肉|INGREDIENT|pork jowl|||PORK||MEAT
+猪肠|INGREDIENT|pork intestines|||PORK,OFFAL||MEAT
+鸡脚|INGREDIENT|chicken feet|||POULTRY||POULTRY
+鸡粒|INGREDIENT|diced chicken|||POULTRY||POULTRY
+走地鸡|INGREDIENT|free-range chicken|||POULTRY|GD|POULTRY
+火腩|INGREDIENT|roast pork belly|SALTY=2,UMAMI=1||PORK|GD|MEAT
+腩仔|INGREDIENT|pork belly|||PORK|GD|MEAT
+腩肉|INGREDIENT|pork belly|||PORK||MEAT
+咕噜肉|INGREDIENT|sweet and sour pork|SWEET=3,SOUR=3|GLUTEN,EGGS|PORK|GD|MEAT
+滑蛋|INGREDIENT|silky scrambled egg|SALTY=1|EGGS||GD|
+水蛋|INGREDIENT|steamed egg custard|SALTY=1|EGGS|||
+鱼唇|INGREDIENT|fish lips (gelatinous)||FISH|FISH|GD|SEAFOOD
+花胶|INGREDIENT|dried fish maw|UMAMI=2|FISH|FISH|GD|SEAFOOD
+鱼饼|INGREDIENT|fish cake|SALTY=1|FISH|FISH|GD|SEAFOOD
+鲮鱼|INGREDIENT|dace (mud carp)||FISH|FISH|GD|SEAFOOD
+白贝|INGREDIENT|white clams||MOLLUSCS|SEAFOOD||SEAFOOD
+鱿鱼筒|INGREDIENT|whole squid tube||MOLLUSCS|SEAFOOD||SEAFOOD
+松露|INGREDIENT|truffle|UMAMI=2||||
+黑松露|INGREDIENT|black truffle|UMAMI=2||||
+芦笋|INGREDIENT|asparagus|||||VEGETABLE
+春笋|INGREDIENT|spring bamboo shoots|||||VEGETABLE
+胜瓜|INGREDIENT|angled luffa|||||VEGETABLE
+节瓜|INGREDIENT|hairy gourd|||||VEGETABLE
+贝贝瓜|INGREDIENT|small sweet pumpkin|SWEET=2||||VEGETABLE
+粉葛|INGREDIENT|kudzu root|||||VEGETABLE
+葛|INGREDIENT|kudzu root|||||VEGETABLE
+菜苔|INGREDIENT|flowering greens stems|||||VEGETABLE
+通菜|INGREDIENT|water spinach|||||VEGETABLE
+榄菜|INGREDIENT|preserved olive leaves with mustard greens|SALTY=2,UMAMI=2|||GD|
+指橙|INGREDIENT|finger lime|SOUR=3||||
+紫苏|INGREDIENT|perilla leaves|PUNGENT=1||||
+莲蓬|INGREDIENT|lotus seed pod|||||
+鲜竹|INGREDIENT|fresh tofu skin|SALTY=1|SOY|||TOFU
+枝竹|INGREDIENT|dried tofu-skin sticks||SOY|||TOFU
+菌皇|INGREDIENT|mixed wild mushrooms|UMAMI=3||||
+姬松茸|INGREDIENT|almond mushroom (agaricus)|UMAMI=2||||
+沙姜|INGREDIENT|sand ginger|PUNGENT=1|||GD|
+猪骨|INGREDIENT|pork bones|||PORK||
+腌笃鲜|FORM|Shanghai soup of fresh and cured pork with bamboo shoots|SALTY=2,UMAMI=3||PORK|SH|SOUP
+双皮奶|FORM|double-skin milk pudding|SWEET=3|MILK||GD|DESSERT
+马拉糕|FORM|steamed brown-sugar sponge cake|SWEET=3|GLUTEN,EGGS||GD|DESSERT
+萝卜糕|FORM|pan-fried turnip cake|SALTY=2|||GD|SNACK
+多士|FORM|toast (Hong Kong café)||GLUTEN,MILK||HK|SNACK
+西多士|FORM|Hong Kong French toast|SWEET=3|GLUTEN,EGGS,MILK,PEANUTS||HK|SNACK
+三明治|FORM|sandwich||GLUTEN|||SNACK
+云吞面|FORM|wonton noodle soup|SALTY=2,UMAMI=2|GLUTEN,EGGS,CRUSTACEANS|PORK,SEAFOOD|GD|NOODLES
+阿华田|INGREDIENT|Ovaltine malted drink|SWEET=3|MILK,GLUTEN|||DRINK
+红豆冰|FORM|red bean ice drink|SWEET=3|MILK||HK|DRINK
+奶昔|FORM|milkshake|SWEET=3|MILK|||DRINK
+雪糕|INGREDIENT|ice cream|SWEET=3|MILK|||DESSERT
+可乐|FORM|cola|SWEET=3||||DRINK
+雪碧|FORM|lemon-lime soda|SWEET=3||||DRINK
+王老吉|FORM|herbal tea drink (brand)|SWEET=2,BITTER=1|||GD|DRINK
+加多宝|FORM|herbal tea drink (brand)|SWEET=2,BITTER=1|||GD|DRINK
+矿泉水|FORM|mineral water|||||DRINK
+橙汁|FORM|orange juice|SWEET=2,SOUR=1||||DRINK
+生榨|METHOD|freshly pressed|||||
+冻|METHOD|iced / chilled|||||
+热饮|HEADER|hot drinks|||||
+冻饮|HEADER|cold drinks|||||
+中式小菜|HEADER|Chinese dishes|||||
+午市套餐|HEADER|lunch sets|||||
+下午茶|HEADER|afternoon tea|||||
+新品|STYLE|new on the menu|||||
+特价|STYLE|special price|||||
+原盅|METHOD|double-steamed in its own pot|||||
+煎酿|METHOD|stuffed and pan-fried|||||
+吊烧|METHOD|hung and roasted until crisp|SALTY=2||||
+捞起|METHOD|tossed (Cantonese "lo hei")|||||
+啫啫|METHOD|sizzling in a very hot clay pot|SALTY=2,UMAMI=1|SOY||GD|
+明火|METHOD|slow-simmered over open flame|||||
+唔辣|STYLE|not spicy|||||
+微辣|STYLE|mildly spicy|SPICY=1||||
