@@ -84,15 +84,26 @@ abstract class DishDatabase : RoomDatabase() {
     abstract fun dishDao(): DishDao
 
     companion object {
-        /** Bump together with the database file when the bundled data changes. */
         private const val ASSET_FILE = "dishes.db"
+        private const val PREFS = "dish_database"
+        private const val KEY_INSTALLED = "copied_for_update"
 
-        fun create(context: Context): DishDatabase =
-            Room.databaseBuilder(context, DishDatabase::class.java, "dishes.db")
+        /**
+         * Room copies the bundled file only once, so an app update with new dish data would keep the old copy.
+         * The bundled data is read-only (user data lives in JournalDatabase), so
+         * after every install or update the local copy is deleted and copied again.
+         */
+        fun create(context: Context): DishDatabase {
+            val installed = context.packageManager.getPackageInfo(context.packageName, 0).lastUpdateTime
+            val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            if (prefs.getLong(KEY_INSTALLED, -1L) != installed) {
+                context.deleteDatabase("dishes.db")
+                prefs.edit().putLong(KEY_INSTALLED, installed).apply()
+            }
+            return Room.databaseBuilder(context, DishDatabase::class.java, "dishes.db")
                 .createFromAsset(ASSET_FILE)
-                // The dish data is read-only and lives in the APK: when a new app version
-                // ships a new file, just replace the local copy. User data is in JournalDatabase.
                 .fallbackToDestructiveMigration(dropAllTables = true)
                 .build()
+        }
     }
 }
