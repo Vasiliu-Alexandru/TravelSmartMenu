@@ -57,6 +57,21 @@ class MenuRegressionTest {
             ?: throw AssertionError("$name: no line '$key' in ${keysOf(name)}")
 
     @Test
+    fun tickBoxMenu_boxesSlogansAndPriceBitsAreNotDishes() {
+        val keys = keysOf("u01")
+        // Tick boxes (read as 口 or □) are removed and split two dishes read as one line.
+        assertTrue(keys.contains("清炒菜心") && keys.contains("意大利粉"))
+        assertEquals("22元/例", line("u01", "清炒菜心").line.price)
+        // Pieces of prices, order rules and the slogan are not dishes.
+        for (junk in listOf("半打", "个起", "位口")) assertTrue(junk, junk !in keys)
+        assertTrue(keys.none { it.startsWith("说好话") })
+        // Fixed misreads: 妙饭 -> 炒饭, 主豆 -> 土豆, 牛莠 -> 牛蒡.
+        assertTrue(keys.containsAll(listOf("福田炒饭", "清炒土豆丝", "牛蒡茶")))
+        // 银丝 (fine strands) is explained, not "corrected" to 鸡丝 (chicken).
+        assertEquals(MatchType.BREAKDOWN, line("u01", "银丝炒面").match.type)
+    }
+
+    @Test
     fun sichuanNoodleShop_knownDishesAndNoFalseNearMatches() {
         assertEquals("鱼香肉丝", dishOf("m01", "鱼香肉丝"))
         // 牛肉炒饭 (beef fried rice) makes complete sense; it must not be "corrected" to 腊肉炒饭.

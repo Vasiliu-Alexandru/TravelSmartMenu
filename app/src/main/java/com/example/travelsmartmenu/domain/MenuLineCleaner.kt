@@ -21,7 +21,7 @@ class MenuLineCleaner(
     private val headers: Set<String>,
 ) {
     fun clean(rawLines: List<String>): List<MenuLine> =
-        rawLines.flatMap(::splitLine).flatMap(::splitAtNotes).mapNotNull(::toMenuLine).distinctBy { it.key }
+        rawLines.flatMap { CHECKBOX.split(it) }.flatMap(::splitLine).flatMap(::splitAtNotes).mapNotNull(::toMenuLine).distinctBy { it.key }
 
     /** "酸菜鱼(微辣)话梅骨": a note in brackets followed by more text ends one dish and starts the next. */
     private fun splitAtNotes(piece: Pair<String, String?>): List<Pair<String, String?>> {
@@ -50,14 +50,16 @@ class MenuLineCleaner(
 
     private fun toMenuLine(piece: Pair<String, String?>): MenuLine? {
         val (name, price) = piece
-        val display = name
+        val display = OcrFixes.apply(name)
             .replace(ITEM_NUMBER, "")
             .replace(PORTION, "")
             .replace(LEADER_DOTS, " ")
             .trim(' ', '.', '-', '_', ':', '：', '·', '、', '|', '/')
         val key = text.normalise(display).filter(ChineseText::isHan)
         if (key.length < 2 || key.length > 20) return null
-        if (key in headers || NOISE.any { key.contains(it) }) return null
+        if (key in headers || key in NOISE_EXACT || NOISE.any { key.contains(it) }) return null
+        // Slogans and long notes: dish names are short, and a long line without a price is not a dish.
+        if (price == null && key.length >= 12) return null
         // Section headers such as 面食类 / 炒饭类米线类 / 精品系列
         if (key.endsWith("类") || key.endsWith("系列")) return null
         if (ChineseText.hanCount(display) * 2 < display.count { it.isLetter() } / 3) return null
@@ -73,10 +75,11 @@ class MenuLineCleaner(
     private fun tidyPrice(price: String): String = price.replace(" ", "")
 
     companion object {
-        private const val UNITS = "份|斤|两|位|只|例|碗|盘|串|个|打|瓶|杯|锅|条|根|笼|屉|g|克"
+        /** 列 is a common misread of 例. */
+        private const val UNITS = "半打|份|斤|两|位|只|例|列|碗|盘|串|个|打|瓶|罐|杯|壶|锅|条|根|笼|屉|g|克"
 
         /** Units glued to a price without a slash (5元份); 册 and 冊 are common misreads of 份. */
-        private const val GLUED_UNITS = "份|册|冊|例|位|只|碗|盘|串|个|斤|两|条"
+        private const val GLUED_UNITS = "半打|份|册|冊|例|列|位|只|碗|盘|串|个|斤|两|条|瓶|罐|杯|壶|打"
 
         /**
          * ¥38, ￥38.5, $58, 38元, 38元/份, 5元份, 38/斤, 时价, 38.00 (a number not followed by a Chinese character),
@@ -105,6 +108,15 @@ class MenuLineCleaner(
         /** A closed bracket note followed by at least two more Chinese characters. */
         private val NOTE_THEN_DISH = Regex("""^(.*?[\p{IsHan}].*?[（(][^）)]{1,8}[)）])\s*(?=\p{IsHan}{2})""")
 
+        /**
+         * Tick boxes printed before each dish (read as 口 or □), which also separate dishes on one line.
+         * Not before 口水 (口水鸡), 口蘑, 口味, 口条 (tongue), 口袋.
+         */
+        private val CHECKBOX = Regex("""(?:^|(?<=[\s|元瓶位例份打罐个]))\s*[口□☐■](?![水蘑味条袋])(?=\s*[\p{IsHan}\d])""")
+
+        /** Pieces of prices or order rules read as separate lines. */
+        private val NOISE_EXACT = setOf("半打", "打", "起", "个起", "位", "份", "位口", "口位")
+
         /** Restaurant boilerplate that is never a dish. */
         private val NOISE = listOf(
             "电话", "地址", "营业时间", "欢迎光临", "谢谢", "微信", "扫码", "买单", "服务费", "茶位",
@@ -112,6 +124,7 @@ class MenuLineCleaner(
             "温馨提示", "图片仅供参考", "最低消费", "包间", "营业", "支付",
             "食品安全", "等级", "公示", "监督", "管理局", "卫生", "吸烟", "商家", "免费", "价目", "供应",
             "执照", "检查", "招聘", "有限公司", "实际", "投诉", "解释权", "所有权", "限一人", "均配", "包括",
+            "个起", "密码", "客服", "公众号", "优惠", "仅供参考", "以实物", "由话",
         )
     }
 }

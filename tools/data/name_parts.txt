@@ -831,3 +831,33 @@ XO酱|FLAVOUR|in XO sauce (dried seafood and chili)|UMAMI=4,SPICY=2|CRUSTACEANS,
 明火|METHOD|slow-simmered over open flame|||||
 唔辣|STYLE|not spicy|||||
 微辣|STYLE|mildly spicy|SPICY=1||||
+银丝|CUT|fine-shredded|||||
+金银|STYLE|"gold and silver": half fried, half steamed|||||
+金丝|CUT|golden-shredded|||||
+窝窝头|FORM|steamed cornbread bun|SWEET=1||||BREAD
+窝头|FORM|steamed cornbread bun|SWEET=1||||BREAD
+三宝|STYLE|"three treasures" (assorted ingredients)|||||
+五谷|INGREDIENT|mixed grains|||||RICE
+杂粮|INGREDIENT|mixed grains|||||RICE
+斋|STYLE|Buddhist vegetarian|||||VEGETABLE
+素食|STYLE|vegetarian|||||VEGETABLE
+黄耳|INGREDIENT|golden ear fungus|UMAMI=1||||SOUP
+杂菌|INGREDIENT|mixed mushrooms|UMAMI=3||||VEGETABLE
+竹荪|INGREDIENT|bamboo fungus|UMAMI=2||||SOUP
+荞麦|INGREDIENT|buckwheat|BITTER=1||||
+牛蒡|INGREDIENT|burdock root|BITTER=1||||
+胎菊|INGREDIENT|chrysanthemum bud tea|BITTER=1||||DRINK
+菊花|INGREDIENT|chrysanthemum|BITTER=1||||DRINK
+普洱|INGREDIENT|pu'er tea|BITTER=2||||DRINK
+麦汁|FORM|malt drink|SWEET=2|GLUTEN|||DRINK
+山楂|INGREDIENT|hawthorn (sweet-sour)|SOUR=3,SWEET=2||||
+特饮|FORM|special drink|SWEET=2||||DRINK
+饮|FORM|drink|||||DRINK
+露|FORM|sweet soup or drink|SWEET=2||||DESSERT
+意大利粉|FORM|spaghetti (Western-style pasta)||GLUTEN|||WESTERN
+意大利面|FORM|spaghetti (Western-style pasta)||GLUTEN|||WESTERN
+豆苗|INGREDIENT|pea shoots|||||VEGETABLE
+馍卷|FORM|rolled flatbread||GLUTEN|||BREAD
+烙馍|FORM|thin griddle flatbread||GLUTEN||HA|BREAD
+核桃包|FORM|walnut-shaped bun||GLUTEN|||BREAD
+南瓜饼|FORM|pumpkin pancake (sweet)|SWEET=3|GLUTEN|||DESSERT

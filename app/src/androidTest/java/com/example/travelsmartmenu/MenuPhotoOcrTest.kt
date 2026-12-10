@@ -25,8 +25,11 @@ class MenuPhotoOcrTest {
     @Test
     fun ocrAllMenuPhotos() = runBlocking {
         val app = InstrumentationRegistry.getInstrumentation().targetContext.applicationContext as TravelSmartMenuApp
-        val dir = File(app.getExternalFilesDir(null), "menus")
-        val photos = dir.listFiles { f -> f.extension.lowercase() in setOf("jpg", "jpeg", "png") }?.sorted().orEmpty()
+        // Photos pushed by adb into external storage are not always readable by the app (newer Android);
+        // then copy them with: adb shell run-as com.example.travelsmartmenu cp /data/local/tmp/x.jpg files/menus/
+        val dir = listOf(File(app.getExternalFilesDir(null), "menus"), File(app.filesDir, "menus"))
+            .firstOrNull { d -> d.listFiles()?.isNotEmpty() == true } ?: File(app.getExternalFilesDir(null), "menus")
+        val photos = dir.listFiles { f -> f.extension.lowercase() in setOf("jpg", "jpeg", "png", "webp") }?.sorted().orEmpty()
         assumeTrue("no photos in $dir", photos.isNotEmpty())
 
         val knowledge = app.container.dishes.knowledge()
