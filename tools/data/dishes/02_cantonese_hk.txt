@@ -1,0 +1,387 @@
+# Cantonese (Guangdong) and Hong Kong. Written from general knowledge; please review allergens.
+
+## 烧鹅 | Roast Goose | Gâscă la proțap | POULTRY | GD
+alias: 深井烧鹅, 明炉烧鹅, 烧鹅饭
+f: SALTY=3 SWEET=1 RICH=4 UMAMI=3
+a: SOY GLUTEN
+d: POULTRY
+en: Goose roasted until the skin is crisp and lacquered, chopped on the bone and served with sour plum sauce. A star of Cantonese roast-meat shops.
+ro: Gâscă friptă până când pielea e crocantă și lucioasă, tăiată cu os și servită cu sos de prune acre. Vedeta prăvăliilor cantoneze cu carne friptă.
+i: goose, five-spice, soy sauce, maltose, plum sauce | gâscă, cinci condimente, sos de soia, malț, sos de prune
+
+## 烧肉 | Crispy Roast Pork Belly | Piept de porc cu șorici crocant | MEAT | GD
+alias: 脆皮烧肉, 火腩, 烧腩
+f: SALTY=3 RICH=5 UMAMI=3
+a: -
+d: PORK
+en: Pork belly roasted until the skin puffs into a crackling layer, cut into cubes and eaten with mustard or sugar.
+ro: Piept de porc fript până când șoriciul se umflă într-un strat crocant, tăiat cuburi și mâncat cu muștar sau zahăr.
+i: pork belly, salt, five-spice | piept de porc, sare, cinci condimente
+
+## 豉油鸡 | Soy Sauce Chicken | Pui în sos de soia | POULTRY | GD
+alias: 玫瑰豉油鸡, 豉油鸡饭
+f: SALTY=3 SWEET=2 UMAMI=3
+a: SOY GLUTEN
+d: POULTRY
+en: A whole chicken poached in a sweet soy and spice liquor until dark and glossy, served chopped at room temperature.
+ro: Un pui întreg fiert într-un sos dulce de soia cu condimente până devine închis la culoare și lucios, servit tăiat, la temperatura camerei.
+i: chicken, soy sauce, rock sugar, star anise, rose wine | pui, sos de soia, zahăr candel, anason stelat, vin de trandafir
+d: POULTRY ALCOHOL
+
+## 烧腊饭 | Roast Meat on Rice | Carne friptă cu orez | RICE | GD
+alias: 双拼饭, 叉烧饭, 烧味饭, 三拼饭
+f: SALTY=3 SWEET=2 RICH=3 UMAMI=3
+a: SOY GLUTEN
+d: PORK POULTRY
+en: Rice topped with one, two or three roast meats (char siu, roast pork, roast duck or goose, soy chicken) and a little sauce and greens.
+ro: Orez cu una, două sau trei feluri de carne friptă (char siu, porc, rață sau gâscă, pui în soia), puțin sos și verdețuri.
+i: rice, char siu pork, roast duck, soy sauce chicken, greens | orez, porc char siu, rață friptă, pui în sos de soia, verdețuri
+
+## 干炒牛河 | Dry-Fried Beef Ho Fun | Tăiței de orez cu vită | NOODLES | GD
+alias: 干炒牛肉河, 炒牛河
+f: SALTY=3 UMAMI=3 RICH=3 SMOKY=2
+a: SOY GLUTEN
+d: BEEF
+en: Wide rice noodles stir-fried over a fierce flame with beef, bean sprouts and dark soy, so they pick up a smoky "wok breath".
+ro: Tăiței lați de orez căliți la flacără foarte mare cu vită, germeni de fasole și soia închisă, așa că prind un gust afumat de wok.
+i: wide rice noodles, beef, bean sprouts, scallion, dark soy sauce | tăiței lați de orez, vită, germeni de fasole, ceapă verde, sos de soia închis
+
+## 云吞面 | Wonton Noodles | Tăiței cu wonton | NOODLES | GD
+alias: 鲜虾云吞面, 云吞捞面, 净云吞
+f: SALTY=2 UMAMI=4
+a: GLUTEN EGGS CRUSTACEANS FISH SOY
+d: PORK SEAFOOD FISH
+en: Thin springy egg noodles and shrimp wontons in a clear broth made with dried flounder and shrimp roe. The Hong Kong classic.
+ro: Tăiței subțiri și elastici cu ou și wonton cu creveți, într-o supă limpede făcută cu calcan uscat și icre de creveți. Clasicul din Hong Kong.
+i: egg noodles, shrimp and pork wontons, dried flounder broth, chives | tăiței cu ou, wonton cu creveți și porc, supă de calcan uscat, arpagic
+
+## 牛腩面 | Beef Brisket Noodles | Tăiței cu piept de vită | NOODLES | HK
+alias: 柱侯牛腩面, 清汤牛腩面, 咖喱牛腩
+f: SALTY=3 UMAMI=4 RICH=3 SWEET=1
+a: GLUTEN EGGS SOY
+d: BEEF
+en: Egg noodles with chunks of beef brisket braised for hours, either clear-broth or in a dark chu hou bean sauce.
+ro: Tăiței cu ou și bucăți de piept de vită înăbușit ore întregi, fie în supă limpede, fie în sos închis chu hou.
+i: egg noodles, beef brisket, chu hou sauce, star anise, radish | tăiței cu ou, piept de vită, sos chu hou, anason stelat, ridiche
+v: HK | 清汤牛腩 | Clear-broth style | Stil cu supă limpede | Brisket in a clear, peppery broth with radish; lighter. | Piept de vită într-o supă limpede, piperată, cu ridiche; mai ușor. | SALTY=2 UMAMI=4 PUNGENT=1
+v: GD | 柱侯牛腩 | Chu hou braise | Înăbușit chu hou | Darker and sweeter, braised in fermented bean sauce. | Mai închis și mai dulce, înăbușit în sos de fasole fermentată. | SALTY=3 SWEET=2 UMAMI=4 RICH=3 FERMENTED=2
+
+## 及第粥 | Jidi Congee (Pork Offal Porridge) | Congee Jidi (cu organe de porc) | RICE | GD
+alias: 状元及第粥
+f: SALTY=2 UMAMI=4
+a: -
+d: PORK OFFAL
+en: Smooth Cantonese rice porridge cooked with pork liver, kidney, intestine and meatballs, finished with ginger and scallion.
+ro: Terci cantonez fin de orez gătit cu ficat, rinichi, intestin și chiftele de porc, cu ghimbir și ceapă verde.
+i: rice, pork liver, pork kidney, pork intestine, pork meatballs, ginger | orez, ficat de porc, rinichi de porc, intestin de porc, chiftele de porc, ghimbir
+
+## 艇仔粥 | Sampan Congee | Congee „de barcă” | RICE | GD
+alias: 艇仔粥
+f: SALTY=2 UMAMI=4
+a: FISH MOLLUSCS PEANUTS GLUTEN
+d: FISH SEAFOOD PORK
+en: Congee once sold from boats in Guangzhou, with fish, squid, pork skin, peanuts and crisp fried dough.
+ro: Congee vândut cândva din bărci în Guangzhou, cu pește, calmar, șorici, alune și aluat prăjit crocant.
+i: rice, fish slices, squid, pork skin, peanuts, fried dough | orez, felii de pește, calmar, șorici, alune, aluat prăjit
+
+## 生滚鱼片粥 | Fresh Fish Congee | Congee cu pește | RICE | GD
+alias: 鱼片粥, 鱼腩粥, 生滚粥
+f: SALTY=2 UMAMI=3
+a: FISH
+d: FISH
+en: Raw fish slices cooked in boiling congee at the last moment so they stay silky, with ginger and scallion.
+ro: Felii de pește crud gătite în congee clocotit chiar la final, ca să rămână mătăsoase, cu ghimbir și ceapă verde.
+i: rice, fish slices, ginger, scallion | orez, felii de pește, ghimbir, ceapă verde
+
+## 油条 | Youtiao (Fried Dough Stick) | Youtiao (baton de aluat prăjit) | BREAD | -
+alias: 油炸鬼, 炸两, 老油条
+f: SALTY=1 RICH=3
+a: GLUTEN
+d: -
+en: A long, airy stick of fried dough eaten at breakfast with congee or soy milk. In Cantonese shops it is also wrapped in a rice roll (炸两).
+ro: Un baton lung și aerat de aluat prăjit, mâncat la micul-dejun cu congee sau lapte de soia. În localurile cantoneze se învelește și într-o ruladă de orez (炸两).
+i: wheat flour, oil, salt | făină de grâu, ulei, sare
+
+## 豆浆 | Soy Milk | Lapte de soia | DRINK | -
+alias: 甜豆浆, 咸豆浆, 热豆浆, 冻豆浆
+f: SWEET=2
+a: SOY
+d: -
+en: Fresh soybean milk, hot or cold, usually sweetened. In Shanghai and Taiwan a savoury version with vinegar and dried shrimp is also common.
+ro: Lapte proaspăt de soia, cald sau rece, de obicei îndulcit. În Shanghai și Taiwan e comună și o variantă sărată, cu oțet și creveți uscați.
+i: soybeans, water, sugar | boabe de soia, apă, zahăr
+v: SH | 咸豆浆 | Savoury Shanghai style | Varianta sărată din Shanghai | Curdled with vinegar, with dried shrimp, pickles and youtiao; salty. | Închegat cu oțet, cu creveți uscați, murături și youtiao; sărat. | SALTY=3 SOUR=1 UMAMI=3 | SOY CRUSTACEANS GLUTEN | SEAFOOD
+
+## 菠萝包 | Pineapple Bun | Chiflă „ananas” | BREAD | HK
+alias: 菠萝油, 菠萝面包
+f: SWEET=3 RICH=3
+a: GLUTEN EGGS MILK
+d: -
+en: A soft sweet bun with a crackly sugar crust that looks like pineapple skin (there is no pineapple). With a slab of cold butter it becomes 菠萝油.
+ro: O chiflă moale și dulce cu o crustă crocantă de zahăr care seamănă cu coaja de ananas (nu conține ananas). Cu o felie de unt rece devine 菠萝油.
+i: wheat flour, sugar, butter, eggs, milk | făină de grâu, zahăr, unt, ouă, lapte
+
+## 蛋挞 | Egg Tart | Tartă cu ou | DESSERT | HK
+alias: 葡挞, 葡式蛋挞, 酥皮蛋挞
+f: SWEET=3 RICH=3
+a: GLUTEN EGGS MILK
+d: -
+en: A small pastry shell filled with smooth baked egg custard. Hong Kong tarts are yellow and glossy; Macau (Portuguese) tarts are caramelised on top.
+ro: O coajă mică de aluat umplută cu cremă fină de ou coaptă. Cele din Hong Kong sunt galbene și lucioase; cele din Macao (portugheze) sunt caramelizate deasupra.
+i: wheat flour, butter, eggs, sugar, milk | făină de grâu, unt, ouă, zahăr, lapte
+v: MO | 葡挞 | Macau Portuguese tart | Tarta portugheză din Macao | Flaky puff pastry, creamier filling with burnt caramel spots. | Foietaj, cremă mai bogată cu pete de caramel ars. | SWEET=3 RICH=4
+
+## 港式奶茶 | Hong Kong Milk Tea | Ceai cu lapte din Hong Kong | DRINK | HK
+alias: 丝袜奶茶, 奶茶, 冻奶茶, 热奶茶
+f: SWEET=2 BITTER=2 RICH=2
+a: MILK
+d: -
+en: Strong black tea strained through a cloth "silk stocking" and mixed with evaporated or condensed milk. Smooth and strong.
+ro: Ceai negru tare strecurat printr-o pânză („ciorap de mătase”) și amestecat cu lapte evaporat sau condensat. Catifelat și tare.
+i: black tea, evaporated milk, sugar | ceai negru, lapte evaporat, zahăr
+
+## 鸳鸯 | Yuenyeung (Coffee and Tea) | Yuenyeung (cafea cu ceai) | DRINK | HK
+alias: 冻鸳鸯, 热鸳鸯, 鸳鸯奶茶
+f: SWEET=2 BITTER=3 RICH=2
+a: MILK
+d: -
+en: Hong Kong café drink of coffee mixed with milk tea, hot or iced.
+ro: Băutura cafenelelor din Hong Kong: cafea amestecată cu ceai cu lapte, caldă sau cu gheață.
+i: coffee, black tea, evaporated milk, sugar | cafea, ceai negru, lapte evaporat, zahăr
+
+## 柠檬茶 | Lemon Tea | Ceai cu lămâie | DRINK | HK
+alias: 冻柠茶, 热柠茶, 柠茶, 港式柠檬茶, 手打柠檬茶
+f: SOUR=3 SWEET=2 BITTER=1
+a: -
+d: -
+en: Black tea with several lemon slices, usually iced and sweetened; you crush the lemon with the spoon.
+ro: Ceai negru cu mai multe felii de lămâie, de obicei cu gheață și îndulcit; zdrobești lămâia cu lingurița.
+i: black tea, lemon, sugar syrup | ceai negru, lămâie, sirop de zahăr
+
+## 西多士 | Hong Kong French Toast | Pâine prăjită franțuzească din Hong Kong | SNACK | HK
+alias: 法兰西多士, 花生酱西多士
+f: SWEET=3 RICH=4
+a: GLUTEN EGGS MILK PEANUTS
+d: -
+en: Two slices of bread with peanut butter, dipped in egg, deep-fried and served with butter and golden syrup.
+ro: Două felii de pâine cu unt de arahide, trecute prin ou, prăjite în ulei și servite cu unt și sirop.
+i: white bread, peanut butter, eggs, butter, syrup | pâine albă, unt de arahide, ouă, unt, sirop
+
+## 餐蛋面 | Luncheon Meat and Egg Noodles | Tăiței cu carne presată și ou | NOODLES | HK
+alias: 餐蛋公仔面, 餐蛋出前一丁, 火腿通粉, 沙爹牛肉面
+f: SALTY=3 UMAMI=2 RICH=2
+a: GLUTEN EGGS SOY
+d: PORK
+en: Instant noodles in broth topped with fried luncheon meat and a fried egg. Standard Hong Kong café breakfast.
+ro: Tăiței instant în supă cu carne presată prăjită și un ou ochi. Micul-dejun obișnuit în cafenelele din Hong Kong.
+i: instant wheat noodles, luncheon meat, egg, broth | tăiței instant de grâu, carne presată, ou, supă
+
+## 焗猪扒饭 | Baked Pork Chop Rice | Orez cu cotlet de porc la cuptor | RICE | HK
+alias: 焗猪扒饭, 茄汁焗猪扒饭
+f: SWEET=2 SOUR=2 SALTY=2 RICH=3
+a: GLUTEN EGGS MILK
+d: PORK
+en: Egg fried rice topped with a fried pork chop, tomato sauce and cheese, then baked. A Hong Kong café staple.
+ro: Orez prăjit cu ou, acoperit cu un cotlet de porc prăjit, sos de roșii și brânză, apoi gratinat. Un clasic al cafenelelor din Hong Kong.
+i: rice, egg, pork chop, tomato sauce, cheese, onion | orez, ou, cotlet de porc, sos de roșii, brânză, ceapă
+
+## 咖喱鱼蛋 | Curry Fish Balls | Chiftele de pește cu curry | SNACK | HK
+alias: 鱼蛋, 咖喱鱼丸
+f: SPICY=2 SALTY=2 SWEET=1 UMAMI=2
+a: FISH
+d: FISH
+en: Bouncy fish balls simmered in a mild curry sauce and sold on skewers on Hong Kong streets.
+ro: Chiftele elastice de pește fierte într-un sos blând de curry, vândute pe bețe pe străzile din Hong Kong.
+i: fish balls, curry sauce | chiftele de pește, sos de curry
+
+## 鸡蛋仔 | Egg Waffle | Gofră cu ou (bule) | DESSERT | HK
+alias: 格仔饼
+f: SWEET=3 RICH=2
+a: GLUTEN EGGS MILK
+d: -
+en: A waffle made of little egg-batter bubbles, crisp outside and soft inside. Hong Kong street snack.
+ro: O gofră din bule mici de aluat cu ou, crocantă afară și moale înăuntru. Gustare de stradă din Hong Kong.
+i: wheat flour, eggs, sugar, evaporated milk | făină de grâu, ouă, zahăr, lapte evaporat
+
+## 蒸排骨 | Steamed Spare Ribs with Black Bean | Coaste la abur cu fasole neagră | DUMPLINGS | GD
+alias: 豉汁蒸排骨, 豉汁排骨
+f: SALTY=3 UMAMI=3 FERMENTED=2 RICH=2
+a: SOY GLUTEN
+d: PORK
+en: Small pieces of pork rib steamed with fermented black beans and garlic. A dim sum basket.
+ro: Bucăți mici de coaste de porc gătite la abur cu fasole neagră fermentată și usturoi. Un coșuleț de dim sum.
+i: pork spare ribs, fermented black beans, garlic, chili, soy sauce | coaste de porc, fasole neagră fermentată, usturoi, ardei iute, sos de soia
+
+## 凤爪 | Chicken Feet (Phoenix Claws) | Labe de pui („gheare de phoenix”) | DUMPLINGS | GD
+alias: 豉汁凤爪, 豉汁蒸凤爪, 卤凤爪, 泡椒凤爪
+f: SALTY=3 SWEET=1 UMAMI=3 RICH=3
+a: SOY GLUTEN
+d: POULTRY OFFAL
+en: Chicken feet fried, braised and steamed in black bean sauce until the skin is soft and gelatinous. You nibble the skin off the bones.
+ro: Labe de pui prăjite, înăbușite și gătite la abur în sos de fasole neagră până pielea devine moale și gelatinoasă. Ronțăi pielea de pe oase.
+i: chicken feet, fermented black beans, garlic, soy sauce | labe de pui, fasole neagră fermentată, usturoi, sos de soia
+v: SC | 泡椒凤爪 | Sichuan pickled-chili style | Stilul Sichuan cu ardei murați | Served cold, crunchy and sour-spicy from pickled chilies. | Servite reci, crocante, acrișoare și iuți de la ardeii murați. | SOUR=3 SPICY=3 SALTY=2 | - | POULTRY OFFAL
+
+## 叉烧包 | Char Siu Bun | Chiflă cu char siu | DUMPLINGS | GD
+alias: 叉烧包子, 蚝油叉烧包
+f: SWEET=3 SALTY=2 UMAMI=2 RICH=2
+a: GLUTEN SOY
+d: PORK
+en: A fluffy steamed bun that splits open at the top, filled with sweet barbecued pork in sauce.
+ro: O chiflă pufoasă la abur, crăpată deasupra, umplută cu porc la grătar dulce, în sos.
+i: wheat flour, char siu pork, oyster sauce, sugar | făină de grâu, porc char siu, sos de stridii, zahăr
+a: GLUTEN SOY MOLLUSCS
+
+## 流沙包 | Custard Lava Bun | Chiflă cu cremă de gălbenuș | DESSERT | GD
+alias: 奶黄包, 流沙奶黄包
+f: SWEET=3 SALTY=1 RICH=4
+a: GLUTEN EGGS MILK
+d: -
+en: Steamed bun filled with salted egg yolk custard that flows out when opened. 奶黄包 is the firmer, non-runny version.
+ro: Chiflă la abur umplută cu cremă de gălbenuș sărat care curge când o deschizi. 奶黄包 e varianta mai fermă, care nu curge.
+i: wheat flour, salted egg yolk, butter, milk, sugar | făină de grâu, gălbenuș sărat, unt, lapte, zahăr
+
+## 糯米鸡 | Lotus Leaf Sticky Rice | Orez lipicios în frunză de lotus | DUMPLINGS | GD
+alias: 珍珠鸡, 荷叶饭
+f: SALTY=3 UMAMI=3 RICH=3
+a: SOY GLUTEN MOLLUSCS
+d: POULTRY PORK
+en: Glutinous rice with chicken, Chinese sausage and mushroom, wrapped in a lotus leaf and steamed. The leaf is not eaten.
+ro: Orez glutinos cu pui, cârnați chinezești și ciuperci, învelit într-o frunză de lotus și gătit la abur. Frunza nu se mănâncă.
+i: glutinous rice, chicken, Chinese sausage, shiitake, oyster sauce, lotus leaf | orez glutinos, pui, cârnați chinezești, shiitake, sos de stridii, frunză de lotus
+
+## 萝卜糕 | Turnip Cake | Prăjitură de ridiche | DUMPLINGS | GD
+alias: 煎萝卜糕, 腊味萝卜糕, 萝卜糕
+f: SALTY=3 UMAMI=3 RICH=2
+a: CRUSTACEANS SOY
+d: PORK SEAFOOD
+en: Grated white radish set with rice flour, Chinese sausage and dried shrimp, cut into slabs and pan-fried.
+ro: Ridiche albă rasă legată cu făină de orez, cârnați chinezești și creveți uscați, tăiată felii și prăjită în tigaie.
+i: white radish, rice flour, Chinese sausage, dried shrimp, shiitake | ridiche albă, făină de orez, cârnați chinezești, creveți uscați, shiitake
+
+## 春卷 | Spring Rolls | Rulouri de primăvară | SNACK | -
+alias: 炸春卷, 春卷皮
+f: SALTY=2 RICH=3
+a: GLUTEN SOY
+d: PORK
+en: Thin wheat wrappers rolled around shredded vegetables and often pork, deep-fried until crisp.
+ro: Foi subțiri de grâu rulate în jurul legumelor tăiate fâșii și adesea porc, prăjite până devin crocante.
+i: wheat wrapper, cabbage, carrot, mushroom, pork | foaie de grâu, varză, morcov, ciuperci, porc
+
+## 咸水角 | Ham Sui Gok (Fried Glutinous Dumpling) | Ham Sui Gok (găluște prăjite) | DUMPLINGS | GD
+alias: 咸水角
+f: SWEET=2 SALTY=2 RICH=3
+a: CRUSTACEANS SOY
+d: PORK SEAFOOD
+en: Football-shaped glutinous rice dumplings, deep-fried so the shell is crisp, chewy and slightly sweet, filled with pork and dried shrimp.
+ro: Găluște de orez glutinos în formă de minge de rugby, prăjite, cu coaja crocantă, elastică și ușor dulce, umplute cu porc și creveți uscați.
+i: glutinous rice flour, pork, dried shrimp, shiitake | făină de orez glutinos, porc, creveți uscați, shiitake
+
+## 马拉糕 | Ma Lai Go (Steamed Sponge Cake) | Ma Lai Go (pandișpan la abur) | DESSERT | GD
+alias: 马来糕
+f: SWEET=3 RICH=2
+a: GLUTEN EGGS MILK
+d: -
+en: A tall, soft brown-sugar sponge cake steamed in a basket; light and not too sweet.
+ro: Un pandișpan înalt și moale cu zahăr brun, gătit la abur într-un coș; ușor și nu prea dulce.
+i: wheat flour, eggs, brown sugar, butter, milk | făină de grâu, ouă, zahăr brun, unt, lapte
+
+## 双皮奶 | Double-Skin Milk Pudding | Budincă de lapte „cu două pelicule” | DESSERT | GD
+alias: 顺德双皮奶, 姜撞奶
+f: SWEET=3 RICH=3
+a: MILK EGGS
+d: -
+en: A silky steamed pudding of buffalo milk and egg white with two skins on top. From Shunde, Guangdong.
+ro: O budincă fină la abur din lapte de bivoliță și albuș, cu două pelicule deasupra. Din Shunde, Guangdong.
+i: buffalo milk, egg whites, sugar | lapte de bivoliță, albușuri, zahăr
+
+## 杨枝甘露 | Mango Pomelo Sago | Mango cu pomelo și sago | DESSERT | HK
+alias: 杨枝金露
+f: SWEET=3 SOUR=1 RICH=2
+a: MILK
+d: -
+en: A cold dessert soup of mango purée, coconut milk, pomelo pulp and sago pearls. Invented in Hong Kong in the 1980s.
+ro: Un desert rece, ca o supă, din piure de mango, lapte de cocos, pulpă de pomelo și perle de sago. Inventat în Hong Kong în anii 1980.
+i: mango, pomelo, sago, coconut milk, evaporated milk | mango, pomelo, sago, lapte de cocos, lapte evaporat
+
+## 蚝油生菜 | Lettuce with Oyster Sauce | Salată verde cu sos de stridii | VEGETABLE | GD
+alias: 白灼生菜, 蒜蓉生菜, 白灼菜心, 蚝油菜心, 油菜
+f: SALTY=2 UMAMI=3
+a: MOLLUSCS SOY GLUTEN
+d: -
+en: Lettuce or choy sum blanched briefly and dressed with oyster sauce or garlic. The standard green vegetable on a Cantonese table.
+ro: Salată verde sau choy sum opărite scurt și stropite cu sos de stridii sau usturoi. Leguma verde obișnuită pe o masă cantoneză.
+i: lettuce or choy sum, oyster sauce, garlic, oil | salată verde sau choy sum, sos de stridii, usturoi, ulei
+
+## 豉汁蒸鱼 | Steamed Fish with Soy and Scallion | Pește la abur cu soia și ceapă verde | SEAFOOD | GD
+alias: 清蒸鱼, 清蒸鲈鱼, 清蒸石斑, 清蒸桂花鱼, 葱油蒸鱼
+f: SALTY=2 UMAMI=4 SWEET=1
+a: FISH SOY GLUTEN
+d: FISH
+en: A whole fresh fish steamed and dressed with sizzling oil, scallion, ginger and light soy. The test of a Cantonese kitchen; often priced by weight.
+ro: Un pește proaspăt întreg gătit la abur și stropit cu ulei încins, ceapă verde, ghimbir și soia ușoară. Testul unei bucătării cantoneze; adesea preț la greutate.
+i: whole fish (sea bass, grouper), ginger, scallion, light soy sauce | pește întreg (biban, grouper), ghimbir, ceapă verde, sos de soia ușor
+
+## 白灼虾 | Poached Prawns | Creveți opăriți | SEAFOOD | GD
+alias: 白灼基围虾, 白灼大虾
+f: SWEET=2 UMAMI=3
+a: CRUSTACEANS SOY GLUTEN
+d: SEAFOOD
+en: Live prawns poached briefly in boiling water and dipped in soy sauce with chili and scallion. Simple and sweet.
+ro: Creveți vii opăriți scurt în apă clocotită și înmuiați în sos de soia cu ardei iute și ceapă verde. Simplu și dulce.
+i: prawns, ginger, soy sauce dip, chili | creveți, ghimbir, sos de soia, ardei iute
+
+## 椒盐濑尿虾 | Salt and Pepper Mantis Shrimp | Squilla cu sare și piper | SEAFOOD | GD
+alias: 椒盐虾, 椒盐鲜鱿, 椒盐九肚鱼, 避风塘炒蟹
+f: SALTY=3 SPICY=2 RICH=3 PUNGENT=2
+a: CRUSTACEANS MOLLUSCS GLUTEN
+d: SEAFOOD
+en: Seafood fried crisp in a light batter and tossed with garlic, chili and salt and pepper. Typhoon-shelter style adds a pile of fried garlic.
+ro: Fructe de mare prăjite crocant într-un aluat ușor, amestecate cu usturoi, ardei iute, sare și piper. Stilul „adăpost de taifun” adaugă un munte de usturoi prăjit.
+i: mantis shrimp or squid, batter, garlic, chili, salt and pepper | squilla sau calmar, aluat, usturoi, ardei iute, sare și piper
+
+## 咕噜肉 | Sweet and Sour Pork | Porc dulce-acrișor | MEAT | GD
+alias: 咕咾肉, 菠萝咕噜肉, 古老肉
+f: SWEET=4 SOUR=3 RICH=3
+a: GLUTEN EGGS
+d: PORK
+en: Battered pork fried crisp and coated in a bright sweet-sour sauce with pineapple and peppers. The Cantonese original of a worldwide dish.
+ro: Porc în aluat prăjit crocant, învelit într-un sos dulce-acrișor strălucitor, cu ananas și ardei. Originalul cantonez al unui fel cunoscut în toată lumea.
+i: pork, batter, pineapple, bell pepper, ketchup, vinegar, sugar | porc, aluat, ananas, ardei gras, ketchup, oțet, zahăr
+
+## 啫啫鸡煲 | Sizzling Chicken Claypot | Pui sfârâind în oală de lut | POULTRY | GD
+alias: 啫啫鸡, 啫啫煲
+f: SALTY=3 UMAMI=3 RICH=3 PUNGENT=2
+a: SOY GLUTEN MOLLUSCS
+d: POULTRY ALCOHOL
+en: Chicken with ginger, shallot and garlic cooked in a very hot clay pot and brought to the table hissing ("jee jee").
+ro: Pui cu ghimbir, șalotă și usturoi gătit într-o oală de lut foarte fierbinte și adus la masă sfârâind („jee jee”).
+i: chicken, ginger, shallot, garlic, oyster sauce, rice wine | pui, ghimbir, șalotă, usturoi, sos de stridii, vin de orez
+
+## 老火汤 | Cantonese Slow-Cooked Soup | Supă cantoneză fiartă îndelung | SOUP | GD
+alias: 例汤, 老火靓汤, 煲汤, 炖汤
+f: SALTY=1 SWEET=1 UMAMI=3
+a: -
+d: PORK
+en: Soup of the day, simmered for hours with pork bones and herbs, vegetables or dried fruit. Cheap and comforting; ask what is in it today.
+ro: Supa zilei, fiartă ore întregi cu oase de porc și ierburi, legume sau fructe uscate. Ieftină și liniștitoare; întreabă ce conține azi.
+i: pork bones, seasonal vegetables or herbs, dried dates, goji | oase de porc, legume de sezon sau ierburi, curmale chinezești uscate, goji
+
+## 濑粉 | Lai Fun (Thick Rice Noodles in Soup) | Lai Fun (tăiței groși de orez în supă) | NOODLES | GD
+alias: 烧鹅濑粉, 叉烧濑粉
+f: SALTY=2 UMAMI=3
+a: -
+d: PORK
+en: Round, slippery rice noodles in clear broth, usually topped with roast goose or char siu.
+ro: Tăiței rotunzi și alunecoși de orez în supă limpede, de obicei cu gâscă friptă sau char siu deasupra.
+i: rice noodles, broth, roast goose or char siu, scallion | tăiței de orez, supă, gâscă friptă sau char siu, ceapă verde
+d: PORK POULTRY
+
+## 盐焗鸡 | Salt-Baked Chicken | Pui copt în sare | POULTRY | GD
+alias: 客家盐焗鸡, 东江盐焗鸡
+f: SALTY=3 UMAMI=3 RICH=2
+a: -
+d: POULTRY
+en: A Hakka dish: whole chicken wrapped in paper and baked in hot salt (now often steamed with salt and sand ginger). Yellow, fragrant and juicy.
+ro: Un fel Hakka: pui întreg învelit în hârtie și copt în sare fierbinte (azi adesea la abur cu sare și ghimbir de nisip). Galben, aromat și suculent.
+i: chicken, coarse salt, sand ginger powder | pui, sare grunjoasă, pudră de ghimbir de nisip
