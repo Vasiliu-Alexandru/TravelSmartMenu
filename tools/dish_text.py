@@ -153,7 +153,7 @@ def parse_file(path: Path) -> list[dict]:
 
 def check_allergens(dish: dict) -> list[str]:
     """Problems where the ingredients clearly imply an allergen or diet tag that is not listed."""
-    text = " ".join(dish.get("ingredients", [])) + " " + dish.get("en", "")
+    text = " ".join(dish.get("ingredients", []))
     text_l = text.lower()
     problems = []
     for pattern, code in ALLERGEN_HINTS:

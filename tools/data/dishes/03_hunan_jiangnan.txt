@@ -1,0 +1,295 @@
+# Hunan (Xiang) and Jiangnan / Shanghai (Su, Zhe, Huaiyang, Benbang). Written from general knowledge; please review allergens.
+
+## 辣椒炒鸡蛋 | Scrambled Eggs with Green Chilies | Ouă jumări cu ardei iuți | VEGETABLE | HN
+alias: 青椒炒蛋, 尖椒炒蛋
+f: SPICY=3 SALTY=2 RICH=2
+a: EGGS
+d: -
+en: Eggs scrambled with chopped fresh green chilies; a Hunan home dish that is cheap, quick and hotter than it looks.
+ro: Ouă jumări cu ardei iuți verzi proaspeți tocați; un fel de casă din Hunan, ieftin, rapid și mai iute decât pare.
+i: eggs, green chilies, garlic, salt | ouă, ardei iuți verzi, usturoi, sare
+
+## 腊味合蒸 | Steamed Hunan Cured Meats | Mezeluri afumate din Hunan la abur | MEAT | HN
+alias: 湘味腊肉, 腊肉炒蒜苗, 烟笋炒腊肉, 腊肉
+f: SALTY=4 SMOKY=4 RICH=4 UMAMI=3
+a: -
+d: PORK
+en: Hunan smoked bacon, sausage and sometimes fish, steamed together (or stir-fried with garlic shoots). Very salty and smoky.
+ro: Bacon afumat din Hunan, cârnați și uneori pește, gătite împreună la abur (sau călite cu lăstari de usturoi). Foarte sărat și afumat.
+i: smoked pork belly, Chinese sausage, chili, garlic shoots | piept de porc afumat, cârnați chinezești, ardei iute, lăstari de usturoi
+
+## 外婆菜 | Grandma's Pickled Greens | Murăturile bunicii | VEGETABLE | HN
+alias: 外婆菜炒蛋, 外婆菜炒肉
+f: SALTY=3 SOUR=2 SPICY=2 FERMENTED=2
+a: -
+d: PORK
+en: Chopped sun-dried, pickled wild greens stir-fried with chili, often with minced pork or egg. A sour-salty side for rice.
+ro: Verdețuri sălbatice uscate la soare și murate, tocate, călite cu ardei iute, adesea cu porc tocat sau ou. O garnitură acră și sărată pentru orez.
+i: pickled mixed greens, chili, minced pork, garlic | verdețuri murate, ardei iute, porc tocat, usturoi
+
+## 酸豆角肉末 | Pickled Long Beans with Minced Pork | Fasole lungă murată cu porc tocat | VEGETABLE | HN
+alias: 酸豆角炒肉末, 酸豆角
+f: SOUR=3 SALTY=3 SPICY=2 UMAMI=2
+a: -
+d: PORK
+en: Diced sour pickled long beans fried with minced pork and chilies. Sharp, salty and made to be eaten with lots of rice.
+ro: Fasole lungă murată tăiată mărunt, prăjită cu porc tocat și ardei iuți. Acră, sărată și făcută pentru multă orez.
+i: pickled long beans, minced pork, chili, garlic | fasole lungă murată, porc tocat, ardei iute, usturoi
+
+## 口味虾 | Changsha Spicy Crayfish | Raci iuți din Changsha | SEAFOOD | HN
+alias: 麻辣小龙虾, 小龙虾, 十三香小龙虾, 蒜蓉小龙虾
+f: SPICY=4 NUMBING=2 SALTY=3 UMAMI=3 RICH=3
+a: CRUSTACEANS SOY GLUTEN
+d: SEAFOOD
+en: Freshwater crayfish cooked in a red, oily, spicy sauce and eaten with the hands at night stalls with beer. Also sold garlicky (蒜蓉) or with "13 spices" (十三香).
+ro: Raci de apă dulce gătiți într-un sos roșu, uleios și iute, mâncați cu mâna la tarabe de noapte, cu bere. Se vând și cu usturoi (蒜蓉) sau cu „13 condimente” (十三香).
+i: crayfish, chili bean paste, dried chilies, Sichuan pepper, garlic, beer | raci, pastă iute de fasole, ardei iuți uscați, piper de Sichuan, usturoi, bere
+d: SEAFOOD ALCOHOL
+v: JS | 盱眙十三香龙虾 | Xuyi "13 spice" | Xuyi „13 condimente” | From Xuyi, Jiangsu: aromatic and warm-spiced rather than fiery. | Din Xuyi, Jiangsu: aromat și cu condimente calde, nu foarte iute. | SPICY=2 SALTY=3 UMAMI=3 PUNGENT=2 | CRUSTACEANS SOY GLUTEN | SEAFOOD
+v: HB | 油焖大虾 | Hubei braised in oil | Hubei, înăbușiți în ulei | Qianjiang style: braised in oil with beer, slightly sweet and spicy. | Stilul Qianjiang: înăbușiți în ulei cu bere, ușor dulci și iuți. | SPICY=3 SWEET=2 SALTY=3 RICH=4 | CRUSTACEANS SOY GLUTEN | SEAFOOD ALCOHOL
+
+## 湘西外婆鸡 | Hunan Free-Range Chicken Stew | Tocană de pui de țară din Hunan | POULTRY | HN
+alias: 土鸡, 炒土鸡, 啤酒鸭, 血鸭, 永州血鸭
+f: SPICY=3 SALTY=3 UMAMI=3 RICH=3
+a: SOY GLUTEN
+d: POULTRY
+en: Chopped free-range chicken or duck stir-fried and then braised with chilies, ginger and garlic. Bony and full of flavour; blood duck (血鸭) adds duck blood to the sauce.
+ro: Pui sau rață de țară tăiate bucăți, călite și apoi înăbușite cu ardei iuți, ghimbir și usturoi. Cu oase și mult gust; rața cu sânge (血鸭) are sânge de rață în sos.
+i: free-range chicken or duck, chilies, ginger, garlic, soy sauce | pui sau rață de țară, ardei iuți, ghimbir, usturoi, sos de soia
+
+## 擂辣椒 | Pounded Roasted Chilies | Ardei copți pisați | VEGETABLE | HN
+alias: 擂辣椒皮蛋, 擂茄子
+f: SPICY=4 SMOKY=3 SALTY=2 PUNGENT=2
+a: -
+d: -
+en: Green chilies charred, then pounded in a mortar with garlic and salt (sometimes with century egg or aubergine). A rustic Hunan side.
+ro: Ardei iuți verzi pârliți, apoi pisați în mojar cu usturoi și sare (uneori cu ou de o sută de ani sau vinete). O garnitură rustică din Hunan.
+i: green chilies, garlic, salt, century egg | ardei iuți verzi, usturoi, sare, ou de o sută de ani
+a: EGGS
+
+## 长沙米粉 | Changsha Rice Noodles | Tăiței de orez din Changsha | NOODLES | HN
+alias: 湖南米粉, 常德米粉, 码子粉, 肉丝粉
+f: SALTY=2 UMAMI=3 SPICY=1
+a: SOY GLUTEN
+d: PORK BEEF
+en: Round rice noodles in clear bone broth with a chosen topping (码子) such as shredded pork or braised beef. Breakfast in Hunan; add chili yourself.
+ro: Tăiței rotunzi de orez în supă limpede de oase, cu un topping ales (码子), de exemplu porc fâșii sau vită înăbușită. Micul-dejun în Hunan; adaugi singur ardei iute.
+i: rice noodles, pork bone broth, shredded pork or beef topping, pickled vegetables | tăiței de orez, supă de oase de porc, porc fâșii sau vită, legume murate
+
+## 糖油粑粑 | Tang You Baba (Sugar-Glazed Rice Cakes) | Tang You Baba (turte de orez glazurate) | DESSERT | HN
+alias: 糖油粑粑
+f: SWEET=4 RICH=3
+a: -
+d: -
+en: Glutinous rice cakes fried in a brown sugar and oil syrup until sticky and glossy. Changsha street sweet.
+ro: Turte de orez glutinos prăjite într-un sirop de zahăr brun și ulei până devin lipicioase și lucioase. Dulce de stradă din Changsha.
+i: glutinous rice flour, brown sugar, oil | făină de orez glutinos, zahăr brun, ulei
+
+## 狮子头 | Lion's Head Meatballs | Chiftele „cap de leu” | MEAT | JS
+alias: 清炖狮子头, 红烧狮子头, 蟹粉狮子头
+f: SALTY=2 SWEET=1 UMAMI=3 RICH=3
+a: SOY GLUTEN
+d: PORK
+en: Very large, soft pork meatballs, either gently simmered in clear broth with greens (Yangzhou) or braised in brown sauce.
+ro: Chiftele foarte mari și moi de porc, fie fierte încet în supă limpede cu verdețuri (Yangzhou), fie înăbușite în sos brun.
+i: pork, water chestnut, ginger, soy sauce, napa cabbage | porc, castane de apă, ghimbir, sos de soia, varză chinezească
+v: JS | 蟹粉狮子头 | Yangzhou with crab | Yangzhou cu crab | Crab meat and roe mixed in; served in clear broth. | Cu carne și icre de crab amestecate; în supă limpede. | SALTY=2 UMAMI=4 RICH=3 | SOY GLUTEN CRUSTACEANS | PORK SEAFOOD
+v: SH | 红烧狮子头 | Shanghai red-braised | Shanghai, înăbușit roșu | Braised in sweet dark soy sauce. | Înăbușit în sos de soia închis și dulce. | SALTY=3 SWEET=3 UMAMI=3 RICH=4
+
+## 松鼠桂鱼 | Squirrel-Shaped Mandarin Fish | Pește mandarin „veveriță” | SEAFOOD | JS
+alias: 松鼠鳜鱼, 松鼠鱼
+f: SWEET=4 SOUR=3 RICH=3
+a: FISH GLUTEN
+d: FISH
+en: A whole fish scored, battered and fried so it opens like a squirrel's fur, then covered with bright sweet-and-sour tomato sauce. A Suzhou banquet dish.
+ro: Un pește întreg crestat, trecut prin aluat și prăjit ca să se desfacă precum blana unei veverițe, apoi acoperit cu sos dulce-acrișor de roșii. Un fel de banchet din Suzhou.
+i: mandarin fish, starch coating, tomato ketchup, vinegar, sugar | pește mandarin, aluat de amidon, ketchup, oțet, zahăr
+a: FISH
+
+## 西湖醋鱼 | West Lake Fish in Vinegar Sauce | Pește cu oțet de la Lacul de Vest | SEAFOOD | ZJ
+alias: 西湖醋鱼
+f: SOUR=3 SWEET=3 UMAMI=2
+a: FISH SOY GLUTEN
+d: FISH
+en: Grass carp poached and covered in a glossy sweet-and-vinegar sauce. A famous Hangzhou dish; some find it muddy, others love it.
+ro: Crap de iarbă fiert și acoperit cu un sos lucios dulce și cu oțet. Un fel celebru din Hangzhou; unii îl găsesc cu gust de mâl, alții îl adoră.
+i: grass carp, black vinegar, sugar, soy sauce, ginger | crap de iarbă, oțet negru, zahăr, sos de soia, ghimbir
+
+## 龙井虾仁 | Longjing Tea Shrimp | Creveți cu ceai Longjing | SEAFOOD | ZJ
+alias: 龙井虾仁
+f: UMAMI=3 SWEET=1 BITTER=1
+a: CRUSTACEANS EGGS
+d: SEAFOOD
+en: Small peeled river shrimp stir-fried briefly with fresh Longjing green tea leaves. Delicate and fragrant, from Hangzhou.
+ro: Creveți mici de râu decojiți, căliți scurt cu frunze proaspete de ceai verde Longjing. Delicat și aromat, din Hangzhou.
+i: river shrimp, Longjing tea leaves, egg white, rice wine | creveți de râu, frunze de ceai Longjing, albuș, vin de orez
+d: SEAFOOD ALCOHOL
+
+## 叫花鸡 | Beggar's Chicken | Puiul cerșetorului | POULTRY | ZJ
+alias: 富贵鸡, 杭州叫化鸡, 叫化鸡
+f: SALTY=3 SWEET=1 UMAMI=3 RICH=3
+a: SOY GLUTEN
+d: POULTRY PORK ALCOHOL
+en: A whole stuffed chicken wrapped in lotus leaves and clay and baked for hours; the clay is cracked open at the table.
+ro: Un pui întreg umplut, învelit în frunze de lotus și lut și copt ore întregi; lutul se sparge la masă.
+i: whole chicken, pork, mushrooms, lotus leaf, Shaoxing wine, soy sauce | pui întreg, porc, ciuperci, frunză de lotus, vin Shaoxing, sos de soia
+
+## 腌笃鲜 | Yan Du Xian (Bamboo Shoot and Pork Soup) | Yan Du Xian (supă cu muguri de bambus și porc) | SOUP | SH
+alias: 腌笃鲜
+f: SALTY=3 UMAMI=4 RICH=2
+a: SOY
+d: PORK
+en: A spring soup of salted pork, fresh pork and bamboo shoots simmered slowly until milky, often with tofu-skin knots.
+ro: O supă de primăvară cu porc sărat, porc proaspăt și muguri de bambus fiartă încet până devine lăptoasă, adesea cu noduri de piele de tofu.
+i: salted pork, fresh pork, bamboo shoots, tofu skin knots | porc sărat, porc proaspăt, muguri de bambus, noduri de piele de tofu
+
+## 生煎包 | Pan-Fried Soup Buns | Chifle prăjite cu supă | DUMPLINGS | SH
+alias: 生煎, 生煎馒头, 小杨生煎
+f: SALTY=2 SWEET=1 UMAMI=3 RICH=3
+a: GLUTEN SESAME SOY
+d: PORK
+en: Small pork buns pan-fried until the bottoms are crisp, then steamed under a lid; topped with sesame and scallion. Bite carefully: hot soup inside.
+ro: Chifle mici cu porc prăjite până fundul devine crocant, apoi gătite la abur sub capac; cu susan și ceapă verde deasupra. Mușcă atent: înăuntru e supă fierbinte.
+i: wheat dough, pork, aspic, sesame, scallion | aluat de grâu, porc, aspic, susan, ceapă verde
+
+## 葱油拌面 | Scallion Oil Noodles | Tăiței cu ulei de ceapă verde | NOODLES | SH
+alias: 葱油面, 葱油拌面
+f: SALTY=3 SWEET=2 RICH=3 UMAMI=2
+a: GLUTEN SOY
+d: -
+en: Thin noodles tossed in oil fried slowly with lots of scallion, plus dark and sweet soy. Simple Shanghai comfort food.
+ro: Tăiței subțiri amestecați cu ulei în care s-a prăjit încet multă ceapă verde, plus soia închisă și dulce. Mâncare simplă de suflet din Shanghai.
+i: wheat noodles, scallion oil, dark soy sauce, sugar | tăiței de grâu, ulei de ceapă verde, sos de soia închis, zahăr
+
+## 黄鱼面 | Yellow Croaker Noodles | Tăiței cu pește galben | NOODLES | ZJ
+alias: 雪菜黄鱼面, 大排面, 爆鱼面, 苏式汤面, 阳春面
+f: SALTY=2 UMAMI=4
+a: GLUTEN FISH SOY
+d: FISH
+en: Noodles in clear soup with yellow croaker and preserved snow vegetable. Shanghai/Suzhou noodle shops also top the same soup with fried pork chop (大排) or smoked fish (爆鱼); plain is 阳春面.
+ro: Tăiței în supă limpede cu pește galben și muștar conservat. Localurile din Shanghai/Suzhou pun pe aceeași supă cotlet de porc prăjit (大排) sau pește afumat (爆鱼); varianta simplă e 阳春面.
+i: wheat noodles, yellow croaker, preserved mustard greens, broth | tăiței de grâu, pește galben, muștar conservat, supă
+
+## 油爆虾 | Oil-Fried Shrimp in Sweet Soy | Creveți prăjiți în soia dulce | SEAFOOD | SH
+alias: 油爆河虾
+f: SWEET=3 SALTY=2 RICH=3
+a: CRUSTACEANS SOY GLUTEN
+d: SEAFOOD
+en: Small river shrimp fried whole in their shells until crisp, then glazed with sweet soy sauce. Shells are eaten.
+ro: Creveți mici de râu prăjiți întregi în coajă până devin crocanți, apoi glazurați cu sos de soia dulce. Se mănâncă și coaja.
+i: river shrimp, soy sauce, sugar, rice wine | creveți de râu, sos de soia, zahăr, vin de orez
+d: SEAFOOD ALCOHOL
+
+## 醉鸡 | Drunken Chicken | Pui „beat” | COLD | ZJ
+alias: 醉鸡, 醉虾, 糟鸡
+f: SALTY=2 SWEET=1 UMAMI=3
+a: -
+d: POULTRY ALCOHOL
+en: Poached chicken soaked cold in Shaoxing rice wine and served chilled. Clearly tastes of wine.
+ro: Pui fiert, ținut rece în vin de orez Shaoxing și servit rece. Are clar gust de vin.
+i: chicken, Shaoxing wine, goji, salt | pui, vin Shaoxing, goji, sare
+
+## 烤麸 | Kao Fu (Braised Wheat Gluten) | Kao Fu (gluten înăbușit) | COLD | SH
+alias: 四喜烤麸, 烤麸
+f: SWEET=3 SALTY=2 UMAMI=3
+a: GLUTEN SOY PEANUTS
+d: -
+en: Spongy wheat gluten braised in sweet soy with mushrooms, wood ear and peanuts, served cold. A vegetarian Shanghai starter.
+ro: Gluten de grâu spongios înăbușit în soia dulce cu ciuperci, urechea-lemnului și alune, servit rece. O gustare vegetariană din Shanghai.
+i: wheat gluten, shiitake, wood ear, peanuts, soy sauce, sugar | gluten de grâu, shiitake, urechea-lemnului, alune, sos de soia, zahăr
+
+## 熏鱼 | Shanghai Smoked Fish | Pește „afumat” din Shanghai | COLD | SH
+alias: 苏式熏鱼, 爆鱼
+f: SWEET=3 SALTY=2 RICH=2
+a: FISH SOY GLUTEN
+d: FISH
+en: Slices of carp fried and soaked in sweet soy and spice syrup; called "smoked" but not actually smoked. Served cold.
+ro: Felii de crap prăjite și înmuiate într-un sirop dulce de soia cu condimente; se numește „afumat”, dar nu e afumat. Servit rece.
+i: grass carp, soy sauce, sugar, five-spice | crap de iarbă, sos de soia, zahăr, cinci condimente
+
+## 酱鸭 | Soy-Braised Duck | Rață în sos de soia | POULTRY | ZJ
+alias: 酱鸭, 杭州酱鸭, 盐水鸭, 南京盐水鸭
+f: SALTY=3 SWEET=2 UMAMI=3 RICH=3
+a: SOY GLUTEN
+d: POULTRY
+en: Duck cured in soy sauce, dried and steamed, sliced and served cold. Nanjing is famous instead for salted duck (盐水鸭), pale and tender.
+ro: Rață sărată în sos de soia, uscată și gătită la abur, feliată și servită rece. Nanjing e celebru în schimb pentru rața în saramură (盐水鸭), palidă și fragedă.
+i: duck, soy sauce, sugar, spices | rață, sos de soia, zahăr, condimente
+v: JS | 盐水鸭 | Nanjing salted duck | Rață în saramură din Nanjing | Brined and poached, pale and lightly salty; no soy. | Ținută în saramură și fiartă, palidă și ușor sărată; fără soia. | SALTY=3 UMAMI=3 | - | POULTRY
+
+## 蟹粉豆腐 | Tofu with Crab | Tofu cu crab | TOFU | JS
+alias: 蟹黄豆腐, 蟹粉
+f: UMAMI=4 SALTY=2 RICH=3
+a: CRUSTACEANS SOY
+d: SEAFOOD
+en: Silken tofu in a golden sauce of hairy crab meat and roe. Rich; a Jiangnan autumn speciality.
+ro: Tofu mătăsos într-un sos auriu de carne și icre de crab păros. Bogat; o specialitate de toamnă din Jiangnan.
+i: silken tofu, hairy crab meat and roe, ginger, rice wine | tofu mătăsos, carne și icre de crab păros, ghimbir, vin de orez
+d: SEAFOOD ALCOHOL
+
+## 大闸蟹 | Hairy Crab | Crab păros | SEAFOOD | JS
+alias: 清蒸大闸蟹, 阳澄湖大闸蟹, 毛蟹
+f: UMAMI=4 SWEET=2 RICH=3
+a: CRUSTACEANS
+d: SEAFOOD
+en: Freshwater mitten crabs steamed whole and eaten with ginger vinegar in autumn; the roe is the prize. Priced per crab by weight.
+ro: Crabi de apă dulce gătiți întregi la abur și mâncați toamna cu oțet cu ghimbir; icrele sunt partea cea mai bună. Prețul e pe crab, după greutate.
+i: hairy crab, ginger, black vinegar | crab păros, ghimbir, oțet negru
+
+## +糖醋排骨
+v: JS | 无锡酱排骨 | Wuxi sweet soy ribs | Coaste dulci în soia din Wuxi | Braised long in dark sweet soy; very sweet and tender. | Înăbușite îndelung în soia închisă și dulce; foarte dulci și fragede. | SWEET=5 SALTY=2 RICH=4
+
+## 素鸡 | Su Ji (Vegetarian "Chicken") | Su Ji („pui” vegetarian) | TOFU | JS
+alias: 素鸡, 素鸭, 素鹅
+f: SALTY=2 SWEET=2 UMAMI=2
+a: SOY GLUTEN
+d: -
+en: Rolled and pressed tofu skin, sliced and braised in sweet soy; a vegetarian imitation of chicken or duck.
+ro: Piele de tofu rulată și presată, feliată și înăbușită în soia dulce; o imitație vegetariană de pui sau rață.
+i: tofu skin, soy sauce, sugar | piele de tofu, sos de soia, zahăr
+
+## 青团 | Qingtuan (Green Rice Balls) | Qingtuan (bile verzi de orez) | DESSERT | ZJ
+alias: 艾草青团, 蛋黄肉松青团
+f: SWEET=3
+a: -
+d: -
+en: Chewy glutinous rice balls coloured green with mugwort, filled with sweet red bean paste (or savoury egg yolk and pork floss). Eaten around Qingming in spring.
+ro: Bile elastice de orez glutinos colorate verde cu pelin, umplute cu pastă dulce de fasole roșie (sau cu gălbenuș și fulgi de porc). Se mănâncă primăvara, în jurul sărbătorii Qingming.
+i: glutinous rice flour, mugwort, red bean paste | făină de orez glutinos, pelin, pastă de fasole roșie
+
+## 定胜糕 | Dingsheng Cake | Prăjitura Dingsheng | DESSERT | ZJ
+alias: 桂花糕, 条头糕, 双酿团
+f: SWEET=3
+a: -
+d: -
+en: Soft pink steamed rice cakes filled with red bean paste; one of many Jiangnan rice-flour pastries (osmanthus cake, tiaotou gao).
+ro: Prăjituri moi și roz din orez, la abur, umplute cu pastă de fasole roșie; una dintre multele prăjituri din făină de orez din Jiangnan.
+i: rice flour, glutinous rice flour, red bean paste, sugar | făină de orez, făină de orez glutinos, pastă de fasole roșie, zahăr
+
+## 酒酿圆子 | Sweet Rice Wine Soup with Rice Balls | Supă dulce de vin de orez cu bile de orez | DESSERT | JS
+alias: 酒酿小圆子, 酒酿丸子, 桂花酒酿圆子
+f: SWEET=3 SOUR=1
+a: EGGS
+d: ALCOHOL
+en: Tiny glutinous rice balls in warm fermented rice wine soup, often with egg ribbons and osmanthus. Lightly alcoholic.
+ro: Bile mici de orez glutinos într-o supă caldă de vin de orez fermentat, adesea cu fâșii de ou și osmanthus. Ușor alcoolic.
+i: glutinous rice balls, fermented rice wine, egg, osmanthus | bile de orez glutinos, vin de orez fermentat, ou, osmanthus
+
+## 大煮干丝 | Braised Shredded Tofu | Tofu tăiat fir, înăbușit | TOFU | JS
+alias: 鸡汁干丝, 烫干丝
+f: SALTY=2 UMAMI=4
+a: SOY CRUSTACEANS
+d: POULTRY SEAFOOD
+en: Pressed tofu cut into hair-thin threads and simmered in rich chicken broth with shrimp and ham. A test of knife skill from Yangzhou.
+ro: Tofu presat tăiat în fire subțiri ca părul și fiert în supă bogată de pui cu creveți și șuncă. Un test al îndemânării cu cuțitul, din Yangzhou.
+i: pressed tofu, chicken broth, shrimp, ham | tofu presat, supă de pui, creveți, șuncă
+d: POULTRY SEAFOOD PORK
+
+## 蟹壳黄 | Crab Shell Pastry | Plăcintă „coajă de crab” | BREAD | SH
+alias: 蟹壳黄, 葱油饼, 葱油饼子
+f: SALTY=2 RICH=3
+a: GLUTEN SESAME
+d: PORK
+en: Small flaky baked sesame pastry, golden like a crab shell; filled with scallion and lard, or sweet. Shanghai breakfast.
+ro: Plăcintă mică, foietată, coaptă, cu susan, aurie ca o coajă de crab; umplută cu ceapă verde și untură, sau dulce. Mic-dejun în Shanghai.
+i: wheat flour, lard, scallion, sesame | făină de grâu, untură, ceapă verde, susan
