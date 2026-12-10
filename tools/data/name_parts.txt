@@ -905,3 +905,29 @@ XO酱|FLAVOUR|in XO sauce (dried seafood and chili)|UMAMI=4,SPICY=2|CRUSTACEANS,
 翡翠|STYLE|"jade" (with green vegetables)|||||
 鹅掌|CUT|goose feet|RICH=2||POULTRY,OFFAL||POULTRY
 蒸笼|FORM|steamed in a bamboo basket|||||
+话梅|FLAVOUR|preserved plum (sweet-sour)|SWEET=2,SOUR=2||||
+豆泡|INGREDIENT|fried tofu puffs|RICH=1|SOY|||TOFU
+拆鱼|CUT|deboned flaked fish|UMAMI=2|FISH|FISH|GD|SEAFOOD
+翅|INGREDIENT|shark fin (or imitation)|UMAMI=2|FISH|FISH||SOUP
+三文治|FORM|sandwich||GLUTEN||HK|WESTERN
+菜豆|INGREDIENT|long beans||||TW|VEGETABLE
+鱼茸|CUT|minced fish|UMAMI=2|FISH|FISH||
+粟米|INGREDIENT|sweetcorn|SWEET=2||||
+鱼须|CUT|squid tentacles|UMAMI=2|MOLLUSCS|SEAFOOD||SEAFOOD
+什扒|STYLE|mixed grill (steak, sausage, chop)|RICH=3||BEEF,PORK|HK|WESTERN
+肉眼|CUT|rib-eye|RICH=3||BEEF||WESTERN
+卤味|STYLE|braised in soy spice broth, served sliced|SALTY=3,UMAMI=2|SOY,GLUTEN|||COLD
+宵夜|HEADER|late-night snacks|||||
+桂圆|INGREDIENT|dried longan|SWEET=3||||DESSERT
+牛角酥|FORM|croissant|RICH=3|GLUTEN,MILK,EGGS||HK|BREAD
+海皇|STYLE|"sea emperor" (mixed seafood)|UMAMI=3|CRUSTACEANS,MOLLUSCS|SEAFOOD||SEAFOOD
+热狗|FORM|hot dog|SALTY=2|GLUTEN|PORK||WESTERN
+方便面|FORM|instant noodles|SALTY=2|GLUTEN|||NOODLES
+瓜子|INGREDIENT|roasted seeds|SALTY=2||||SNACK
+坚果|INGREDIENT|nuts||TREE_NUTS|||SNACK
+盐水|METHOD|poached in brine, served cold|SALTY=2||||COLD
+鸡煲|FORM|chicken claypot|RICH=2||POULTRY||POULTRY
+茶记|STYLE|Hong Kong café (cha chaan teng) style|||||
+秋刀鱼|INGREDIENT|Pacific saury|UMAMI=2|FISH|FISH||SEAFOOD
+冬菇|INGREDIENT|dried shiitake|UMAMI=3||||
+盅|FORM|served in a small lidded bowl|||||SOUP

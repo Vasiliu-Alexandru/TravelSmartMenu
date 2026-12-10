@@ -53,6 +53,8 @@ class MenuLineCleaner(
         val display = OcrFixes.apply(name)
             .replace(ITEM_NUMBER, "")
             .replace(PORTION, "")
+            .replace(OPTION_NOTE, "")
+            .replace(ADD_ON, "")
             .replace(LEADER_DOTS, " ")
             .trim(' ', '.', '-', '_', ':', '：', '·', '、', '|', '/')
         val key = text.normalise(display).filter(ChineseText::isHan)
@@ -105,6 +107,12 @@ class MenuLineCleaner(
         /** Portion sizes around a name: 一两 / 二两 (noodles by weight), 大份, 小份, (例), 半只. */
         private val PORTION = Regex("""(?:[一二三四五半]|-|^)?两(?=\s|$)|[大中小]份|[（(]?[大中小]?例[)）]?$|半只|一只""")
 
+        /** Size, unit, spice level or season in brackets: 加青菜(份), 虾仁烧卖(个), 蚵仔汤(季节限定), 酸菜鱼(微辣). */
+        private val OPTION_NOTE = Regex("""[（(]\s*(?:[大中小]?(?:份|个|件|碗|只|杯|例|位|客|碟|盅|笼)|[大中小]|素|荤|冻|热|凍|季节限定|限量|[微中特重免不]辣|走[葱青冰糖辣]|少[冰糖辣])\s*[)）]""")
+
+        /** Add-ons are dishes too: 加青菜 -> 青菜, 加肉 -> 肉 (加大 / 加底 alone are dropped as noise). */
+        private val ADD_ON = Regex("""^\s*(?:另)?加(?=\p{IsHan}{2})|^\s*净(?=\p{IsHan}{2})""")
+
         /** A closed bracket note followed by at least two more Chinese characters. */
         private val NOTE_THEN_DISH = Regex("""^(.*?[\p{IsHan}].*?[（(][^）)]{1,8}[)）])\s*(?=\p{IsHan}{2})""")
 
@@ -115,7 +123,7 @@ class MenuLineCleaner(
         private val CHECKBOX = Regex("""(?:^|(?<=[\s|元瓶位例份打罐个]))\s*[口□☐■](?![水蘑味条袋])(?=\s*[\p{IsHan}\d])""")
 
         /** Pieces of prices or order rules read as separate lines. */
-        private val NOISE_EXACT = setOf("半打", "打", "起", "个起", "位", "份", "位口", "口位")
+        private val NOISE_EXACT = setOf("半打", "打", "起", "个起", "位", "份", "位口", "口位", "加大", "加底", "加饭", "加面", "一套", "一客", "微辣", "中辣", "特辣", "免辣", "加辣", "大份", "小份", "中份")
 
         /** Restaurant boilerplate that is never a dish. */
         private val NOISE = listOf(
@@ -126,7 +134,7 @@ class MenuLineCleaner(
             "执照", "检查", "招聘", "有限公司", "实际", "投诉", "解释权", "所有权", "限一人", "均配", "包括",
             "个起", "密码", "客服", "公众号", "优惠", "仅供参考", "以实物", "由话",
             "图片只", "服务小费", "收钱吧", "付款", "执行标准", "许可", "统一编号", "台号", "星期六日", "假期",
-            "总计", "推介", "推荐", "招牌菜", "特价", "空调", "顾客", "芳名", "记录",
+            "总计", "推介", "任选", "自选", "每款加", "以下", "单价", "数量", "小计", "推荐", "招牌菜", "特价", "空调", "顾客", "芳名", "记录",
         )
     }
 }
