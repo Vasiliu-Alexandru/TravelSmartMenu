@@ -1,0 +1,73 @@
+# Extra regional versions of dishes defined elsewhere. Please review.
+
+## +饺子
+v: HL | 酸菜饺子 | Northeastern sour cabbage | Varză acră din Nord-Est | Filled with pork and fermented cabbage; sour and rich. | Umpluți cu porc și varză fermentată; acri și grași. | SOUR=2 SALTY=2 RICH=3 | GLUTEN SOY | PORK
+v: SD | 鲅鱼饺子 | Shandong mackerel | Cu macrou din Shandong | Coastal Shandong dumplings filled with Spanish mackerel. | Colțunași de pe coasta Shandong, umpluți cu macrou spaniol. | SALTY=2 UMAMI=4 | GLUTEN FISH | FISH
+v: XJ | 羊肉饺子 | Lamb dumplings | Cu miel | Lamb and onion or carrot filling, halal. | Umplutură de miel cu ceapă sau morcov, halal. | SALTY=2 UMAMI=3 RICH=3 PUNGENT=1 | GLUTEN | LAMB
+
+## +馄饨
+v: SH | 菜肉大馄饨 | Shanghai big wontons | Wonton mari din Shanghai | Large, with shepherd's purse greens and pork; in light broth. | Mari, cu traista-ciobanului și porc; în supă ușoară. | SALTY=2 UMAMI=3 | GLUTEN SOY | PORK
+v: FJ | 福州扁肉 | Fujian bianrou | Bianrou din Fujian | Tiny wontons with pounded pork, very thin skin. | Wonton mici cu porc bătut, foaie foarte subțire. | SALTY=2 UMAMI=3 | GLUTEN | PORK
+v: GD | 鲜虾云吞 | Cantonese shrimp wonton | Wonton cantonez cu creveți | Mostly whole shrimp inside, served with egg noodles. | Mai ales creveți întregi înăuntru, serviți cu tăiței cu ou. | SALTY=2 UMAMI=4 | GLUTEN CRUSTACEANS EGGS | SEAFOOD PORK
+
+## +红烧肉
+v: HN | 毛氏红烧肉 | Mao-style (Hunan) | Stilul Mao (Hunan) | No soy sauce: caramel and chili give colour; spicier. | Fără sos de soia: culoarea vine din caramel și ardei; mai iute. | SWEET=2 SALTY=2 SPICY=2 RICH=5 | - | PORK
+v: SH | 本帮红烧肉 | Shanghai benbang | Shanghai benbang | Very sweet, dark and glossy with soy and rock sugar. | Foarte dulce, închis și lucios, cu soia și zahăr candel. | SWEET=4 SALTY=3 RICH=5 | SOY GLUTEN | PORK
+
+## +扬州炒饭
+v: GD | 福建炒饭 | Fujian fried rice | Orez prăjit Fujian | Egg fried rice covered with a thick seafood and mushroom gravy. | Orez prăjit cu ou acoperit cu un sos gros de fructe de mare și ciuperci. | SALTY=2 UMAMI=4 | CRUSTACEANS MOLLUSCS SOY EGGS | SEAFOOD POULTRY
+v: YN | 火腿炒饭 | Yunnan ham fried rice | Orez prăjit cu șuncă din Yunnan | With diced Xuanwei ham and potato. | Cu șuncă Xuanwei tăiată cubulețe și cartofi. | SALTY=3 UMAMI=3 | EGGS | PORK
+
+## +凉皮
+v: SN | 秦镇米皮 | Qinzhen rice-skin | Foi de orez Qinzhen | Made of rice, softer; with lots of chili oil. | Făcute din orez, mai moi; cu mult ulei iute. | SPICY=3 SOUR=2 SALTY=2 | SOY | -
+
+## +火锅
+v: YN | 菌汤火锅 | Yunnan mushroom hotpot | Hotpot cu ciuperci din Yunnan | Clear broth of wild mushrooms; mild and very savoury. Wait for the broth to cook through before eating the mushrooms. | Supă limpede de ciuperci sălbatice; blândă și foarte gustoasă. Așteaptă să fiarbă bine supa înainte să mănânci ciupercile. | UMAMI=5 SALTY=2 | - | POULTRY
+v: GZ | 酸汤火锅 | Guizhou sour soup hotpot | Hotpot cu supă acră din Guizhou | Red sour tomato-chili broth, often with fish or beef. | Supă roșie acră de roșii și ardei, adesea cu pește sau vită. | SOUR=4 SPICY=3 UMAMI=3 | FISH | FISH BEEF
+v: HK | 打边炉 | Hong Kong da bin lou | Da bin lou din Hong Kong | Mild broth (satay, pork bone, chicken), lots of seafood and beef balls; eaten late at night. | Supă blândă (satay, oase de porc, pui), multe fructe de mare și chiftele de vită; se mănâncă noaptea târziu. | SALTY=2 UMAMI=4 | CRUSTACEANS MOLLUSCS FISH PEANUTS | SEAFOOD BEEF
+
+## +宫保鸡丁
+v: GZ | 宫保鸡丁 | Guizhou version | Versiunea Guizhou | Made with ciba chili paste, more garlicky, less sweet. | Făcut cu pastă de ardei ciba, mai mult usturoi, mai puțin dulce. | SPICY=3 SALTY=3 SOUR=1 RICH=3 | PEANUTS SOY GLUTEN | POULTRY
+
+## +北京烤鸭
+v: JS | 南京烤鸭 | Nanjing roast duck | Rață friptă din Nanjing | Served chopped on the bone with a sweet-savoury gravy, not with pancakes. | Servită tăiată cu os, cu un sos dulce-sărat, nu cu clătite. | SALTY=3 SWEET=2 RICH=4 UMAMI=3 | SOY GLUTEN | POULTRY
+v: GD | 烧鸭 | Cantonese roast duck | Rață friptă cantoneză | Stuffed with spices before roasting, chopped and eaten with plum sauce or on rice. | Umplută cu condimente înainte de fript, tăiată și mâncată cu sos de prune sau pe orez. | SALTY=3 SWEET=2 RICH=4 UMAMI=3 | SOY GLUTEN | POULTRY
+
+## +豆腐脑
+v: TW | 豆花 | Taiwanese douhua | Douhua taiwanez | Sweet, cold, with syrup, peanuts, taro balls or tapioca. | Dulce, rece, cu sirop, alune, bile de taro sau tapioca. | SWEET=3 | SOY PEANUTS | -
+v: SC | 豆花饭 | Sichuan douhua rice | Douhua cu orez din Sichuan | Plain tofu pudding with a spicy dip, eaten with rice. | Budincă simplă de tofu cu sos iute, mâncată cu orez. | SPICY=3 SALTY=2 UMAMI=2 | SOY | -
+
+## +粽子
+v: GD | 裹蒸粽 | Cantonese big zongzi | Zongzi mare cantonez | Very large, with mung beans, pork belly and salted egg yolk. | Foarte mare, cu fasole mung, piept de porc și gălbenuș sărat. | SALTY=3 RICH=4 UMAMI=3 | EGGS | PORK
+v: BJ | 北京甜粽 | Northern sweet zongzi | Zongzi dulce din Nord | Plain sticky rice with red dates, eaten with sugar. | Orez lipicios simplu cu curmale chinezești, mâncat cu zahăr. | SWEET=3 | - | -
+
+## +臭豆腐
+v: TW | 台湾臭豆腐 | Taiwanese stinky tofu | Tofu mirositor taiwanez | Deep-fried and served with sweet-sour pickled cabbage. | Prăjit și servit cu varză murată dulce-acrișoară. | SALTY=2 SOUR=2 SWEET=1 FERMENTED=4 RICH=3 | SOY | -
+
+## +煎饼果子
+v: SD | 山东杂粮煎饼 | Shandong grain crepe | Clătită din cereale Shandong | Thinner batter of mixed grains, with crisp cracker inside. | Aluat mai subțire din cereale amestecate, cu biscuit crocant înăuntru. | SALTY=2 SWEET=1 RICH=2 | GLUTEN EGGS SOY | -
+
+## +螺蛳粉
+v: GX | 干捞螺蛳粉 | Dry tossed version | Varianta fără supă | Noodles tossed in the sauce without broth; stronger. | Tăiței amestecați în sos, fără supă; mai puternic. | SPICY=4 SOUR=3 FERMENTED=5 RICH=3 | PEANUTS SOY | -
+
+## +兰州牛肉面
+v: QH | 青海牛肉面 | Qinghai beef noodles | Tăiței cu vită din Qinghai | Similar, often with yak beef and more chili oil. | Asemănători, adesea cu carne de iac și mai mult ulei iute. | SPICY=3 SALTY=3 UMAMI=3 | GLUTEN | BEEF
+
+## +担担面
+v: CQ | 重庆担担面 | Chongqing style | Stilul Chongqing | Served with more broth and more numbing heat. | Servit cu mai multă supă și mai iute-amorțitor. | SPICY=4 NUMBING=4 SALTY=3 UMAMI=3 | GLUTEN SOY SESAME PEANUTS | PORK
+
+## +鱼香肉丝
+v: SC | 鱼香肉丝 | Sichuan classic | Clasicul din Sichuan | With pickled chilies, wood ear and bamboo shoots; sweet-sour-spicy. | Cu ardei murați, urechea-lemnului și muguri de bambus; dulce-acru-iute. | SPICY=2 SWEET=3 SOUR=3 SALTY=2 | SOY GLUTEN | PORK
+v: BJ | 鱼香肉丝 | Northern restaurant style | Stilul restaurantelor din Nord | Often with carrot and green pepper, sweeter and less spicy. | Adesea cu morcov și ardei verde, mai dulce și mai puțin iute. | SWEET=4 SOUR=2 SALTY=2 SPICY=1 | SOY GLUTEN | PORK
+
+## +酸辣粉
+v: HA | 河南酸辣粉 | Henan style | Stilul Henan | Thicker starch noodles in a hot-sour peppery soup with less numbing. | Tăiței mai groși de amidon într-o supă iute-acră piperată, mai puțin amorțitoare. | SOUR=3 SPICY=3 PUNGENT=2 | PEANUTS SOY | -
+
+## +皮蛋瘦肉粥
+v: HK | 皮蛋瘦肉粥 | Hong Kong congee shop | Local de congee din Hong Kong | Very smooth congee, served with youtiao on the side. | Congee foarte fin, servit cu youtiao alături. | SALTY=2 UMAMI=3 | EGGS GLUTEN | PORK
+
+## +拍黄瓜
+v: SC | 红油拍黄瓜 | Sichuan red-oil | Cu ulei roșu din Sichuan | Tossed with chili oil and Sichuan pepper. | Amestecat cu ulei iute și piper de Sichuan. | SPICY=3 NUMBING=2 SOUR=2 PUNGENT=2 | SESAME SOY | -
+
+## +西红柿炒鸡蛋
+v: GD | 番茄炒蛋 | Cantonese style | Stilul cantonez | Sweeter, softer egg with more tomato sauce. | Mai dulce, ou mai moale, cu mai mult sos de roșii. | SWEET=3 SOUR=2 SALTY=1 | EGGS | -

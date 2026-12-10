@@ -20,7 +20,7 @@ i: wild mushrooms, garlic, dried chili, green pepper | ciuperci sălbatice, ustu
 d: PORK
 
 ## 宣威火腿 | Xuanwei Ham | Șuncă Xuanwei | MEAT | YN
-alias: 火腿炒饭, 云腿, 云腿月饼
+alias: 云腿, 云腿月饼
 f: SALTY=4 UMAMI=4 RICH=3
 a: -
 d: PORK
