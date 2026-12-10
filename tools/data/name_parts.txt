@@ -931,3 +931,4 @@ XO酱|FLAVOUR|in XO sauce (dried seafood and chili)|UMAMI=4,SPICY=2|CRUSTACEANS,
 秋刀鱼|INGREDIENT|Pacific saury|UMAMI=2|FISH|FISH||SEAFOOD
 冬菇|INGREDIENT|dried shiitake|UMAMI=3||||
 盅|FORM|served in a small lidded bowl|||||SOUP
+青桔|INGREDIENT|green calamansi lime|SOUR=3||||DRINK
