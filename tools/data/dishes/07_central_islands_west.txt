@@ -1,0 +1,225 @@
+# Hubei, Jiangxi, Anhui, Hainan, Tibet, Qinghai, Inner Mongolia, Chaoshan and Hakka. Please review allergens.
+
+## 武昌鱼 | Wuchang Bream | Plătică Wuchang | SEAFOOD | HB
+alias: 清蒸武昌鱼, 红烧武昌鱼
+f: SALTY=2 UMAMI=4
+a: FISH SOY GLUTEN
+d: FISH
+en: Blunt-snout bream from the lakes around Wuhan, usually steamed whole with ham and mushrooms. Mao wrote a poem about it.
+ro: Plătică din lacurile din jurul Wuhanului, de obicei gătită întreagă la abur cu șuncă și ciuperci. Mao a scris o poezie despre ea.
+i: bream, ham, shiitake, ginger, soy sauce | plătică, șuncă, shiitake, ghimbir, sos de soia
+d: FISH PORK
+
+## 豆皮 | Doupi (Wuhan Sticky Rice Pancake) | Doupi (clătită cu orez lipicios din Wuhan) | SNACK | HB
+alias: 三鲜豆皮, 老通城豆皮
+f: SALTY=3 UMAMI=3 RICH=3
+a: EGGS SOY GLUTEN
+d: PORK
+en: A thin egg-and-bean-batter crepe covering sticky rice with diced pork, mushroom and bamboo, fried and cut into squares. Wuhan breakfast.
+ro: O clătită subțire din ou și aluat de fasole care acoperă orez lipicios cu porc tăiat cubulețe, ciuperci și bambus, prăjită și tăiată pătrate. Mic-dejun în Wuhan.
+i: egg, mung-bean batter, glutinous rice, pork, shiitake, bamboo shoots, soy sauce | ou, aluat de fasole mung, orez glutinos, porc, shiitake, muguri de bambus, sos de soia
+
+## 排骨藕汤 | Pork Rib and Lotus Root Soup | Supă de coaste de porc cu rădăcină de lotus | SOUP | HB
+alias: 莲藕排骨汤, 藕汤
+f: SALTY=2 UMAMI=3 SWEET=1
+a: -
+d: PORK
+en: Pork ribs and starchy pink lotus root simmered for hours into a cloudy, comforting soup; Hubei's home soup.
+ro: Coaste de porc și rădăcină de lotus roz, făinoasă, fierte ore întregi într-o supă tulbure și liniștitoare; supa de casă din Hubei.
+i: pork ribs, lotus root, ginger | coaste de porc, rădăcină de lotus, ghimbir
+
+## 周黑鸭 | Spicy Braised Duck Neck | Gât de rață iute înăbușit | SNACK | HB
+alias: 鸭脖, 绝味鸭脖, 周黑鸭, 鸭锁骨, 鸭翅, 鸭掌
+f: SPICY=3 SWEET=2 SALTY=2 NUMBING=1
+a: SOY GLUTEN
+d: POULTRY
+en: Duck necks, wings and feet braised in a sweet and spicy spice broth, sold vacuum-packed or by weight in chain shops. A snack to nibble.
+ro: Gâturi, aripi și labe de rață înăbușite într-o supă dulce și iute cu condimente, vândute vidate sau la greutate în lanțuri de magazine. O gustare de ronțăit.
+i: duck neck, chili, Sichuan pepper, soy sauce, sugar, spices | gât de rață, ardei iute, piper de Sichuan, sos de soia, zahăr, condimente
+
+## 瓦罐汤 | Clay Jar Soup | Supă în borcan de lut | SOUP | JX
+alias: 瓦罐煨汤, 瓦罐汤
+f: SALTY=1 UMAMI=3
+a: -
+d: PORK POULTRY
+en: Small clay jars of soup (pork rib, chicken, mushroom) slow-cooked for hours inside a huge earthenware urn. Nanchang's breakfast with rice noodles.
+ro: Borcane mici de lut cu supă (coaste de porc, pui, ciuperci) gătite ore întregi într-o urnă uriașă de lut. Micul-dejun din Nanchang, cu tăiței de orez.
+i: pork ribs or chicken, water, ginger, salt | coaste de porc sau pui, apă, ghimbir, sare
+
+## 南昌拌粉 | Nanchang Mixed Rice Noodles | Tăiței de orez amestecați din Nanchang | NOODLES | JX
+alias: 南昌拌粉, 炒粉, 江西米粉
+f: SALTY=3 SPICY=3 UMAMI=2
+a: SOY GLUTEN PEANUTS
+d: -
+en: Round rice noodles tossed with soy, chili oil, pickled long beans, peanuts and scallion; eaten with a jar soup.
+ro: Tăiței rotunzi de orez amestecați cu soia, ulei iute, fasole lungă murată, alune și ceapă verde; se mănâncă cu o supă în borcan.
+i: rice noodles, soy sauce, chili oil, pickled long beans, peanuts | tăiței de orez, sos de soia, ulei iute, fasole lungă murată, alune
+
+## 臭鳜鱼 | Stinky Mandarin Fish | Pește mandarin „mirositor” | SEAFOOD | AH
+alias: 臭鳜鱼, 徽州臭鳜鱼
+f: SALTY=3 UMAMI=4 FERMENTED=3 SPICY=1
+a: FISH SOY GLUTEN
+d: FISH PORK
+en: Mandarin fish lightly fermented in brine for days, then braised with pork and chili. Smells strong but the flesh is firm and savoury; Huizhou's signature.
+ro: Pește mandarin fermentat ușor în saramură câteva zile, apoi înăbușit cu porc și ardei iute. Miroase puternic, dar carnea e fermă și gustoasă; emblema regiunii Huizhou.
+i: mandarin fish, pork, chili, bamboo shoots, soy sauce | pește mandarin, porc, ardei iute, muguri de bambus, sos de soia
+
+## 毛豆腐 | Hairy Tofu | Tofu „păros” | TOFU | AH
+alias: 毛豆腐, 油煎毛豆腐
+f: SALTY=2 UMAMI=3 FERMENTED=3 SPICY=1
+a: SOY
+d: -
+en: Tofu left to grow a white downy mould, then pan-fried and eaten with chili sauce; creamy and savoury. Huangshan area.
+ro: Tofu lăsat să facă un mucegai alb și pufos, apoi prăjit în tigaie și mâncat cu sos iute; cremos și gustos. Zona Huangshan.
+i: fermented tofu, chili sauce, oil | tofu fermentat, sos iute, ulei
+
+## +白切鸡
+v: HI | 文昌鸡 | Wenchang chicken (Hainan) | Puiul Wenchang (Hainan) | Small, fragrant free-range chicken, with a ginger, lime and chili dip. | Pui mic și aromat de țară, cu sos de ghimbir, lime și ardei iute. | SALTY=2 UMAMI=4 SOUR=1
+
+## 海南鸡饭 | Hainanese Chicken Rice | Pui cu orez în stil Hainan | RICE | HI
+alias: 海南鸡饭, 文昌鸡饭
+f: SALTY=2 UMAMI=4 RICH=2
+a: SOY GLUTEN
+d: POULTRY
+en: Poached chicken served with rice cooked in chicken stock and fat, plus chili, ginger and dark soy dips. Famous across Southeast Asia.
+ro: Pui fiert servit cu orez gătit în supă și grăsime de pui, plus sosuri de ardei, ghimbir și soia închisă. Celebru în tot Asia de Sud-Est.
+i: chicken, rice, chicken stock, ginger, chili sauce, dark soy sauce | pui, orez, supă de pui, ghimbir, sos de ardei, sos de soia închis
+
+## 清补凉 | Qingbuliang (Hainan Coconut Dessert) | Qingbuliang (desert cu cocos din Hainan) | DESSERT | HI
+alias: 清补凉
+f: SWEET=3
+a: -
+d: -
+en: A cold coconut-milk dessert soup with red beans, mung beans, taro, watermelon, quail eggs and jelly.
+ro: Un desert rece ca o supă, cu lapte de cocos, fasole roșie, fasole mung, taro, pepene roșu, ouă de prepeliță și jeleu.
+i: coconut milk, red beans, mung beans, taro, watermelon, quail eggs | lapte de cocos, fasole roșie, fasole mung, taro, pepene roșu, ouă de prepeliță
+a: EGGS
+
+## 抱罗粉 | Hainan Rice Noodles | Tăiței de orez din Hainan | NOODLES | HI
+alias: 海南粉, 抱罗粉, 腌粉
+f: SALTY=2 SOUR=2 UMAMI=3 SWEET=1
+a: PEANUTS SESAME SOY GLUTEN
+d: BEEF PORK
+en: Thin rice noodles tossed or in broth with beef, peanuts, pickled bamboo shoots and a sweet-sour sauce. Hainan breakfast.
+ro: Tăiței subțiri de orez, amestecați sau în supă, cu vită, alune, muguri de bambus murați și un sos dulce-acrișor. Mic-dejun în Hainan.
+i: rice noodles, beef, pickled bamboo shoots, peanuts, sesame, soy sauce | tăiței de orez, vită, muguri de bambus murați, alune, susan, sos de soia
+
+## 糌粑 | Tsampa | Tsampa | BREAD | XZ
+alias: 糌粑
+f: SWEET=1 RICH=2
+a: MILK GLUTEN
+d: -
+en: Roasted barley flour kneaded by hand with butter tea into small balls. The Tibetan staple.
+ro: Făină de orz prăjită, frământată cu mâna cu ceai cu unt în bile mici. Hrana de bază tibetană.
+i: roasted barley flour, butter tea | făină de orz prăjită, ceai cu unt
+
+## 酥油茶 | Butter Tea | Ceai cu unt | DRINK | XZ
+alias: 酥油茶, 甜茶
+f: SALTY=3 RICH=4
+a: MILK
+d: -
+en: Strong tea churned with yak butter and salt; rich and soupy. 甜茶 is the sweet milk tea drunk in Lhasa teahouses.
+ro: Ceai tare bătut cu unt de iac și sare; gras, ca o supă. 甜茶 e ceaiul dulce cu lapte băut în ceainăriile din Lhasa.
+i: brick tea, yak butter, salt | ceai presat, unt de iac, sare
+
+## 牦牛肉 | Yak Meat | Carne de iac | MEAT | XZ
+alias: 牦牛肉, 风干牦牛肉, 牦牛肉干, 炖牦牛肉
+f: SALTY=2 UMAMI=3 RICH=2
+a: -
+d: BEEF
+en: Lean, dark yak meat, stewed, stir-fried or wind-dried as jerky. Tibet and Qinghai.
+ro: Carne de iac slabă și închisă la culoare, înăbușită, călită sau uscată la vânt ca pastramă. Tibet și Qinghai.
+i: yak meat, salt, chili | carne de iac, sare, ardei iute
+
+## 藏面 | Tibetan Noodles | Tăiței tibetani | NOODLES | XZ
+alias: 藏面, 牦牛肉面, 土巴
+f: SALTY=2 UMAMI=3
+a: GLUTEN
+d: BEEF
+en: Chewy alkaline noodles in a light yak-bone broth with minced yak meat and scallion. Lhasa lunch.
+ro: Tăiței elastici alcalini într-o supă ușoară de oase de iac, cu carne tocată de iac și ceapă verde. Prânz în Lhasa.
+i: wheat noodles, yak broth, minced yak meat, scallion | tăiței de grâu, supă de iac, carne tocată de iac, ceapă verde
+
+## 酸奶 | Yogurt | Iaurt | DESSERT | XZ
+alias: 酸奶, 牦牛酸奶, 老酸奶, 炒酸奶, 酸奶碗
+f: SOUR=3 SWEET=2 RICH=2
+a: MILK
+d: -
+en: Thick plain yogurt (yak yogurt in Tibet and Qinghai), eaten with sugar. Also sold as "old yogurt" in jars and as fried-ice-cream rolls (炒酸奶).
+ro: Iaurt gros simplu (iaurt de iac în Tibet și Qinghai), mâncat cu zahăr. Se vinde și ca „iaurt vechi” în borcane și ca rulouri de înghețată prăjită (炒酸奶).
+i: milk, sugar | lapte, zahăr
+
+## +手抓饭
+v: QH | 青海手抓饭 | Qinghai Hui version | Varianta Hui din Qinghai | Made with yak or beef as well as lamb, with raisins. | Făcută cu iac sau vită, nu doar miel, cu stafide. | SALTY=2 SWEET=2 RICH=4 | - | BEEF
+
+## 狗浇尿 | Gou Jiao Niao (Qinghai Flatbread) | Gou Jiao Niao (lipie din Qinghai) | BREAD | QH
+alias: 狗浇尿, 尕面片, 甜醅
+f: SALTY=1 RICH=2
+a: GLUTEN
+d: -
+en: Thin griddled flatbread brushed with oil (the name is a rude joke). Qinghai menus also have 尕面片 (small noodle squares in soup) and 甜醅 (sweet fermented oats).
+ro: Lipie subțire coaptă pe plită și unsă cu ulei (numele e o glumă vulgară). Meniurile din Qinghai au și 尕面片 (pătrățele de tăiței în supă) și 甜醅 (ovăz dulce fermentat).
+i: wheat flour, oil, salt | făină de grâu, ulei, sare
+
+## +火锅
+v: NM | 内蒙涮羊肉 | Inner Mongolia lamb hotpot | Hotpot cu miel din Mongolia Interioară | Plain water broth with thick-cut grassland lamb, dipped in sesame and leek-flower sauce. | Supă din apă simplă cu miel de stepă tăiat gros, înmuiat în sos de susan și flori de praz. | SALTY=2 UMAMI=4 RICH=3 | SESAME | LAMB
+
+## +港式奶茶
+v: NM | 蒙古奶茶 | Mongolian salty milk tea | Ceai cu lapte sărat mongol | Brick tea boiled with milk, salt and toasted millet; not sweet. | Ceai presat fiert cu lapte, sare și mei prăjit; nu e dulce. | SALTY=3 RICH=3 | MILK | -
+
+## 牛肉丸 | Chaoshan Beef Balls | Chiftele de vită Chaoshan | HOTPOT | GD
+alias: 潮汕牛肉丸, 牛肉丸, 牛筋丸, 手打牛肉丸
+f: UMAMI=4 SALTY=2
+a: -
+d: BEEF
+en: Very springy hand-pounded beef balls (they bounce), in soup or in Chaoshan beef hotpot. 牛筋丸 contain bits of tendon.
+ro: Chiftele de vită foarte elastice, bătute cu mâna (sar ca mingea), în supă sau în hotpotul de vită Chaoshan. 牛筋丸 conțin bucățele de tendon.
+i: beef, salt, fish sauce | vită, sare, sos de pește
+a: FISH
+
+## 卤鹅 | Chaoshan Braised Goose | Gâscă înăbușită Chaoshan | POULTRY | GD
+alias: 卤鹅, 潮汕卤鹅, 卤水鹅, 卤鹅肝, 卤水拼盘
+f: SALTY=3 SWEET=1 UMAMI=4 RICH=3
+a: SOY GLUTEN
+d: POULTRY
+en: Lion-head goose braised in a dark aromatic soy brine with galangal, served sliced with garlic vinegar. Platters (卤水拼盘) add tofu, egg and offal.
+ro: Gâscă „cap de leu” înăbușită într-o saramură închisă și aromată de soia cu galangal, servită feliată cu oțet cu usturoi. Platourile (卤水拼盘) au și tofu, ou și organe.
+i: goose, soy sauce, galangal, star anise, garlic vinegar | gâscă, sos de soia, galangal, anason stelat, oțet cu usturoi
+
+## 粿条 | Kway Teow (Chaoshan Rice Noodles) | Kway Teow (tăiței de orez Chaoshan) | NOODLES | GD
+alias: 粿条, 粿条汤, 炒粿条, 牛肉粿条
+f: SALTY=2 UMAMI=3
+a: FISH
+d: BEEF PORK
+en: Flat rice noodles in clear broth with beef, pork, fish balls and fried garlic, or stir-fried. Chaoshan's daily noodle.
+ro: Tăiței plați de orez în supă limpede cu vită, porc, chiftele de pește și usturoi prăjit, sau căliți. Tăițeii zilnici din Chaoshan.
+i: rice noodles, beef, pork, fish balls, fried garlic | tăiței de orez, vită, porc, chiftele de pește, usturoi prăjit
+d: BEEF PORK FISH
+
+## 酿豆腐 | Hakka Stuffed Tofu | Tofu umplut Hakka | TOFU | GD
+alias: 客家酿豆腐, 酿豆腐, 东江酿豆腐
+f: SALTY=2 UMAMI=3 RICH=2
+a: SOY FISH GLUTEN
+d: PORK FISH
+en: Squares of tofu stuffed with minced pork and salted fish, pan-fried and braised. A Hakka home dish.
+ro: Pătrate de tofu umplute cu porc tocat și pește sărat, prăjite în tigaie și înăbușite. Un fel de casă Hakka.
+i: tofu, minced pork, salted fish, scallion, soy sauce | tofu, porc tocat, pește sărat, ceapă verde, sos de soia
+
+## 擂茶 | Lei Cha (Pounded Tea) | Lei Cha (ceai pisat) | DRINK | GD
+alias: 客家擂茶, 擂茶
+f: BITTER=2 SALTY=1 PUNGENT=1
+a: SESAME PEANUTS
+d: -
+en: Tea leaves, herbs, sesame and peanuts pounded into a paste and diluted with hot water, eaten with rice and puffed grains. Hakka tradition.
+ro: Frunze de ceai, ierburi, susan și alune pisate într-o pastă și diluate cu apă fierbinte, mâncate cu orez și boabe expandate. Tradiție Hakka.
+i: tea leaves, herbs, sesame, peanuts, rice | frunze de ceai, ierburi, susan, alune, orez
+
+## 鱼丸 | Fish Balls | Chiftele de pește | SEAFOOD | FJ
+alias: 福州鱼丸, 鱼丸汤, 墨鱼丸
+f: SALTY=2 UMAMI=3
+a: FISH
+d: FISH
+en: Bouncy balls of pounded fish, in clear soup or in hotpot. Fuzhou fish balls hide a pork filling.
+ro: Chiftele elastice din pește pisat, în supă limpede sau în hotpot. Cele din Fuzhou ascund o umplutură de porc.
+i: fish paste, starch, salt | pastă de pește, amidon, sare
+v: FJ | 福州鱼丸 | Fuzhou stuffed | Umplute din Fuzhou | Pork filled, in a light vinegar-peppery soup. | Umplute cu porc, într-o supă ușoară cu oțet și piper. | SALTY=2 UMAMI=3 SOUR=1 | FISH | FISH PORK
