@@ -93,7 +93,7 @@ i: sea worms, vinegar, garlic, mustard | viermi de mare, oțet, usturoi, muștar
 a: MUSTARD
 
 ## 海蛎煎 | Oyster Omelette | Omletă cu stridii | SEAFOOD | FJ
-alias: 蚵仔煎, 海蛎煎, 蚝烙, 蚵仔
+alias: 蚵仔煎, 海蛎煎, 蚝烙
 f: SALTY=2 SWEET=2 UMAMI=3 RICH=3
 a: MOLLUSCS EGGS
 d: SEAFOOD

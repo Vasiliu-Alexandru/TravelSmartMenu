@@ -305,7 +305,7 @@ ro: Un desert rece, ca o supă, din piure de mango, lapte de cocos, pulpă de po
 i: mango, pomelo, sago, coconut milk, evaporated milk | mango, pomelo, sago, lapte de cocos, lapte evaporat
 
 ## 蚝油生菜 | Lettuce with Oyster Sauce | Salată verde cu sos de stridii | VEGETABLE | GD
-alias: 白灼生菜, 蒜蓉生菜, 白灼菜心, 蚝油菜心, 油菜
+alias: 白灼生菜, 蒜蓉生菜, 白灼菜心, 蚝油菜心
 f: SALTY=2 UMAMI=3
 a: MOLLUSCS SOY GLUTEN
 d: -

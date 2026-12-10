@@ -65,7 +65,7 @@ ro: O foaie de tăiței reci prăjită pe plită cu ou, unsă cu sos dulce-acri�
 i: buckwheat-wheat noodle sheet, egg, sausage, onion, sweet sauce, vinegar | foaie de tăiței de hrișcă și grâu, ou, cârnat, ceapă, sos dulce, oțet
 
 ## 烤串 | Chuanr (Grilled Skewers) | Chuanr (frigărui la grătar) | BBQ | -
-alias: 烧烤, 烤串, 撸串, 烤肉串, 烤鸡翅, 烤腰子, 烤韭菜, 烤茄子, 烤馒头片, 烤面筋
+alias: 烧烤, 烤串, 撸串, 烤肉串, 烤鸡翅, 烤腰子, 烤韭菜, 烤茄子, 烤馒头片, 烤面筋, 烤鸭肠, 烤鸡胗
 f: SALTY=3 SPICY=3 SMOKY=3 PUNGENT=2 RICH=3
 a: SESAME
 d: -

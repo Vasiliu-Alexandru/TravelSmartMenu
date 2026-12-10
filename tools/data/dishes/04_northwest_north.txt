@@ -1,7 +1,7 @@
 # Northwest (Xinjiang, Shaanxi, Gansu, Ningxia), North (Beijing, Shandong, Shanxi, Henan) and Northeast. Please review allergens.
 
 ## 拉条子 | Laghman (Xinjiang Pulled Noodles) | Laghman (tăiței trași din Xinjiang) | NOODLES | XJ
-alias: 拌面, 新疆拌面, 过油肉拌面, 拉条子拌面
+alias: 新疆拌面, 过油肉拌面, 拉条子拌面
 f: SALTY=3 SPICY=2 UMAMI=3 RICH=3
 a: GLUTEN SOY
 d: LAMB

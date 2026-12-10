@@ -47,7 +47,7 @@ ro: Borcane mici de lut cu supă (coaste de porc, pui, ciuperci) gătite ore în
 i: pork ribs or chicken, water, ginger, salt | coaste de porc sau pui, apă, ghimbir, sare
 
 ## 南昌拌粉 | Nanchang Mixed Rice Noodles | Tăiței de orez amestecați din Nanchang | NOODLES | JX
-alias: 南昌拌粉, 炒粉, 江西米粉
+alias: 南昌拌粉, 江西米粉
 f: SALTY=3 SPICY=3 UMAMI=2
 a: SOY GLUTEN PEANUTS
 d: -
