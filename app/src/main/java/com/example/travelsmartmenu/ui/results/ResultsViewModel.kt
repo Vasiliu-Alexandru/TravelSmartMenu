@@ -37,6 +37,8 @@ data class ResultItem(
     val recommendation: Recommendation,
     /** "Sichuan version" when the dish has a regional version for where the user is. */
     val localVersion: com.example.travelsmartmenu.data.Region?,
+    /** How the local version tastes compared with the usual dish, biggest differences first. */
+    val localChanges: List<Pair<com.example.travelsmartmenu.domain.Flavour, Int>> = emptyList(),
 )
 
 data class ResultsFilters(
@@ -98,6 +100,7 @@ class ResultsViewModel(private val container: AppContainer) : ViewModel() {
                     flavours = facts.flavours,
                     recommendation = TasteScorer.score(facts, taste),
                     localVersion = local?.let { regions[it.regionCode] },
+                    localChanges = if (local != null && dish != null) local.flavours.changesFrom(dish.flavours) else emptyList(),
                 )
             }
             val shown = all

@@ -50,6 +50,7 @@ import com.example.travelsmartmenu.domain.Breakdown
 import com.example.travelsmartmenu.domain.MatchType
 import com.example.travelsmartmenu.domain.PartKind
 import com.example.travelsmartmenu.ui.AppViewModelProvider
+import com.example.travelsmartmenu.ui.common.flavourChangesText
 import com.example.travelsmartmenu.ui.common.LocalRomanian
 import com.example.travelsmartmenu.ui.common.displaySummary
 import com.example.travelsmartmenu.ui.common.displayName
@@ -157,6 +158,9 @@ fun DishDetailScreen(
                 }
             }
 
+            // Province switcher: how the dish changes from one province to another (score and flavour, live).
+            if (s.variations.isNotEmpty()) ProvinceSwitcher(s, onSelect = viewModel::select)
+
             // Score and warnings
             s.recommendation?.let { rec ->
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -165,24 +169,6 @@ fun DishDetailScreen(
                     else Text(t("Not enough flavour information to score this dish.",
                         "Nu sunt destule informații despre gust."), fontSize = 13.sp, color = TextMuted)
                     WarningBox(rec)
-                }
-            }
-
-            // Regional variations
-            if (s.variations.isNotEmpty()) {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    SectionLabel(t("Regional variations", "Variante regionale"))
-                    Text(t("Tap a version to see its flavours and score.", "Atinge o variantă pentru gust și scor."),
-                        fontSize = 12.sp, color = TextFaint)
-                    for (v in s.variations) {
-                        VariationCard(
-                            variation = v,
-                            regionName = s.regions[v.regionCode]?.label() ?: v.regionCode,
-                            here = v.regionCode == s.province,
-                            selected = s.selected?.key == v.key,
-                            onClick = { viewModel.select(v) },
-                        )
-                    }
                 }
             }
 
@@ -241,31 +227,6 @@ fun DishDetailScreen(
     }
 }
 
-@Composable
-private fun VariationCard(variation: Variation, regionName: String, here: Boolean, selected: Boolean, onClick: () -> Unit) {
-    Surface(
-        color = if (selected) Sage else Color.White,
-        shape = RoundedCornerShape(14.dp),
-        border = BorderStroke(if (selected) 2.dp else 1.dp, if (selected) DarkGreen else BorderLight),
-        modifier = Modifier.fillMaxWidth().clickable(onClick = onClick),
-    ) {
-        Column(Modifier.padding(12.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(regionName, fontWeight = FontWeight.Bold, color = DarkGreen)
-                variation.localNameZh?.let { Text("  $it", color = TextMuted, fontSize = 13.sp) }
-                Spacer(Modifier.weight(1f))
-                if (here) Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Default.Place, contentDescription = null, tint = Chili, modifier = Modifier.padding(end = 2.dp))
-                    Text(t("You're here", "Ești aici"), fontSize = 12.sp, color = Chili, fontWeight = FontWeight.SemiBold)
-                }
-            }
-            Text(t(variation.title, variation.titleRo ?: variation.title), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = TextStrong)
-            Spacer(Modifier.height(2.dp))
-            Text(t(variation.description, variation.descriptionRo ?: variation.description), fontSize = 13.sp, lineHeight = 18.sp, color = TextStrong)
-        }
-    }
-}
-
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun NameParts(b: Breakdown) {
@@ -298,5 +259,63 @@ private fun Pill(text: String, warn: Boolean = false) {
             .clip(RoundedCornerShape(50))
             .background(if (warn) Chili else Sage)
             .padding(horizontal = 10.dp, vertical = 4.dp),
+    )
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun ProvinceSwitcher(s: DishDetailUiState, onSelect: (com.example.travelsmartmenu.data.Variation?) -> Unit) {
+    Card(color = Sage) {
+        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            SectionLabel(t("Same dish, different province", "Același preparat, altă provincie"))
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                RegionChip(t("Usual", "Obișnuit"), s.selected == null) { onSelect(s.selected) }
+                val repeated = s.variations.groupingBy { it.regionCode }.eachCount()
+                for (v in s.variations) {
+                    val region = s.regions[v.regionCode]?.label() ?: v.regionCode
+                    val title = t(v.title, v.titleRo ?: v.title)
+                    val label = (if (v.regionCode == s.province) "📍 " else "") +
+                        if ((repeated[v.regionCode] ?: 0) > 1) "$region · $title" else region
+                    RegionChip(label, s.selected?.key == v.key) { if (s.selected?.key != v.key) onSelect(v) }
+                }
+            }
+            val selected = s.selected
+            val dish = s.dish
+            if (selected != null && dish != null) {
+                val now = s.recommendation?.score
+                val usual = s.usualScore
+                if (now != null && usual != null && now != usual) {
+                    Text(
+                        t("Your score: $usual → $now", "Scorul tău: $usual → $now"),
+                        fontWeight = FontWeight.Bold, fontSize = 16.sp, color = if (now > usual) DarkGreen else Chili,
+                    )
+                }
+                val changes = selected.flavours.changesFrom(dish.flavours)
+                if (changes.isNotEmpty()) Text(
+                    t("Here it is ", "Aici e ") + flavourChangesText(changes) + t(" than usual.", " decât de obicei."),
+                    fontSize = 14.sp, color = TextStrong,
+                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(t(selected.title, selected.titleRo ?: selected.title), fontWeight = FontWeight.SemiBold, fontSize = 14.sp, color = TextStrong)
+                    selected.localNameZh?.let { Text("  $it", fontSize = 14.sp, color = TextMuted) }
+                }
+                if (selected.regionCode == s.province) Text(t("📍 This is the version where you are.", "📍 Asta e varianta de unde ești."),
+                    fontSize = 12.sp, color = Chili, fontWeight = FontWeight.SemiBold)
+                Text(t(selected.description, selected.descriptionRo ?: selected.description), fontSize = 13.sp, lineHeight = 18.sp, color = TextMuted)
+            } else {
+                Text(t("Tap a province to see how its version changes the flavour and your score.",
+                    "Atinge o provincie ca să vezi cum îi schimbă varianta gustul și scorul tău."), fontSize = 12.sp, color = TextFaint)
+            }
+        }
+    }
+}
+
+@Composable
+private fun RegionChip(label: String, selected: Boolean, onClick: () -> Unit) {
+    androidx.compose.material3.FilterChip(
+        selected = selected, onClick = onClick, label = { Text(label, fontSize = 13.sp) },
+        colors = androidx.compose.material3.FilterChipDefaults.filterChipColors(
+            selectedContainerColor = DarkGreen, selectedLabelColor = androidx.compose.ui.graphics.Color.White,
+        ),
     )
 }

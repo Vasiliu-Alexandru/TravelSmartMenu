@@ -99,6 +99,20 @@ fun com.example.travelsmartmenu.data.Region.name(romanian: Boolean): String =
 @Composable fun com.example.travelsmartmenu.domain.NamePart.displayMeaning() = t(meaning, meaningRo ?: meaning)
 @Composable fun com.example.travelsmartmenu.domain.Breakdown.displaySummary() = t(summary, summaryRo)
 
+/** "spicier, less numbing" for the flavour changes of a regional version. */
+@Composable
+fun flavourChangesText(changes: List<Pair<Flavour, Int>>): String {
+    val romanian = LocalRomanian.current
+    return changes.joinToString(", ") { (f, d) ->
+        when {
+            romanian && d > 0 -> "mai ${f.ro.lowercase()}"
+            romanian -> "mai puțin ${f.ro.lowercase()}"
+            d > 0 -> "more ${f.en.lowercase()}"
+            else -> "less ${f.en.lowercase()}"
+        }
+    }
+}
+
 // ------------------------------------------------------------------ small building blocks
 
 @Composable

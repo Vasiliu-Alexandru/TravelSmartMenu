@@ -39,6 +39,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.travelsmartmenu.domain.MatchType
 import com.example.travelsmartmenu.ui.AppViewModelProvider
+import com.example.travelsmartmenu.ui.common.flavourChangesText
 import com.example.travelsmartmenu.ui.common.LocalRomanian
 import com.example.travelsmartmenu.ui.common.displaySummary
 import com.example.travelsmartmenu.ui.common.displayName
@@ -177,9 +178,7 @@ private fun ResultCard(item: ResultItem, onClick: () -> Unit) {
             FlavourChips(item.flavours)
             Spacer(Modifier.height(4.dp))
             ReasonsLine(item.recommendation)
-            item.localVersion?.let {
-                Text(t("${it.label()} version", "Varianta ${it.label()}"), fontSize = 12.sp, color = DarkGreen, fontWeight = FontWeight.Medium)
-            }
+            item.localVersion?.let { LocalVersionBadge(it.label(), item.localChanges) }
             if (item.matchType != MatchType.EXACT) {
                 Text(matchLabel(item.matchType), fontSize = 11.sp,
                     color = if (item.matchType == MatchType.UNKNOWN || item.matchType == MatchType.CLOSE) Amber else TextFaint)
@@ -189,5 +188,19 @@ private fun ResultCard(item: ResultItem, onClick: () -> Unit) {
                 WarningBox(item.recommendation)
             }
         }
+    }
+}
+
+/** Makes it obvious that the card shows the version cooked where the user is, and how it differs. */
+@Composable
+private fun LocalVersionBadge(region: String, changes: List<Pair<com.example.travelsmartmenu.domain.Flavour, Int>>) {
+    androidx.compose.foundation.layout.Spacer(Modifier.height(6.dp))
+    androidx.compose.material3.Surface(color = DarkGreen, shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp)) {
+        Text(
+            "📍 " + t("Local version: $region", "Varianta locală: $region") +
+                (if (changes.isNotEmpty()) " · " + flavourChangesText(changes) else ""),
+            color = androidx.compose.ui.graphics.Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+        )
     }
 }

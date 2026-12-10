@@ -28,7 +28,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.AddPhotoAlternate
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.MyLocation
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -191,9 +191,9 @@ fun JournalEditScreen(
                 }
                 OutlinedButton(onClick = { viewModel.useCurrentLocation(fresh = true) }, enabled = !s.locating) {
                     if (s.locating) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp, color = DarkGreen)
-                    else Icon(Icons.Default.MyLocation, contentDescription = null, tint = DarkGreen)
+                    else Icon(Icons.Default.Refresh, contentDescription = null, tint = DarkGreen)
                     Spacer(Modifier.width(8.dp))
-                    Text(t("Use my current location", "Folosește locația curentă"), color = DarkGreen)
+                    Text(t("Refresh location", "Reîmprospătează locația"), color = DarkGreen)
                 }
             }
 

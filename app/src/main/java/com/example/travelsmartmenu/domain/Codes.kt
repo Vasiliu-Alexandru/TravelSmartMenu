@@ -79,6 +79,13 @@ data class FlavourProfile(val values: Map<Flavour, Int>) {
     operator fun get(f: Flavour): Int = values[f] ?: 0
     val isEmpty: Boolean get() = values.values.all { it == 0 }
 
+    /** The flavours that differ most from [other] (e.g. a regional version vs the usual dish), biggest first. */
+    fun changesFrom(other: FlavourProfile, max: Int = 2, min: Int = 1): List<Pair<Flavour, Int>> =
+        Flavour.entries.map { it to this[it] - other[it] }
+            .filter { kotlin.math.abs(it.second) >= min }
+            .sortedByDescending { kotlin.math.abs(it.second) }
+            .take(max)
+
     /** Strongest flavours first, for short labels like "Spicy · Numbing · Rich". */
     fun dominant(limit: Int = 3, min: Int = 2): List<Flavour> =
         values.filter { it.value >= min }.entries.sortedByDescending { it.value }.take(limit).map { it.key }

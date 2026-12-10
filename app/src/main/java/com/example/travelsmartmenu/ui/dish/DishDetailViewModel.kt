@@ -36,6 +36,8 @@ data class DishDetailUiState(
     val selected: Variation? = null,
     val facts: DishFacts? = null,
     val recommendation: Recommendation? = null,
+    /** Score of the usual dish (no regional version), to show how much a version changes it. */
+    val usualScore: Int? = null,
 ) {
     val breakdown: Breakdown? get() = match?.breakdown
     val title: String get() = dish?.nameEn ?: breakdown?.summary?.ifBlank { null } ?: line?.original.orEmpty()
@@ -59,7 +61,15 @@ class DishDetailViewModel(handle: SavedStateHandle, private val container: AppCo
             s.match != null -> container.dishes.factsFor(s.match, null, null)
             else -> null
         }
-        s.copy(selected = selected, facts = facts, recommendation = facts?.let { TasteScorer.score(it, taste) })
+        val usual = when {
+            s.dish != null && s.match != null -> container.dishes.factsFor(s.match, s.dish, null)
+            s.dish != null -> s.dish.facts()
+            else -> null
+        }
+        s.copy(
+            selected = selected, facts = facts, recommendation = facts?.let { TasteScorer.score(it, taste) },
+            usualScore = usual?.let { TasteScorer.score(it, taste).score },
+        )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), DishDetailUiState())
 
     init {
