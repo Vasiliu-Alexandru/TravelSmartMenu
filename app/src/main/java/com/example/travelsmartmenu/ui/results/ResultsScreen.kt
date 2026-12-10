@@ -39,6 +39,11 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.travelsmartmenu.domain.MatchType
 import com.example.travelsmartmenu.ui.AppViewModelProvider
+import com.example.travelsmartmenu.ui.common.LocalRomanian
+import com.example.travelsmartmenu.ui.common.displaySummary
+import com.example.travelsmartmenu.ui.common.displayName
+import com.example.travelsmartmenu.ui.common.displayMeaning
+import com.example.travelsmartmenu.ui.common.label
 import com.example.travelsmartmenu.ui.common.Card
 import com.example.travelsmartmenu.ui.common.CategoryIcon
 import com.example.travelsmartmenu.ui.common.FlavourChips
@@ -100,9 +105,9 @@ fun ResultsScreen(
             item {
                 state.province?.let { region ->
                     Text(
-                        if (state.tailored) t("📍 ${region.nameEn}: showing local versions of dishes",
-                            "📍 ${region.nameEn}: se afișează variantele locale")
-                        else "📍 ${region.nameEn}",
+                        if (state.tailored) t("📍 ${region.label()}: showing local versions of dishes",
+                            "📍 ${region.label()}: se afișează variantele locale")
+                        else "📍 ${region.label()}",
                         fontSize = 13.sp, color = DarkGreen, fontWeight = FontWeight.SemiBold,
                     )
                     Spacer(Modifier.height(8.dp))
@@ -155,7 +160,7 @@ private fun ResultCard(item: ResultItem, onClick: () -> Unit) {
                 CategoryIcon(item.category)
                 Spacer(Modifier.width(10.dp))
                 Column(Modifier.weight(1f)) {
-                    Text(item.title, fontWeight = FontWeight.Bold, color = TextStrong, fontSize = 15.sp,
+                    Text(t(item.title, item.titleRo), fontWeight = FontWeight.Bold, color = TextStrong, fontSize = 15.sp,
                         maxLines = 2, overflow = TextOverflow.Ellipsis)
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(item.printed, fontSize = 13.sp, color = TextMuted)
@@ -173,7 +178,7 @@ private fun ResultCard(item: ResultItem, onClick: () -> Unit) {
             Spacer(Modifier.height(4.dp))
             ReasonsLine(item.recommendation)
             item.localVersion?.let {
-                Text(t("$it version", "Varianta $it"), fontSize = 12.sp, color = DarkGreen, fontWeight = FontWeight.Medium)
+                Text(t("${it.label()} version", "Varianta ${it.label()}"), fontSize = 12.sp, color = DarkGreen, fontWeight = FontWeight.Medium)
             }
             if (item.matchType != MatchType.EXACT) {
                 Text(matchLabel(item.matchType), fontSize = 11.sp,

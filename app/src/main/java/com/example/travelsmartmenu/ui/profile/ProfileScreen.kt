@@ -128,7 +128,7 @@ fun ProfileScreen(
                         colors = SwitchDefaults.colors(checkedTrackColor = DarkGreen),
                     )
                 }
-                ProvincePicker(s.settings.manualProvince, s.regions.map { it.code to "${it.nameEn} ${it.nameZh}" }) {
+                ProvincePicker(s.settings.manualProvince, s.regions.map { it.code to "${it.label()} ${it.nameZh}" }) {
                     viewModel.setManualProvince(it)
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -140,13 +140,6 @@ fun ProfileScreen(
             }
         }
 
-        Text(
-            t("Offline data: 3,102 dish names from the official Beijing menu translation list, hand-written dish guides, " +
-                "province outlines from Natural Earth (public domain), traditional→simplified table from OpenCC (Apache-2.0).",
-                "Date offline: 3.102 nume de preparate din lista oficială de traduceri a meniurilor din Beijing, ghiduri scrise de mână, " +
-                    "contururi de provincii din Natural Earth (domeniu public), tabel tradițional→simplificat din OpenCC (Apache-2.0)."),
-            fontSize = 11.sp, color = TextFaint,
-        )
         Spacer(Modifier.height(8.dp))
     }
 }

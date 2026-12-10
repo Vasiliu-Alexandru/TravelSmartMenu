@@ -53,6 +53,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.travelsmartmenu.data.journal.JournalEntry
 import com.example.travelsmartmenu.ui.AppViewModelProvider
+import com.example.travelsmartmenu.ui.common.name
+import com.example.travelsmartmenu.ui.common.label
 import com.example.travelsmartmenu.ui.common.Card
 import com.example.travelsmartmenu.ui.common.t
 import com.example.travelsmartmenu.ui.theme.Amber
@@ -79,6 +81,7 @@ fun JournalScreen(
     val scope = rememberCoroutineScope()
     val deletedText = t("Entry deleted", "Intrare ștearsă")
     val undoText = t("Undo", "Anulează")
+    val romanian = com.example.travelsmartmenu.ui.common.LocalRomanian.current
 
     Scaffold(
         containerColor = Cream,
@@ -122,7 +125,7 @@ fun JournalScreen(
                             shapes = s.shapes,
                             mealsPerProvince = s.mealsPerProvince,
                             entries = s.entries,
-                            regionLabel = { code -> s.regions[code]?.nameEn ?: code },
+                            regionLabel = { code -> s.regions[code]?.name(romanian) ?: code },
                             onPinClick = { onOpenEntry(it.id) },
                         )
                         Text(
@@ -153,7 +156,7 @@ fun JournalScreen(
                                 if (r == SnackbarResult.ActionPerformed) viewModel.undoDelete(entry)
                             }
                         }) {
-                            EntryRow(entry, s.regions[entry.provinceCode]?.nameEn) { onOpenEntry(entry.id) }
+                            EntryRow(entry, s.regions[entry.provinceCode]?.label()) { onOpenEntry(entry.id) }
                         }
                     }
                 }

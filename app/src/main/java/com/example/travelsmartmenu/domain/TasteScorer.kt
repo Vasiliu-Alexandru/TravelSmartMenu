@@ -12,8 +12,6 @@ enum class DietRule(val en: String, val ro: String, val forbidden: Set<DietTag>)
     NO_PORK("No pork", "Fără porc", setOf(DietTag.PORK)),
     NO_BEEF("No beef", "Fără vită", setOf(DietTag.BEEF)),
     NO_SEAFOOD("No fish or seafood", "Fără pește / fructe de mare", setOf(DietTag.FISH, DietTag.SEAFOOD)),
-    NO_OFFAL("No offal", "Fără organe", setOf(DietTag.OFFAL)),
-    NO_ALCOHOL("No alcohol", "Fără alcool", setOf(DietTag.ALCOHOL)),
 }
 
 /** The user's tastes. Likes are -2 (avoid) .. +2 (love); limits are the most they enjoy, 0..5. */

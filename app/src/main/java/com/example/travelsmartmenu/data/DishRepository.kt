@@ -38,6 +38,8 @@ data class Dish(
     val diet: Set<DietTag>,
     val originRegion: String?,
     val source: String,
+    /** Romanian text for reviewed dishes; null when not translated. */
+    val ro: DishRo? = null,
 ) {
     fun facts(confidence: Float = if (curated) 1f else 0.6f) =
         DishFacts(flavours, allergens, diet, confidence, curated)
@@ -52,9 +54,13 @@ data class Variation(
     /** Null = same as the dish. */
     val allergens: Set<Allergen>?,
     val diet: Set<DietTag>?,
+    val titleRo: String? = null,
+    val descriptionRo: String? = null,
 ) {
     fun facts(dish: Dish) = DishFacts(flavours, allergens ?: dish.allergens, diet ?: dish.diet, 1f, true)
 }
+
+data class DishRo(val name: String, val overview: String?, val history: String?, val ingredients: List<String>)
 
 data class Region(val code: String, val nameEn: String, val nameZh: String, val cuisine: String)
 
@@ -67,6 +73,11 @@ class DishRepository(private val context: Context, private val dao: DishDao) {
     private var knowledge: DishKnowledge? = null
     private var regions: Map<String, Region>? = null
 
+    /** Romanian text (assets/ro.json, built by tools/build_ro_json.py). Read on first use, on a background thread. */
+    private val romanian: RomanianText by lazy {
+        RomanianText.parse(context.assets.open("ro.json").bufferedReader().readText())
+    }
+
     suspend fun knowledge(): DishKnowledge = mutex.withLock {
         knowledge ?: withContext(Dispatchers.IO) {
             val text = ChineseText.fromPairs(context.assets.open("t2s.txt").bufferedReader().readText())
@@ -76,6 +87,7 @@ class DishRepository(private val context: Context, private val dao: DishDao) {
                     term = it.term,
                     kind = PartKind.valueOf(it.kind),
                     meaning = it.meaning,
+                    meaningRo = romanian.parts[it.term],
                     flavours = FlavourProfile.parse(it.flavours),
                     allergens = parseCodes(it.allergens),
                     diet = parseCodes(it.diet),
@@ -99,7 +111,13 @@ class DishRepository(private val context: Context, private val dao: DishDao) {
     }
 
     suspend fun variations(dishId: Int): List<Variation> = withContext(Dispatchers.IO) {
-        dao.variations(dishId).map { it.toVariation() }
+        val dishZh = dao.dish(dishId)?.nameZh
+        val seen = HashMap<String, Int>()
+        dao.variations(dishId).sortedBy { it.id }.map { entity ->
+            val n = seen.merge(entity.regionCode, 1, Int::plus)!! - 1
+            val ro = dishZh?.let { romanian.dishes[it]?.variations?.get("${entity.regionCode}#$n") }
+            entity.toVariation().copy(titleRo = ro?.first, descriptionRo = ro?.second)
+        }
     }
 
     suspend fun search(query: String): List<Dish> = withContext(Dispatchers.IO) {
@@ -125,6 +143,7 @@ class DishRepository(private val context: Context, private val dao: DishDao) {
     }
 
     private fun DishEntity.toDish() = Dish(
+        ro = romanian.dishes[nameZh]?.let { DishRo(it.name, it.overview, it.history, it.ingredients) },
         id = id,
         nameZh = nameZh,
         nameEn = nameEn,

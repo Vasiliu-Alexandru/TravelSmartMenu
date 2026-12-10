@@ -39,6 +39,7 @@ data class DishDetailUiState(
 ) {
     val breakdown: Breakdown? get() = match?.breakdown
     val title: String get() = dish?.nameEn ?: breakdown?.summary?.ifBlank { null } ?: line?.original.orEmpty()
+    val titleRo: String get() = dish?.let { it.ro?.name ?: it.nameEn } ?: breakdown?.summaryRo?.ifBlank { null } ?: line?.original.orEmpty()
 }
 
 class DishDetailViewModel(handle: SavedStateHandle, private val container: AppContainer) : ViewModel() {

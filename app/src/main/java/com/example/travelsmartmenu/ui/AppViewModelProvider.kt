@@ -15,7 +15,6 @@ import com.example.travelsmartmenu.ui.onboarding.OnboardingViewModel
 import com.example.travelsmartmenu.ui.profile.ProfileViewModel
 import com.example.travelsmartmenu.ui.results.ResultsViewModel
 import com.example.travelsmartmenu.ui.scan.ScanViewModel
-import com.example.travelsmartmenu.ui.search.SearchViewModel
 
 /** Creates every screen's ViewModel with its repositories. */
 object AppViewModelProvider {
@@ -25,7 +24,6 @@ object AppViewModelProvider {
         initializer { ScanViewModel(container()) }
         initializer { ResultsViewModel(container()) }
         initializer { DishDetailViewModel(createSavedStateHandle(), container()) }
-        initializer { SearchViewModel(container()) }
         initializer { JournalViewModel(container()) }
         initializer { JournalEditViewModel(createSavedStateHandle(), container()) }
         initializer { ProfileViewModel(container()) }

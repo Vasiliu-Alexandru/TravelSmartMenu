@@ -50,6 +50,10 @@ import com.example.travelsmartmenu.domain.Breakdown
 import com.example.travelsmartmenu.domain.MatchType
 import com.example.travelsmartmenu.domain.PartKind
 import com.example.travelsmartmenu.ui.AppViewModelProvider
+import com.example.travelsmartmenu.ui.common.LocalRomanian
+import com.example.travelsmartmenu.ui.common.displaySummary
+import com.example.travelsmartmenu.ui.common.displayName
+import com.example.travelsmartmenu.ui.common.displayMeaning
 import com.example.travelsmartmenu.ui.common.AmberNote
 import com.example.travelsmartmenu.ui.common.Card
 import com.example.travelsmartmenu.ui.common.CategoryIcon
@@ -132,7 +136,7 @@ fun DishDetailScreen(
                 }
                 ScoreBadge(s.recommendation, size = 58)
             }
-            Text(s.title, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = TextStrong)
+            Text(t(s.title, s.titleRo), fontSize = 20.sp, fontWeight = FontWeight.Bold, color = TextStrong)
 
             // What was printed on the menu
             s.line?.let { line ->
@@ -173,7 +177,7 @@ fun DishDetailScreen(
                     for (v in s.variations) {
                         VariationCard(
                             variation = v,
-                            regionName = s.regions[v.regionCode]?.nameEn ?: v.regionCode,
+                            regionName = s.regions[v.regionCode]?.label() ?: v.regionCode,
                             here = v.regionCode == s.province,
                             selected = s.selected?.key == v.key,
                             onClick = { viewModel.select(v) },
@@ -186,7 +190,7 @@ fun DishDetailScreen(
             s.facts?.let { facts ->
                 if (!facts.flavours.isEmpty) Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     SectionLabel(
-                        s.selected?.let { t("Flavour: ${s.regions[it.regionCode]?.nameEn} version", "Gust: varianta ${s.regions[it.regionCode]?.nameEn}") }
+                        s.selected?.let { t("Flavour: ${s.regions[it.regionCode]?.label()} version", "Gust: varianta ${s.regions[it.regionCode]?.label()}") }
                             ?: t("Flavour", "Gust")
                     )
                     FlavourBars(facts.flavours, compareTo = if (s.selected != null) dish?.flavours else null)
@@ -195,16 +199,20 @@ fun DishDetailScreen(
             }
 
             // Overview, history, ingredients
-            dish?.overview?.let { Text(it, fontSize = 15.sp, lineHeight = 22.sp, color = TextStrong) }
-            dish?.history?.let {
+            val romanian = LocalRomanian.current
+            val overview = if (romanian) dish?.ro?.overview ?: dish?.overview else dish?.overview
+            val history = if (romanian) dish?.ro?.history ?: dish?.history else dish?.history
+            val ingredients = if (romanian) dish?.ro?.ingredients?.ifEmpty { null } ?: dish?.ingredients.orEmpty() else dish?.ingredients.orEmpty()
+            overview?.let { Text(it, fontSize = 15.sp, lineHeight = 22.sp, color = TextStrong) }
+            history?.let {
                 Column { SectionLabel(t("History", "Istorie")); Spacer(Modifier.height(4.dp)); Text(it, fontSize = 14.sp, lineHeight = 20.sp, color = TextStrong) }
             }
-            if (dish != null && dish.ingredients.isNotEmpty()) {
+            if (ingredients.isNotEmpty()) {
                 Column {
                     SectionLabel(t("Main ingredients", "Ingrediente principale"))
                     Spacer(Modifier.height(6.dp))
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        dish.ingredients.forEach { Pill(it) }
+                        ingredients.forEach { Pill(it) }
                     }
                 }
             }
@@ -228,7 +236,6 @@ fun DishDetailScreen(
             // Name explained from its parts
             s.breakdown?.let { b -> if (b.parts.isNotEmpty() && (dish == null || !dish.curated)) NameParts(b) }
 
-            dish?.let { Text(t("Source: ", "Sursă: ") + it.source, fontSize = 11.sp, color = TextFaint) }
             Spacer(Modifier.height(8.dp))
         }
     }
@@ -252,9 +259,9 @@ private fun VariationCard(variation: Variation, regionName: String, here: Boolea
                     Text(t("You're here", "Ești aici"), fontSize = 12.sp, color = Chili, fontWeight = FontWeight.SemiBold)
                 }
             }
-            Text(variation.title, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = TextStrong)
+            Text(t(variation.title, variation.titleRo ?: variation.title), fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = TextStrong)
             Spacer(Modifier.height(2.dp))
-            Text(variation.description, fontSize = 13.sp, lineHeight = 18.sp, color = TextStrong)
+            Text(t(variation.description, variation.descriptionRo ?: variation.description), fontSize = 13.sp, lineHeight = 18.sp, color = TextStrong)
         }
     }
 }
@@ -268,7 +275,7 @@ private fun NameParts(b: Breakdown) {
             when (segment) {
                 is Breakdown.Segment.Known -> if (segment.part.kind != PartKind.HEADER) Row {
                     Text(segment.part.term, fontWeight = FontWeight.Bold, color = DarkGreen, fontSize = 16.sp, modifier = Modifier.width(64.dp))
-                    Text(segment.part.meaning, fontSize = 14.sp, color = TextStrong)
+                    Text(segment.part.displayMeaning(), fontSize = 14.sp, color = TextStrong)
                 }
                 is Breakdown.Segment.Unknown -> Row {
                     Text(segment.text, fontWeight = FontWeight.Bold, color = TextFaint, fontSize = 16.sp, modifier = Modifier.width(64.dp))

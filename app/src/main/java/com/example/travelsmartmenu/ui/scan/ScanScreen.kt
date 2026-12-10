@@ -76,7 +76,6 @@ private const val FRAME_HEIGHT = 0.7f
 @Composable
 fun ScanScreen(
     onResults: () -> Unit,
-    onTypeName: () -> Unit,
     viewModel: ScanViewModel = viewModel(factory = AppViewModelProvider.Factory),
 ) {
     val context = LocalContext.current
@@ -230,12 +229,6 @@ fun ScanScreen(
                         }
                     }
                 }
-            }
-            TextButton(onClick = onTypeName) {
-                Icon(Icons.Default.Keyboard, contentDescription = null, tint = Color.White, modifier = Modifier.size(18.dp))
-                Spacer(Modifier.width(6.dp))
-                Text(t("Handwritten menu? Type or draw the name", "Meniu scris de mână? Scrie sau desenează numele"),
-                    color = Color.White, fontSize = 13.sp)
             }
         }
     }

@@ -27,6 +27,7 @@ data class ResultItem(
     val dishId: Int?,
     /** Best English name: the dish's, or a description built from the name's parts. */
     val title: String,
+    val titleRo: String,
     /** As printed on the menu. */
     val printed: String,
     val price: String?,
@@ -35,7 +36,7 @@ data class ResultItem(
     val flavours: FlavourProfile,
     val recommendation: Recommendation,
     /** "Sichuan version" when the dish has a regional version for where the user is. */
-    val localVersion: String?,
+    val localVersion: com.example.travelsmartmenu.data.Region?,
 )
 
 data class ResultsFilters(
@@ -89,13 +90,14 @@ class ResultsViewModel(private val container: AppContainer) : ViewModel() {
                     index = index,
                     dishId = dish?.id,
                     title = dish?.nameEn ?: match.breakdown.summary.ifBlank { understood.line.original },
+                    titleRo = dish?.let { it.ro?.name ?: it.nameEn } ?: match.breakdown.summaryRo.ifBlank { understood.line.original },
                     printed = understood.line.original,
                     price = understood.line.price,
                     category = dish?.category ?: match.breakdown.category,
                     matchType = match.type,
                     flavours = facts.flavours,
                     recommendation = TasteScorer.score(facts, taste),
-                    localVersion = local?.let { regions[it.regionCode]?.nameEn },
+                    localVersion = local?.let { regions[it.regionCode] },
                 )
             }
             val shown = all

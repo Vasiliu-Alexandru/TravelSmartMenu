@@ -84,6 +84,21 @@ fun t(en: String, ro: String): String = if (LocalRomanian.current) ro else en
 @Composable fun DietRule.label() = t(en, ro)
 @Composable fun DishCategory.label() = t(en, ro)
 
+/** Province names; most are the same in Romanian. */
+private val REGION_RO = mapOf(
+    "NM" to "Mongolia Interioară", "XZ" to "Tibet (Xizang)", "MO" to "Macao",
+)
+
+fun com.example.travelsmartmenu.data.Region.name(romanian: Boolean): String =
+    if (romanian) REGION_RO[code] ?: nameEn else nameEn
+
+@Composable fun com.example.travelsmartmenu.data.Region.label(): String = name(LocalRomanian.current)
+
+// Dish text in the chosen language (English when no Romanian text exists).
+@Composable fun com.example.travelsmartmenu.data.Dish.displayName() = t(nameEn, ro?.name ?: nameEn)
+@Composable fun com.example.travelsmartmenu.domain.NamePart.displayMeaning() = t(meaning, meaningRo ?: meaning)
+@Composable fun com.example.travelsmartmenu.domain.Breakdown.displaySummary() = t(summary, summaryRo)
+
 // ------------------------------------------------------------------ small building blocks
 
 @Composable
@@ -175,10 +190,11 @@ fun ReasonsLine(recommendation: Recommendation, max: Int = 2) {
 @Composable
 fun WarningBox(recommendation: Recommendation, modifier: Modifier = Modifier) {
     if (!recommendation.blocked && !recommendation.vegetarianUnconfirmed) return
+    val romanian = LocalRomanian.current
     val lines = buildList {
         if (recommendation.allergenHits.isNotEmpty()) add(
             t("Usually contains: ", "De obicei conține: ") +
-                recommendation.allergenHits.joinToString(", ") { it.en.lowercase() }
+                recommendation.allergenHits.joinToString(", ") { (if (romanian) it.ro else it.en).lowercase() }
         )
         for (rule in recommendation.dietHits) add(
             when (rule) {
@@ -186,8 +202,6 @@ fun WarningBox(recommendation: Recommendation, modifier: Modifier = Modifier) {
                 DietRule.NO_PORK -> t("Contains pork", "Conține porc")
                 DietRule.NO_BEEF -> t("Contains beef", "Conține vită")
                 DietRule.NO_SEAFOOD -> t("Contains fish or seafood", "Conține pește sau fructe de mare")
-                DietRule.NO_OFFAL -> t("Contains offal", "Conține organe")
-                DietRule.NO_ALCOHOL -> t("Cooked with alcohol", "Gătit cu alcool")
             }
         )
         if (recommendation.vegetarianUnconfirmed && recommendation.dietHits.isEmpty()) add(
@@ -317,7 +331,7 @@ fun LocationBar(
     val fg = if (dark) Color.White else DarkGreen
     val text = when (state) {
         is LocationState.Found -> {
-            val province = state.provinceCode?.let { regions[it]?.nameEn } ?: t("Outside China", "În afara Chinei")
+            val province = state.provinceCode?.let { regions[it]?.label() } ?: t("Outside China", "În afara Chinei")
             val coords = "%.2f°%s %.2f°%s".format(
                 kotlin.math.abs(state.latitude), if (state.latitude >= 0) "N" else "S",
                 kotlin.math.abs(state.longitude), if (state.longitude >= 0) "E" else "W",
@@ -329,7 +343,7 @@ fun LocationBar(
         LocationState.Unavailable -> t("No GPS signal", "Fără semnal GPS")
         LocationState.Unknown -> t("Location", "Locație")
     }
-    val manual = manualProvince?.let { regions[it]?.nameEn }
+    val manual = manualProvince?.let { regions[it]?.label() }
     Row(
         modifier = modifier
             .clip(RoundedCornerShape(50))

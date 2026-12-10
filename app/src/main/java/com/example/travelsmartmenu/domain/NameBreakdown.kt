@@ -10,6 +10,8 @@ data class NamePart(
     val diet: Set<DietTag>,
     val regionHint: String?,
     val category: DishCategory?,
+    /** Romanian meaning, when translated. */
+    val meaningRo: String? = null,
 )
 
 /** Explanation of a dish name built from its parts. */
@@ -20,6 +22,8 @@ data class Breakdown(
     val coverage: Float,
     /** Short English description, e.g. "Shredded beef, dry-fried until slightly crisp, with chilies". */
     val summary: String,
+    /** The same description in Romanian. */
+    val summaryRo: String = summary,
     val flavours: FlavourProfile,
     val allergens: Set<Allergen>,
     val diet: Set<DietTag>,
@@ -51,7 +55,8 @@ class NameBreakdown(parts: Collection<NamePart>) {
         return Breakdown(
             segments = segments,
             coverage = if (key.isEmpty()) 0f else coveredChars.toFloat() / key.length,
-            summary = summarise(meaningful),
+            summary = summarise(meaningful, romanian = false),
+            summaryRo = summarise(meaningful, romanian = true),
             flavours = FlavourProfile.sum(meaningful.map { it.flavours }),
             allergens = meaningful.flatMap { it.allergens }.toSet(),
             diet = meaningful.flatMap { it.diet }.toSet(),
@@ -111,20 +116,24 @@ class NameBreakdown(parts: Collection<NamePart>) {
     }
 
     /** "Shredded beef with green peppers · dry-fried until slightly crisp" */
-    private fun summarise(parts: List<NamePart>): String {
-        val cut = parts.lastOrNull { it.kind == PartKind.CUT }?.meaning
-        val ingredients = parts.filter { it.kind == PartKind.INGREDIENT }.map { it.meaning }.distinct()
-        val form = parts.lastOrNull { it.kind == PartKind.FORM }?.meaning
-        val how = parts.filter { it.kind == PartKind.METHOD || it.kind == PartKind.FLAVOUR }.map { it.meaning }
-        val region = parts.firstOrNull { it.kind == PartKind.REGION }?.meaning
+    /** Romanian puts the cut after the ingredients ("vită în fâșii"), English before ("Shredded beef"). */
+    private fun summarise(parts: List<NamePart>, romanian: Boolean): String {
+        fun NamePart.text() = if (romanian) meaningRo ?: meaning else meaning
+        val cut = parts.lastOrNull { it.kind == PartKind.CUT }?.text()
+        val ingredients = parts.filter { it.kind == PartKind.INGREDIENT }.map { it.text() }.distinct()
+        val form = parts.lastOrNull { it.kind == PartKind.FORM }?.text()
+        val how = parts.filter { it.kind == PartKind.METHOD || it.kind == PartKind.FLAVOUR }.map { it.text() }
+        val region = parts.firstOrNull { it.kind == PartKind.REGION }?.text()
 
         val main = buildString {
-            if (cut != null && ingredients.isNotEmpty()) append(cut).append(' ')
+            if (!romanian && cut != null && ingredients.isNotEmpty()) append(cut).append(' ')
             when (ingredients.size) {
                 0 -> {}
                 1 -> append(ingredients[0])
-                else -> append(ingredients.dropLast(1).joinToString(", ")).append(" and ").append(ingredients.last())
+                else -> append(ingredients.dropLast(1).joinToString(", "))
+                    .append(if (romanian) " și " else " and ").append(ingredients.last())
             }
+            if (romanian && cut != null && ingredients.isNotEmpty()) append(' ').append(cut)
             if (form != null) {
                 if (isNotEmpty()) append(" · ")
                 append(form)

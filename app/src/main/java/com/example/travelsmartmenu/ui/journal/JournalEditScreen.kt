@@ -67,6 +67,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.travelsmartmenu.ui.AppViewModelProvider
+import com.example.travelsmartmenu.ui.common.label
 import com.example.travelsmartmenu.ui.common.SectionLabel
 import com.example.travelsmartmenu.ui.common.t
 import com.example.travelsmartmenu.ui.theme.Amber
@@ -149,7 +150,7 @@ fun JournalEditScreen(
                             FilterChip(
                                 selected = f.variationRegion == v.regionCode,
                                 onClick = { viewModel.edit { it.copy(variationRegion = if (it.variationRegion == v.regionCode) null else v.regionCode) } },
-                                label = { Text(s.regions[v.regionCode]?.nameEn ?: v.regionCode) },
+                                label = { Text(s.regions[v.regionCode]?.label() ?: v.regionCode) },
                                 colors = FilterChipDefaults.filterChipColors(selectedContainerColor = Sage, selectedLabelColor = DarkGreen),
                             )
                         }
@@ -180,7 +181,7 @@ fun JournalEditScreen(
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 SectionLabel(t("Where", "Unde"))
                 val where = listOfNotNull(
-                    f.provinceCode?.let { s.regions[it]?.nameEn },
+                    f.provinceCode?.let { s.regions[it]?.label() },
                     if (f.latitude != null && f.longitude != null) "%.4f, %.4f".format(f.latitude, f.longitude) else null,
                 ).joinToString(" · ").ifBlank { t("No location", "Fără locație") }
                 Text(where, color = DarkGreen, fontWeight = FontWeight.SemiBold)

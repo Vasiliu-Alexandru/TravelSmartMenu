@@ -44,7 +44,6 @@ import com.example.travelsmartmenu.ui.onboarding.OnboardingViewModel
 import com.example.travelsmartmenu.ui.profile.ProfileScreen
 import com.example.travelsmartmenu.ui.results.ResultsScreen
 import com.example.travelsmartmenu.ui.scan.ScanScreen
-import com.example.travelsmartmenu.ui.search.SearchScreen
 import com.example.travelsmartmenu.ui.theme.Cream
 import com.example.travelsmartmenu.ui.theme.DarkGreen
 import com.example.travelsmartmenu.ui.theme.Sage
@@ -66,7 +65,6 @@ object Routes {
     const val ONBOARDING = "onboarding"
     const val SCAN = "scan"
     const val RESULTS = "results"
-    const val SEARCH = "search"
     const val JOURNAL = "journal"
     const val PROFILE = "profile"
 
@@ -84,7 +82,6 @@ private data class Tab(val route: String, val en: String, val ro: String, val ic
 
 private val TABS = listOf(
     Tab(Routes.SCAN, "Scan", "Scanează", Icons.Default.CameraAlt),
-    Tab(Routes.SEARCH, "Search", "Caută", Icons.Default.Search),
     Tab(Routes.JOURNAL, "Journal", "Jurnal", Icons.Default.MenuBook),
     Tab(Routes.PROFILE, "Taste", "Gust", Icons.Default.Person),
 )
@@ -145,7 +142,6 @@ private fun AppNavHost(startDestination: String, nav: NavHostController = rememb
             composable(Routes.SCAN) {
                 ScanScreen(
                     onResults = { nav.navigate(Routes.RESULTS) },
-                    onTypeName = { nav.navigateToTab(Routes.SEARCH) },
                 )
             }
             composable(Routes.RESULTS) {
@@ -167,9 +163,6 @@ private fun AppNavHost(startDestination: String, nav: NavHostController = rememb
                         nav.navigate(Routes.journalEdit(dishId = dishId, line = line, variation = variation))
                     },
                 )
-            }
-            composable(Routes.SEARCH) {
-                SearchScreen(onOpenDish = { nav.navigate(Routes.dish(it)) })
             }
             composable(Routes.JOURNAL) {
                 JournalScreen(
