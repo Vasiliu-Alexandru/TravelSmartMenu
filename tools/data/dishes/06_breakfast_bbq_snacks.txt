@@ -1,0 +1,265 @@
+# Breakfast, BBQ, hotpot items, street snacks, desserts and vegetarian dishes. Please review allergens.
+
+## 包子 | Baozi (Steamed Buns) | Baozi (chifle la abur) | BREAD | -
+alias: 肉包, 菜包, 鲜肉包, 大肉包, 素包, 香菇青菜包, 酱肉包, 狗不理包子
+f: SALTY=2 UMAMI=2
+a: GLUTEN SOY
+d: PORK
+en: Fluffy steamed wheat buns with a filling, usually pork (肉包) or vegetables (菜包/素包). The basic Chinese breakfast, sold by the piece.
+ro: Chifle pufoase de grâu la abur, cu umplutură, de obicei porc (肉包) sau legume (菜包/素包). Micul-dejun chinezesc de bază, vândut la bucată.
+i: wheat flour, pork or vegetables, soy sauce, ginger | făină de grâu, porc sau legume, sos de soia, ghimbir
+v: TJ | 狗不理包子 | Tianjin Goubuli | Goubuli din Tianjin | Famous brand with 18 pleats; juicy pork filling, tourist-priced. | Marcă celebră cu 18 pliuri; umplutură suculentă de porc, prețuri pentru turiști. | SALTY=2 UMAMI=3 RICH=3
+
+## 馒头 | Mantou (Plain Steamed Bun) | Mantou (chiflă simplă la abur) | BREAD | -
+alias: 白馒头, 花卷, 银丝卷, 刀切馒头
+f: SWEET=1
+a: GLUTEN
+d: -
+en: A plain, slightly sweet steamed wheat bun with no filling; 花卷 is twisted with scallion oil. The bread of northern China.
+ro: O chiflă simplă de grâu la abur, ușor dulce, fără umplutură; 花卷 e răsucită cu ulei de ceapă verde. Pâinea nordului Chinei.
+i: wheat flour, yeast | făină de grâu, drojdie
+
+## 鸡蛋灌饼 | Egg-Filled Pancake | Clătită umplută cu ou | BREAD | HA
+alias: 鸡蛋灌饼, 手抓饼
+f: SALTY=2 RICH=3
+a: GLUTEN EGGS SOY
+d: -
+en: A flaky flatbread puffed on the griddle, then an egg is poured inside; with lettuce, sauce and often sausage. 手抓饼 is the layered Taiwanese-style version.
+ro: O lipie foietată umflată pe plită, apoi se toarnă un ou înăuntru; cu salată, sos și adesea cârnat. 手抓饼 e versiunea stratificată în stil taiwanez.
+i: wheat flour, egg, lettuce, sweet bean sauce, oil | făină de grâu, ou, salată verde, sos dulce de fasole, ulei
+
+## 茶叶蛋 | Tea Egg | Ou fiert în ceai | SNACK | -
+alias: 茶叶蛋, 卤蛋, 卤鸡蛋
+f: SALTY=2 UMAMI=2
+a: EGGS SOY GLUTEN
+d: -
+en: Hard-boiled egg simmered in tea, soy sauce and spices so the cracked shell leaves a marbled pattern. Sold in every convenience store.
+ro: Ou fiert tare, ținut la foc mic în ceai, sos de soia și condimente, așa că printre crăpăturile cojii rămâne un model marmorat. Se vinde în orice magazin.
+i: egg, tea, soy sauce, star anise | ou, ceai, sos de soia, anason stelat
+
+## 小米粥 | Millet Porridge | Terci de mei | RICE | -
+alias: 小米粥, 白粥, 八宝粥, 南瓜粥, 杂粮粥, 紫米粥
+f: SWEET=1
+a: -
+d: -
+en: Plain porridge of millet, rice or mixed grains, eaten at breakfast with pickles and buns. 八宝粥 is the sweet eight-treasure version with beans and nuts.
+ro: Terci simplu de mei, orez sau cereale amestecate, mâncat la micul-dejun cu murături și chifle. 八宝粥 e varianta dulce „opt comori”, cu fasole și nuci.
+i: millet or rice, water | mei sau orez, apă
+
+## 饭团 | Rice Roll (Cifantuan) | Rulou de orez (Cifantuan) | RICE | SH
+alias: 粢饭团, 饭团, 台式饭团
+f: SALTY=2 SWEET=1 RICH=2
+a: GLUTEN EGGS
+d: PORK
+en: Sticky rice pressed around youtiao, pork floss, pickles and sometimes egg; a hand-held Shanghai and Taiwan breakfast.
+ro: Orez lipicios presat în jurul unui youtiao, fulgi de porc, murături și uneori ou; un mic-dejun din Shanghai și Taiwan care se ține în mână.
+i: glutinous rice, youtiao, pork floss, pickled mustard, egg | orez glutinos, youtiao, fulgi de porc, muștar murat, ou
+
+## 烤冷面 | Kao Lengmian (Griddled Noodle Sheet) | Kao Lengmian (foaie de tăiței la plită) | SNACK | HL
+alias: 烤冷面
+f: SWEET=2 SOUR=1 SALTY=2 RICH=2
+a: GLUTEN EGGS SOY
+d: PORK
+en: A sheet of cold noodle griddled with egg, brushed with sweet-sour sauce, rolled around sausage and onion and cut up. Northeastern street snack.
+ro: O foaie de tăiței reci prăjită pe plită cu ou, unsă cu sos dulce-acrișor, rulată în jurul unui cârnat și al cepei și tăiată bucăți. Gustare de stradă din Nord-Est.
+i: buckwheat-wheat noodle sheet, egg, sausage, onion, sweet sauce, vinegar | foaie de tăiței de hrișcă și grâu, ou, cârnat, ceapă, sos dulce, oțet
+
+## 烤串 | Chuanr (Grilled Skewers) | Chuanr (frigărui la grătar) | BBQ | -
+alias: 烧烤, 烤串, 撸串, 烤肉串, 烤鸡翅, 烤腰子, 烤韭菜, 烤茄子, 烤馒头片, 烤面筋
+f: SALTY=3 SPICY=3 SMOKY=3 PUNGENT=2 RICH=3
+a: SESAME
+d: -
+en: Night BBQ: small skewers of meat, offal, seafood, vegetables or bread grilled over charcoal and dusted with cumin, chili and salt. Ordered per stick (串) with beer.
+ro: Grătar de seară: frigărui mici cu carne, organe, fructe de mare, legume sau pâine, la jar, presărate cu chimion, ardei iute și sare. Se comandă la bucată (串), cu bere.
+i: skewered meat or vegetables, cumin, chili flakes, salt, sesame | carne sau legume pe frigărui, chimion, fulgi de ardei, sare, susan
+
+## 烤鱼 | Wanzhou Grilled Fish | Pește la grătar Wanzhou | SEAFOOD | CQ
+alias: 万州烤鱼, 巫山烤鱼, 纸包鱼, 麻辣烤鱼, 豆豉烤鱼, 香辣烤鱼
+f: SPICY=4 NUMBING=3 SALTY=3 RICH=4 SMOKY=2
+a: FISH SOY GLUTEN
+d: FISH
+en: A whole fish grilled, then brought on a metal tray over a flame swimming in spicy sauce with vegetables you add. You choose the fish, weight and flavour (spicy, black bean, garlic...).
+ro: Un pește întreg la grătar, adus apoi într-o tavă de metal pe flacără, înotând în sos iute cu legumele pe care le adaugi. Alegi peștele, greutatea și aroma (iute, fasole neagră, usturoi...).
+i: whole fish, chili bean paste, dried chilies, Sichuan pepper, vegetables | pește întreg, pastă iute de fasole, ardei iuți uscați, piper de Sichuan, legume
+
+## 毛肚 | Beef Tripe (Hotpot) | Burtă de vită (hotpot) | HOTPOT | CQ
+alias: 鲜毛肚, 千层毛肚, 牛百叶, 千层肚
+f: SPICY=2 RICH=1
+a: -
+d: BEEF OFFAL
+en: Frilly beef tripe, the essential Chongqing hotpot item: dip it in the boiling broth for about 15 seconds ("seven up, eight down") so it stays crunchy.
+ro: Burtă de vită încrețită, elementul esențial al hotpotului din Chongqing: o ții în supa clocotită cam 15 secunde („de șapte ori sus, de opt ori jos”) ca să rămână crocantă.
+i: beef tripe | burtă de vită
+
+## 鸭肠 | Duck Intestines (Hotpot) | Intestine de rață (hotpot) | HOTPOT | CQ
+alias: 鲜鸭肠, 黄喉, 鹅肠
+f: RICH=1
+a: -
+d: POULTRY OFFAL
+en: Long, thin duck intestines dipped briefly in hotpot until they curl; crunchy. 黄喉 (aorta) is another crunchy favourite.
+ro: Intestine lungi și subțiri de rață, ținute scurt în hotpot până se încovoaie; crocante. 黄喉 (aorta) e altă preferată crocantă.
+i: duck intestines | intestine de rață
+
+## 肥牛 | Sliced Fatty Beef (Hotpot) | Vită grasă feliată (hotpot) | HOTPOT | -
+alias: 肥牛卷, 雪花肥牛, 精品肥牛, 肥羊卷, 羊肉卷
+f: RICH=3 UMAMI=2
+a: -
+d: BEEF
+en: Paper-thin rolls of marbled beef (or lamb, 羊肉卷) cooked in seconds in hotpot. Usually the most ordered plate.
+ro: Rulouri foarte subțiri de vită marmorată (sau miel, 羊肉卷) gătite în câteva secunde în hotpot. De obicei farfuria cea mai comandată.
+i: marbled beef | vită marmorată
+
+## 麻辣烫 | Malatang | Malatang | HOTPOT | SC
+alias: 麻辣烫, 杨国福麻辣烫, 张亮麻辣烫
+f: SPICY=3 NUMBING=2 SALTY=3 UMAMI=3
+a: SOY GLUTEN SESAME PEANUTS
+d: -
+en: You fill a bowl with skewers or loose ingredients from a fridge, it is weighed and cooked in broth. Choose spice level; chains also offer a milder bone or tomato broth.
+ro: Umpli un castron cu ingrediente dintr-un frigider, se cântărește și se fierbe în supă. Alegi nivelul de iuțeală; lanțurile au și supă mai blândă de oase sau de roșii.
+i: chosen vegetables, tofu, meatballs, noodles, spicy broth, sesame paste | legume la alegere, tofu, chiftele, tăiței, supă iute, pastă de susan
+
+## 关东煮 | Oden (Convenience-Store Simmered Items) | Oden (din magazinele de cartier) | SNACK | -
+alias: 关东煮
+f: SALTY=2 UMAMI=3
+a: FISH SOY GLUTEN EGGS
+d: FISH
+en: Fish balls, tofu, radish, eggs and sausages simmered in light broth at convenience-store counters; pick by the piece.
+ro: Chiftele de pește, tofu, ridiche, ouă și cârnați fierți într-o supă ușoară la tejghelele magazinelor; alegi la bucată.
+i: fish balls, fish cake, radish, tofu, eggs, kelp broth, soy sauce | chiftele de pește, turtă de pește, ridiche, tofu, ouă, supă de alge, sos de soia
+
+## 煎饺 | Pan-Fried Dumplings (Potstickers) | Colțunași prăjiți în tigaie | DUMPLINGS | -
+alias: 锅贴, 煎饺, 生煎饺
+f: SALTY=2 UMAMI=3 RICH=3
+a: GLUTEN SOY
+d: PORK
+en: Dumplings fried on one side until crisp and steamed on top; 锅贴 are long and open-ended. Dip in vinegar.
+ro: Colțunași prăjiți pe o parte până devin crocanți și gătiți la abur deasupra; 锅贴 sunt lungi și deschise la capete. Se înmoaie în oțet.
+i: wheat wrapper, pork, cabbage, ginger | foaie de grâu, porc, varză, ghimbir
+
+## 蒸饺 | Steamed Dumplings | Colțunași la abur | DUMPLINGS | -
+alias: 蒸饺, 鲜肉蒸饺, 玉米蒸饺
+f: SALTY=2 UMAMI=3
+a: GLUTEN SOY
+d: PORK
+en: Dumplings steamed in a bamboo basket instead of boiled; thinner wrappers and juicier filling.
+ro: Colțunași gătiți la abur într-un coș de bambus în loc să fie fierți; foi mai subțiri și umplutură mai suculentă.
+i: wheat wrapper, pork, scallion, ginger | foaie de grâu, porc, ceapă verde, ghimbir
+
+## 酸辣汤 | Hot and Sour Soup | Supă iute și acră | SOUP | -
+alias: 酸辣汤, 胡椒汤
+f: SOUR=3 SPICY=2 PUNGENT=2 SALTY=2
+a: EGGS SOY GLUTEN
+d: PORK
+en: A thick soup sharpened with vinegar and white pepper, with tofu, wood ear, bamboo shoots and egg ribbons.
+ro: O supă groasă, înviorată cu oțet și piper alb, cu tofu, urechea-lemnului, muguri de bambus și fâșii de ou.
+i: tofu, wood ear, bamboo shoots, egg, vinegar, white pepper, pork | tofu, urechea-lemnului, muguri de bambus, ou, oțet, piper alb, porc
+
+## 紫菜蛋花汤 | Seaweed and Egg Soup | Supă de alge cu ou | SOUP | -
+alias: 紫菜蛋花汤, 西红柿蛋汤, 番茄蛋汤, 蛋花汤
+f: SALTY=2 UMAMI=2
+a: EGGS CRUSTACEANS
+d: SEAFOOD
+en: Light clear soup with egg ribbons and laver seaweed (or tomato), often with tiny dried shrimp. Usually the cheapest soup.
+ro: Supă limpede și ușoară cu fâșii de ou și alge nori (sau roșii), adesea cu creveți mici uscați. De obicei cea mai ieftină supă.
+i: egg, laver seaweed, dried shrimp, scallion | ou, alge nori, creveți uscați, ceapă verde
+
+## 红烧茄子 | Braised Aubergine | Vinete înăbușite | VEGETABLE | -
+alias: 红烧茄子, 肉末茄子, 地三鲜茄子, 烧茄子
+f: SALTY=3 SWEET=2 RICH=3 UMAMI=2
+a: SOY GLUTEN
+d: -
+en: Fried aubergine braised in a soy and garlic sauce until silky; 肉末茄子 adds minced pork.
+ro: Vinete prăjite și înăbușite într-un sos de soia cu usturoi până devin mătăsoase; 肉末茄子 are și porc tocat.
+i: aubergine, soy sauce, garlic, sugar | vinete, sos de soia, usturoi, zahăr
+
+## 手撕包菜 | Hand-Torn Cabbage | Varză ruptă cu mâna | VEGETABLE | HN
+alias: 手撕包菜, 炝炒包菜, 干锅包菜
+f: SALTY=2 SOUR=1 SPICY=2 SMOKY=1
+a: SOY GLUTEN
+d: PORK
+en: Cabbage torn by hand and flash-fried over high heat with dried chili, vinegar and often a little pork fat.
+ro: Varză ruptă cu mâna și călită rapid la foc mare cu ardei iute uscat, oțet și adesea puțină grăsime de porc.
+i: cabbage, dried chili, vinegar, garlic, pork fat | varză, ardei iute uscat, oțet, usturoi, grăsime de porc
+
+## 蒜蓉西兰花 | Garlic Broccoli | Broccoli cu usturoi | VEGETABLE | -
+alias: 蒜蓉西兰花, 清炒西兰花, 蒜蓉菠菜, 清炒时蔬, 炒青菜, 蒜蓉空心菜, 清炒菜心
+f: SALTY=2 PUNGENT=2
+a: -
+d: -
+en: Green vegetables (broccoli, spinach, water spinach, choy sum, "seasonal greens") stir-fried with garlic. A safe vegetarian choice.
+ro: Legume verzi (broccoli, spanac, spanac de apă, choy sum, „verdețuri de sezon”) călite cu usturoi. O alegere vegetariană sigură.
+i: broccoli or leafy greens, garlic, salt, oil | broccoli sau verdețuri, usturoi, sare, ulei
+
+## 家常豆腐 | Home-Style Tofu | Tofu ca acasă | TOFU | SC
+alias: 家常豆腐, 红烧豆腐, 铁板豆腐, 锅塌豆腐, 熊掌豆腐
+f: SALTY=3 SPICY=2 UMAMI=2 RICH=2
+a: SOY GLUTEN
+d: PORK
+en: Slices of firm tofu pan-fried until golden, then braised with chili bean paste, peppers, wood ear and a little pork.
+ro: Felii de tofu tare prăjite până se rumenesc, apoi înăbușite cu pastă iute de fasole, ardei, urechea-lemnului și puțin porc.
+i: firm tofu, chili bean paste, bell pepper, wood ear, pork | tofu tare, pastă iute de fasole, ardei gras, urechea-lemnului, porc
+
+## 皮蛋豆腐 | Century Egg with Silken Tofu | Ou de o sută de ani cu tofu mătăsos | COLD | -
+alias: 皮蛋豆腐, 凉拌皮蛋, 擂椒皮蛋
+f: SALTY=2 UMAMI=3 PUNGENT=2
+a: EGGS SOY GLUTEN
+d: -
+en: Cold silken tofu topped with chopped century egg, soy sauce, sesame oil and scallion. The egg is dark, jelly-like and pungent.
+ro: Tofu mătăsos rece cu ou de o sută de ani tocat, sos de soia, ulei de susan și ceapă verde. Oul e închis la culoare, ca un jeleu, și cu miros puternic.
+i: silken tofu, century egg, soy sauce, sesame oil, scallion | tofu mătăsos, ou de o sută de ani, sos de soia, ulei de susan, ceapă verde
+a: EGGS SOY GLUTEN SESAME
+
+## 凉拌木耳 | Wood Ear Salad | Salată de urechea-lemnului | COLD | -
+alias: 凉拌木耳, 老醋木耳, 凉拌海带丝, 老醋花生, 凉拌三丝
+f: SOUR=3 SPICY=1 SALTY=2 PUNGENT=2
+a: -
+d: -
+en: Crunchy black wood ear mushroom (or kelp, or peanuts in old vinegar) dressed cold with vinegar, garlic and chili. Common vegetarian starters.
+ro: Ciupercă neagră crocantă urechea-lemnului (sau alge, sau alune în oțet vechi) cu sos rece de oțet, usturoi și ardei iute. Gustări vegetariene obișnuite.
+i: wood ear mushroom, vinegar, garlic, chili, coriander | urechea-lemnului, oțet, usturoi, ardei iute, coriandru
+
+## 龟苓膏 | Guilinggao (Herbal Jelly) | Guilinggao (jeleu din plante) | DESSERT | GX
+alias: 龟苓膏, 烧仙草
+f: BITTER=3 SWEET=2
+a: MILK
+d: -
+en: A dark, bitter herbal jelly eaten cold with honey or condensed milk; traditionally made with turtle shell, now usually only herbs. 烧仙草 is the warm grass-jelly dessert.
+ro: Un jeleu închis la culoare și amar din plante, mâncat rece cu miere sau lapte condensat; tradițional făcut cu carapace de broască-țestoasă, azi de obicei doar din plante. 烧仙草 e desertul cald din jeleu de iarbă.
+i: herbal jelly, honey or condensed milk | jeleu din plante, miere sau lapte condensat
+
+## 糖水 | Tong Sui (Sweet Soups) | Tong Sui (supe dulci) | DESSERT | GD
+alias: 糖水, 红豆沙, 绿豆沙, 芝麻糊, 杏仁糊, 番薯糖水, 椰汁西米露, 西米露
+f: SWEET=3
+a: SESAME TREE_NUTS
+d: -
+en: Cantonese warm or cold sweet soups: red bean, mung bean, black sesame paste, almond cream, sweet potato in ginger syrup, sago in coconut milk.
+ro: Supe dulci cantoneze, calde sau reci: fasole roșie, fasole mung, pastă de susan negru, cremă de migdale, cartof dulce în sirop de ghimbir, sago în lapte de cocos.
+i: red beans or black sesame or almond, sugar, coconut milk | fasole roșie sau susan negru sau migdale, zahăr, lapte de cocos
+
+## 月饼 | Mooncake | Turta lunii | DESSERT | -
+alias: 月饼, 广式月饼, 苏式月饼, 冰皮月饼, 莲蓉月饼, 五仁月饼
+f: SWEET=4 RICH=4
+a: GLUTEN EGGS TREE_NUTS
+d: -
+en: Dense round pastries for the Mid-Autumn Festival, filled with lotus seed paste, red bean or five nuts, often around a salted egg yolk.
+ro: Prăjituri rotunde și dense pentru Festivalul de Mijlocul Toamnei, umplute cu pastă de semințe de lotus, fasole roșie sau cinci feluri de nuci, adesea în jurul unui gălbenuș sărat.
+i: wheat flour, lotus seed paste, salted egg yolk, walnuts | făină de grâu, pastă de semințe de lotus, gălbenuș sărat, nuci
+v: JS | 苏式月饼 | Suzhou flaky style | Stilul Suzhou, foietat | Flaky lard pastry, often filled with savoury pork. | Aluat foietat cu untură, adesea umplut cu porc sărat. | SALTY=2 SWEET=2 RICH=4 | GLUTEN | PORK
+
+## 冰淇淋 | Ice Cream | Înghețată | DESSERT | -
+alias: 冰淇淋, 雪糕, 甜筒, 圣代, 冰激凌
+f: SWEET=4 RICH=3
+a: MILK EGGS
+d: -
+en: Ice cream: cone (甜筒), sundae (圣代) or stick (雪糕). Flavours like taro, matcha and red bean are common.
+ro: Înghețată: cornet (甜筒), sundae (圣代) sau pe băț (雪糕). Aromele de taro, matcha și fasole roșie sunt obișnuite.
+i: milk, cream, sugar, eggs | lapte, smântână, zahăr, ouă
+
+## 罗汉斋 | Buddha's Delight | Deliciul lui Buddha | VEGETABLE | GD
+alias: 罗汉斋, 罗汉上素, 素什锦, 斋菜
+f: SALTY=2 UMAMI=3 SWEET=1
+a: SOY GLUTEN
+d: -
+en: A Buddhist vegetarian braise of mushrooms, tofu skin, glass noodles, gluten and vegetables. Usually fully vegetarian, but ask about oyster sauce.
+ro: Un fel budist vegetarian înăbușit, cu ciuperci, piele de tofu, tăiței de sticlă, gluten și legume. De obicei complet vegetarian, dar întreabă de sosul de stridii.
+i: shiitake, tofu skin, glass noodles, wheat gluten, napa cabbage, soy sauce | shiitake, piele de tofu, tăiței de sticlă, gluten de grâu, varză chinezească, sos de soia

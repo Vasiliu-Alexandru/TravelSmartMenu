@@ -932,3 +932,66 @@ XO酱|FLAVOUR|in XO sauce (dried seafood and chili)|UMAMI=4,SPICY=2|CRUSTACEANS,
 冬菇|INGREDIENT|dried shiitake|UMAMI=3||||
 盅|FORM|served in a small lidded bowl|||||SOUP
 青桔|INGREDIENT|green calamansi lime|SOUR=3||||DRINK
+肥羊|INGREDIENT|thin-sliced lamb (hotpot)|RICH=2||LAMB||HOTPOT
+虾滑|INGREDIENT|shrimp paste (spooned into hotpot)|UMAMI=3|CRUSTACEANS|SEAFOOD||HOTPOT
+冻豆腐|INGREDIENT|frozen tofu (spongy)||SOY|||TOFU
+宽粉|INGREDIENT|wide sweet-potato starch noodles|||||NOODLES
+红薯粉|INGREDIENT|sweet-potato starch noodles|||||NOODLES
+土豆片|INGREDIENT|potato slices|||||VEGETABLE
+藕片|INGREDIENT|lotus root slices|||||VEGETABLE
+嫩牛肉|INGREDIENT|marinated tender beef|UMAMI=2|SOY|BEEF||HOTPOT
+牛百叶|INGREDIENT|beef omasum tripe|||BEEF,OFFAL||HOTPOT
+千层肚|INGREDIENT|beef omasum tripe|||BEEF,OFFAL||HOTPOT
+郡肝|INGREDIENT|chicken or duck gizzard|||POULTRY,OFFAL||BBQ
+掌中宝|INGREDIENT|chicken knee cartilage|||POULTRY||BBQ
+羊腰|INGREDIENT|lamb kidney|RICH=2||LAMB,OFFAL||BBQ
+馒头片|FORM|grilled bun slices||GLUTEN|||BBQ
+烤鱼|STYLE|whole grilled fish in a spicy sauce tray|SPICY=3,RICH=3|FISH|FISH||SEAFOOD
+锡纸|METHOD|cooked in foil|||||BBQ
+鱼豆腐|INGREDIENT|fish tofu (fried fish cake)|UMAMI=2|FISH,SOY|FISH||HOTPOT
+蟹棒|INGREDIENT|crab sticks (imitation crab)|SWEET=1|FISH,CRUSTACEANS|FISH||HOTPOT
+撒尿牛丸|INGREDIENT|juicy beef balls|UMAMI=2||BEEF|HK|HOTPOT
+蛋饺|INGREDIENT|egg dumplings (pork in egg wrapper)|RICH=2|EGGS|PORK||HOTPOT
+油豆皮|INGREDIENT|fried tofu skin||SOY|||TOFU
+蘸料|HEADER|dipping sauces|||||
+番茄锅|STYLE|tomato broth|SOUR=2,SWEET=1||||
+菌汤|STYLE|mushroom broth|UMAMI=3||||
+骨汤|STYLE|bone broth|UMAMI=2||||
+油碟|INGREDIENT|sesame-oil and garlic dip|PUNGENT=2|SESAME||CQ|
+小料|HEADER|condiments / sauce bar|||||
+柠檬水|INGREDIENT|lemonade|SOUR=2,SWEET=2||||DRINK
+酸梅汤|INGREDIENT|sour plum drink|SOUR=3,SWEET=3,SMOKY=1||||DRINK
+豆奶|INGREDIENT|soy milk drink|SWEET=2|SOY|||DRINK
+芬达|INGREDIENT|Fanta|SWEET=4||||DRINK
+白酒|INGREDIENT|baijiu (strong grain spirit)|PUNGENT=3||ALCOHOL||DRINK
+雪花|INGREDIENT|Snow beer|BITTER=1|GLUTEN|ALCOHOL||DRINK
+燕京|INGREDIENT|Yanjing beer|BITTER=1|GLUTEN|ALCOHOL||DRINK
+百威|INGREDIENT|Budweiser beer|BITTER=1|GLUTEN|ALCOHOL||DRINK
+冰峰|INGREDIENT|Bingfeng orange soda|SWEET=4||||DRINK
+北冰洋|INGREDIENT|Beibingyang orange soda|SWEET=4||||DRINK
+红茶|INGREDIENT|black tea|BITTER=1||||DRINK
+绿茶|INGREDIENT|green tea|BITTER=1||||DRINK
+冰糖雪梨|INGREDIENT|pear with rock sugar|SWEET=3||||DRINK
+奶盖|INGREDIENT|salty cream-cheese foam topping|SALTY=1,RICH=3|MILK|||DRINK
+波霸|INGREDIENT|large tapioca pearls|SWEET=1||||DRINK
+椰果|INGREDIENT|coconut jelly cubes|SWEET=1||||DRINK
+布丁|INGREDIENT|egg pudding|SWEET=3|EGGS,MILK|||DESSERT
+仙草|INGREDIENT|grass jelly|BITTER=1||||DESSERT
+芋圆|INGREDIENT|taro balls|SWEET=2||||DESSERT
+西米|INGREDIENT|sago pearls|||||DESSERT
+抹茶|INGREDIENT|matcha|BITTER=2||||DRINK
+杨枝|INGREDIENT|pomelo|SOUR=1||||DESSERT
+多肉|STYLE|"lots of fruit pulp"|SWEET=2||||DRINK
+葡萄|INGREDIENT|grape|SWEET=3||||DRINK
+草莓|INGREDIENT|strawberry|SWEET=3,SOUR=1||||DESSERT
+西瓜|INGREDIENT|watermelon|SWEET=3||||DRINK
+橙|INGREDIENT|orange|SWEET=2,SOUR=2||||DRINK
+百香果|INGREDIENT|passion fruit|SOUR=3,SWEET=2||||DRINK
+水果茶|FORM|fruit tea|SWEET=3,SOUR=1||||DRINK
+美式|FORM|Americano coffee|BITTER=3||||DRINK
+拿铁|FORM|latte|RICH=2|MILK|||DRINK
+汉堡|FORM|burger|RICH=3|GLUTEN,SESAME|||WESTERN
+薯条|FORM|french fries|SALTY=2,RICH=2||||WESTERN
+炸鸡|STYLE|fried chicken|SALTY=2,RICH=4|GLUTEN|POULTRY||WESTERN
+披萨|FORM|pizza|RICH=3|GLUTEN,MILK|||WESTERN
+蛋挞|FORM|egg tart|SWEET=3,RICH=3|GLUTEN,EGGS,MILK||HK|DESSERT
