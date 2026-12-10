@@ -197,9 +197,9 @@ class OcrLayoutTest {
     }
 
     @Test
-    fun genuineVerticalColumnsStayWhole() {
+    fun genuineVerticalColumnsStayWhole_readRightToLeft() {
         val boxes = listOf(box("菜肉云吞", 100, 100, w = 30, h = 120), box("鱼皮饺", 150, 100, w = 30, h = 90))
-        assertEquals(listOf("菜肉云吞", "鱼皮饺"), OcrLayout.rows(boxes))
+        assertEquals(listOf("鱼皮饺", "菜肉云吞"), OcrLayout.rows(boxes))
     }
 }
 

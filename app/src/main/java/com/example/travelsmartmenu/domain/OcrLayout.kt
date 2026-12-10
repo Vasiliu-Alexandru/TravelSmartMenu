@@ -11,7 +11,7 @@ data class OcrBox(val text: String, val left: Int, val top: Int, val right: Int,
     val centerY: Float get() = (top + bottom) / 2f
 
     /** A column of characters written top-to-bottom (traditional menus). */
-    val isVertical: Boolean get() = text.length >= 2 && height > width * 1.8f
+    val isVertical: Boolean get() = height > width * 1.8f && (text.length >= 2 || height > width * 3)
 }
 
 /**
@@ -32,9 +32,26 @@ object OcrLayout {
         val (split, vertical) = usable.filter { it.isVertical }.partition { linesUpWithRows(it, firstPass) }
         val rows = if (split.isEmpty()) firstPass else chain(horizontal + split.flatMap(::characters))
 
-        val lines = rows.flatMap { splitAtWideGaps(it) }.map { it.first to join(it.second) } +
-            vertical.map { it.top.toFloat() to it.text }
-        return lines.sortedWith(compareBy({ it.first })).map { it.second }
+        val lines = rows.flatMap { splitAtWideGaps(it) }.map { it.first to join(it.second) }
+        return lines.sortedWith(compareBy({ it.first })).map { it.second } + columns(vertical)
+    }
+
+    /**
+     * Vertical text: pieces of the same column (a dish name and the price under it) are joined top to bottom,
+     * and columns are read right to left, as traditional menus are written.
+     */
+    internal fun columns(vertical: List<OcrBox>): List<String> {
+        val cols = mutableListOf<MutableList<OcrBox>>()
+        for (box in vertical.sortedBy { it.top }) {
+            val col = cols.firstOrNull { c ->
+                val last = c.last()
+                val overlapX = min(last.right, box.right) - max(last.left, box.left)
+                overlapX > min(last.width, box.width) * 0.5f && box.top - last.bottom < max(last.width, box.width) * 1.5f
+            }
+            if (col != null) col += box else cols += mutableListOf(box)
+        }
+        return cols.sortedByDescending { c -> c.maxOf { it.right } }
+            .map { c -> c.joinToString(" ") { it.text } }
     }
 
     private fun chain(boxes: List<OcrBox>): List<List<OcrBox>> {
