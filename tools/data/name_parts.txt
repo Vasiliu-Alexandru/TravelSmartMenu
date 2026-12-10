@@ -861,3 +861,47 @@ XO酱|FLAVOUR|in XO sauce (dried seafood and chili)|UMAMI=4,SPICY=2|CRUSTACEANS,
 烙馍|FORM|thin griddle flatbread||GLUTEN||HA|BREAD
 核桃包|FORM|walnut-shaped bun||GLUTEN|||BREAD
 南瓜饼|FORM|pumpkin pancake (sweet)|SWEET=3|GLUTEN|||DESSERT
+番石榴|INGREDIENT|guava|SWEET=2,SOUR=1||||DRINK
+芭乐|INGREDIENT|guava|SWEET=2,SOUR=1|||TW|DRINK
+哈密瓜|INGREDIENT|Hami melon|SWEET=3||||DESSERT
+维他奶|INGREDIENT|Vitasoy soy milk drink|SWEET=2|SOY||HK|DRINK
+寿眉|INGREDIENT|shou mei white tea|BITTER=1||||DRINK
+罗汉果|INGREDIENT|monk fruit|SWEET=3||||DRINK
+及第|STYLE|"top scholar" (pork liver, kidney and meatballs)|UMAMI=2||PORK,OFFAL|GD|
+濑粉|FORM|thick round rice noodles (Guangdong)||||GD|NOODLES
+下巴|CUT|jaw/chin|RICH=1||OFFAL||
+蚵|INGREDIENT|small oysters|UMAMI=3|MOLLUSCS|SEAFOOD|TW|SEAFOOD
+菜脯|INGREDIENT|dried salted radish|SALTY=3||||
+九层塔|INGREDIENT|Thai basil|PUNGENT=1|||TW|
+高丽菜|INGREDIENT|cabbage||||TW|VEGETABLE
+胡瓜|INGREDIENT|cucumber or gourd||||TW|VEGETABLE
+瓜仔|INGREDIENT|pickled cucumber|SALTY=2,SWEET=1|||TW|
+豆乳|INGREDIENT|fermented tofu|SALTY=3,FERMENTED=2|SOY|||
+小肠|INGREDIENT|small intestine|RICH=2||PORK,OFFAL||MEAT
+盐水鸡|STYLE|salt-poached chicken, served cold|SALTY=2||POULTRY||COLD
+银牙|INGREDIENT|bean sprouts||||GD|VEGETABLE
+意面|FORM|yi mein / Taiwanese egg noodles||GLUTEN,EGGS||TW|NOODLES
+松花|INGREDIENT|century egg|PUNGENT=2,SALTY=2|EGGS|||
+子姜|INGREDIENT|young pickled ginger|SOUR=2,PUNGENT=1||||
+豉椒|FLAVOUR|black bean and pepper sauce|SALTY=3,UMAMI=2,FERMENTED=2|SOY|||
+腊味|INGREDIENT|Cantonese cured meats (sausage, bacon)|SALTY=3,SWEET=1,RICH=3||PORK|GD|MEAT
+牛扒|INGREDIENT|beef steak|RICH=2||BEEF|HK|WESTERN
+罗宋|STYLE|borscht-style (tomato and beef)|SOUR=2||BEEF|HK|SOUP
+忌廉|INGREDIENT|cream|RICH=3|MILK||HK|
+沙律|FORM|salad|SWEET=1|EGGS||HK|COLD
+华田|INGREDIENT|Ovaltine malt drink|SWEET=3|MILK,GLUTEN||HK|DRINK
+好立克|INGREDIENT|Horlicks malt drink|SWEET=3|MILK,GLUTEN||HK|DRINK
+朱古力|INGREDIENT|chocolate|SWEET=3|MILK||HK|DRINK
+瑶柱|INGREDIENT|dried scallop|UMAMI=4|MOLLUSCS|SEAFOOD||SEAFOOD
+龙趸|INGREDIENT|giant grouper|UMAMI=2|FISH|FISH|GD|SEAFOOD
+嘉士伯|INGREDIENT|Carlsberg beer|BITTER=1|GLUTEN|ALCOHOL||DRINK
+淮山|INGREDIENT|Chinese yam|SWEET=1||||
+杞子|INGREDIENT|goji berries|SWEET=1||||
+柱侯|FLAVOUR|chu hou sauce (bean paste)|SALTY=3,SWEET=1,FERMENTED=2|SOY,GLUTEN||GD|
+果粒橙|INGREDIENT|orange juice with pulp|SWEET=3||||DRINK
+汽水|INGREDIENT|fizzy drink|SWEET=3||||DRINK
+阳春|STYLE|plain (just broth and scallion)|SALTY=1||||
+蚌|INGREDIENT|clam or mussel|UMAMI=3|MOLLUSCS|SEAFOOD||SEAFOOD
+翡翠|STYLE|"jade" (with green vegetables)|||||
+鹅掌|CUT|goose feet|RICH=2||POULTRY,OFFAL||POULTRY
+蒸笼|FORM|steamed in a bamboo basket|||||

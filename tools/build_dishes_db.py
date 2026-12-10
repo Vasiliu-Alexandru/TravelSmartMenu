@@ -31,6 +31,8 @@ from pathlib import Path
 
 from pypinyin import lazy_pinyin
 
+import dish_text
+
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 DATA = TOOLS / "data"
@@ -335,6 +337,22 @@ def main() -> int:
     region_codes = {r[0] for r in regions}
     parts = load_name_parts(region_codes)
     curated = json.loads((DATA / "curated_dishes.json").read_text(encoding="utf-8"))["dishes"]
+    try:
+        extra, extensions = dish_text.load_all(DATA / "dishes")
+    except dish_text.DishFileError as e:
+        fail(str(e))
+        extra, extensions = [], []
+    curated += extra
+    by_zh = {d["zh"]: d for d in curated}
+    for ext in extensions:
+        target = by_zh.get(ext["extend"])
+        if target is None:
+            fail(f"{ext['where']}: no dish {ext['extend']} to add variations to")
+        else:
+            target["variations"] = target.get("variations", []) + ext["variations"]
+    for d in curated:
+        for problem in dish_text.check_allergens(d):
+            fail(problem)
     sheet = read_xlsx_rows(args.xlsx)
 
     dishes: list[tuple] = []
@@ -367,9 +385,9 @@ def main() -> int:
                        d.get("history"), ", ".join(d["ingredients"]), encode_flavours(flavours),
                        ",".join(allergens), ",".join(diet), d.get("origin"), SOURCE_CURATED))
         add_alias(i, d["zh"], where)
-        for a in d["aliases"]:
+        for a in d.get("aliases", []):
             add_alias(i, a, where)
-        for v in d["variations"]:
+        for v in d.get("variations", []):
             if v["region"] not in region_codes:
                 fail(f"{where}: variation region {v['region']}")
             v_all = v.get("allergens")

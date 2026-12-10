@@ -4,15 +4,35 @@ Variations are keyed "REGION#n" (n = how many earlier variations of the same dis
 which the app recomputes from the database rows in id order. Run after editing the Romanian files.
 """
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dish_text  # noqa: E402
 DATA = ROOT / "tools" / "data"
 
 
 def main() -> None:
     curated = json.loads((DATA / "curated_dishes.json").read_text(encoding="utf-8"))["dishes"]
     ro = json.loads((DATA / "ro_dishes.json").read_text(encoding="utf-8"))
+    extra, extensions = dish_text.load_all(DATA / "dishes")
+    curated += extra
+    by_zh = {d["zh"]: d for d in curated}
+    for ext in extensions:
+        by_zh[ext["extend"]]["variations"] = by_zh[ext["extend"]].get("variations", []) + ext["variations"]
+    # Dishes from the compact files carry their Romanian text inline.
+    for d in curated:
+        if "ro" in d:
+            ro[d["zh"]] = {"name": d["ro"]["name"], "o": d["ro"].get("o"), "h": d["ro"].get("h"), "i": d["ro"].get("i"), "v": []}
+    # Variations from the compact files (also those added to older dishes) carry their Romanian text too.
+    for d in curated:
+        t = ro.get(d["zh"])
+        if t is None:
+            continue
+        old = t.get("v", [])
+        t["v"] = [old[k] if k < len(old) else [v["title_ro"], v["description_ro"]]
+                  for k, v in enumerate(d.get("variations", []))]
     dishes = {}
     for d in curated:
         t = ro.get(d["zh"])

@@ -20,7 +20,7 @@
       "history": "Traditionally credited to a pockmarked ('ma') old woman ('po') who ran a restaurant in Chengdu in the late Qing dynasty.",
       "ingredients": ["tofu", "minced beef or pork", "chili bean paste (doubanjiang)", "fermented black beans", "Sichuan pepper", "garlic shoots"],
       "flavours": {"SPICY": 4, "NUMBING": 4, "SALTY": 3, "UMAMI": 3, "RICH": 3},
-      "allergens": ["SOY", "GLUTEN"], "diet": ["BEEF"],
+      "allergens": ["SOY", "GLUTEN"], "diet": ["BEEF", "PORK"],
       "variations": [
         {"region": "SC", "local": "麻婆豆腐", "title": "Chengdu original", "description": "Minced beef, very numbing and oily-red; served bubbling hot.", "flavours": {"SPICY": 4, "NUMBING": 5, "SALTY": 3, "UMAMI": 3, "RICH": 4}, "diet": ["BEEF"]},
         {"region": "GD", "local": "麻婆豆腐", "title": "Cantonese restaurant style", "description": "Usually pork mince, sweeter and much milder, with little Sichuan pepper.", "flavours": {"SPICY": 2, "NUMBING": 1, "SWEET": 1, "SALTY": 3, "UMAMI": 3, "RICH": 2}, "diet": ["PORK"]}
@@ -216,7 +216,7 @@
       "history": "From Mengzi, Yunnan; legend says a wife kept her scholar husband's soup hot with oil as she crossed a bridge to bring him lunch.",
       "ingredients": ["rice noodles", "chicken broth", "thin slices of pork, chicken or fish", "quail egg", "vegetables"],
       "flavours": {"SALTY": 2, "UMAMI": 4, "RICH": 3},
-      "allergens": ["EGGS"], "diet": ["POULTRY", "PORK"],
+      "allergens": ["EGGS", "FISH"], "diet": ["POULTRY", "PORK", "FISH"],
       "variations": []
     },
     {
@@ -243,7 +243,7 @@
       "history": null,
       "ingredients": ["rice batter", "shrimp, beef, pork or egg", "sweet soy sauce"],
       "flavours": {"SALTY": 2, "SWEET": 1, "UMAMI": 3},
-      "allergens": ["SOY"], "diet": ["PORK", "SEAFOOD"],
+      "allergens": ["SOY", "GLUTEN", "CRUSTACEANS", "EGGS"], "diet": ["PORK", "SEAFOOD", "BEEF"],
       "variations": [
         {"region": "GD", "local": "布拉肠", "title": "Guangzhou 'cloth-pulled' style", "description": "Steamed on a cloth: very thin, smooth sheets with simple fillings.", "flavours": {"SALTY": 2, "SWEET": 1, "UMAMI": 3}},
         {"region": "GD", "local": "潮汕肠粉", "title": "Chaoshan style", "description": "Thicker, with many fillings in one roll and a richer, often peanut-based sauce.", "flavours": {"SALTY": 3, "UMAMI": 3, "RICH": 2}, "allergens": ["SOY", "PEANUTS"]}
@@ -255,7 +255,7 @@
       "history": null,
       "ingredients": ["chicken", "ginger", "scallion", "oil", "soy sauce"],
       "flavours": {"UMAMI": 3, "SALTY": 1, "PUNGENT": 2},
-      "allergens": ["SOY"], "diet": ["POULTRY"],
+      "allergens": ["SOY", "GLUTEN"], "diet": ["POULTRY"],
       "variations": [
         {"region": "GD", "local": "白切鸡", "title": "Cantonese", "description": "Served slightly pink at the bone with ginger-scallion oil.", "flavours": {"UMAMI": 3, "SALTY": 1, "PUNGENT": 2}},
         {"region": "HI", "local": "文昌鸡", "title": "Hainan Wenchang chicken", "description": "Made with Wenchang chickens and served with a dip of calamansi lime, chili and garlic; ancestor of 'Hainanese chicken rice'.", "flavours": {"UMAMI": 3, "SOUR": 2, "SPICY": 1, "PUNGENT": 2}}
@@ -333,7 +333,7 @@
       "history": null,
       "ingredients": ["baijimo flatbread", "braised pork (or beef/lamb in Muslim areas)", "spiced braising liquid", "green pepper"],
       "flavours": {"SALTY": 3, "UMAMI": 4, "RICH": 3},
-      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK"],
+      "allergens": ["GLUTEN", "SOY"], "diet": ["PORK", "BEEF", "LAMB"],
       "variations": [
         {"region": "SN", "local": "腊汁肉夹馍", "title": "Xi'an pork", "description": "Pork braised in a spiced master stock, chopped with some of its juices.", "flavours": {"SALTY": 3, "UMAMI": 4, "RICH": 4}},
         {"region": "SN", "local": "牛肉夹馍", "title": "Xi'an Muslim Quarter", "description": "Halal beef or lamb version, sometimes with cumin and peppers.", "flavours": {"SALTY": 3, "UMAMI": 4, "RICH": 3, "PUNGENT": 2}, "diet": ["BEEF"]}
@@ -395,7 +395,7 @@
       "history": null,
       "ingredients": ["glutinous rice flour", "black sesame, peanut or red bean filling", "sugar"],
       "flavours": {"SWEET": 4, "RICH": 2},
-      "allergens": ["SESAME"], "diet": [],
+      "allergens": ["SESAME", "PEANUTS"], "diet": [],
       "variations": [
         {"region": "ZJ", "local": "宁波汤圆", "title": "Ningbo", "description": "Black sesame filling traditionally made with lard: rich and runny.", "flavours": {"SWEET": 4, "RICH": 4}, "allergens": ["SESAME"], "diet": ["PORK"]},
         {"region": "BJ", "local": "元宵", "title": "Northern yuanxiao", "description": "Filling is rolled in dry rice flour rather than wrapped, so the outside is firmer.", "flavours": {"SWEET": 4, "RICH": 2}, "allergens": ["SESAME", "PEANUTS"]}

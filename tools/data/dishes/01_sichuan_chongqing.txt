@@ -1,0 +1,322 @@
+# Sichuan and Chongqing (Chuan cuisine). Written from general knowledge; please review allergens.
+
+## 辣子鸡 | Chongqing Chilli Chicken | Pui cu ardei iuți din Chongqing | POULTRY | CQ
+alias: 歌乐山辣子鸡, 辣子鸡丁, 重庆辣子鸡
+f: SPICY=4 NUMBING=3 SALTY=3 RICH=3 SMOKY=1
+a: SOY GLUTEN SESAME
+d: POULTRY
+en: Bite-size chicken fried until crisp, then tossed with a mountain of dried chilies and Sichuan pepper. You hunt for the chicken among the chilies; the chilies are not eaten.
+ro: Bucăți mici de pui prăjite crocant, amestecate cu un munte de ardei iuți uscați și piper de Sichuan. Cauți puiul printre ardei; ardeii nu se mănâncă.
+i: chicken, dried chilies, Sichuan pepper, garlic, ginger, sesame seeds, soy sauce | pui, ardei iuți uscați, piper de Sichuan, usturoi, ghimbir, susan, sos de soia
+h: Made famous by roadside restaurants on Gele Mountain in Chongqing in the 1980s. | Devenit celebru prin restaurantele de lângă drum de pe muntele Gele din Chongqing, în anii 1980.
+v: CQ | 歌乐山辣子鸡 | Gele Mountain style | Stilul muntelui Gele | Bone-in pieces, very dry and crisp, buried in chilies. | Bucăți cu os, foarte uscate și crocante, îngropate în ardei. | SPICY=4 NUMBING=3 SALTY=3 SMOKY=1
+v: GZ | 辣子鸡 | Guizhou style | Stilul Guizhou | Stewed with ciba chili paste into a saucy, red dish, not dry-fried. | Înăbușit cu pastă de ardei ciba într-un sos roșu, nu prăjit uscat. | SPICY=4 SALTY=3 UMAMI=3 RICH=3
+
+## 水煮牛肉 | Beef Poached in Chili Oil | Vită fiartă în ulei iute | MEAT | SC
+alias: 水煮肉片
+f: SPICY=5 NUMBING=4 SALTY=3 UMAMI=3 RICH=4
+a: SOY GLUTEN
+d: BEEF
+en: Tender slices of beef poached in a spicy broth over vegetables, then covered with chilies and peppercorns and doused with sizzling oil.
+ro: Felii fragede de vită fierte într-o supă iute peste legume, apoi acoperite cu ardei iuți și piper și stropite cu ulei încins.
+i: beef, cabbage or bean sprouts, chili bean paste, dried chilies, Sichuan pepper, garlic | vită, varză sau germeni de fasole, pastă iute de fasole, ardei iuți uscați, piper de Sichuan, usturoi
+h: Traced to salt-mining towns around Zigong, where workers cooked meat in spicy broth. | Originar din orașele cu saline din jurul Zigong, unde muncitorii fierbeau carnea în supă iute.
+v: SC | 水煮肉片 | Pork version | Varianta cu porc | Often made with pork slices instead of beef; otherwise the same. | Adesea făcut cu felii de porc în loc de vită; în rest la fel. | SPICY=5 NUMBING=4 SALTY=3 RICH=4 | SOY GLUTEN | PORK
+
+## 鱼香茄子 | Fish-Fragrant Aubergine | Vinete cu aromă de pește | VEGETABLE | SC
+alias: 鱼香茄子煲
+f: SPICY=2 SWEET=3 SOUR=2 SALTY=2 RICH=3
+a: SOY GLUTEN
+d: -
+en: Soft aubergine in the sweet, sour and gently spicy fish-fragrant sauce of pickled chili, garlic and ginger. Contains no fish; sometimes a little minced pork.
+ro: Vinete moi în sosul dulce, acrișor și ușor iute „cu aromă de pește”, din ardei murat, usturoi și ghimbir. Nu conține pește; uneori puțin porc tocat.
+i: aubergine, pickled chilies, garlic, ginger, vinegar, sugar, soy sauce | vinete, ardei iuți murați, usturoi, ghimbir, oțet, zahăr, sos de soia
+v: SC | 鱼香茄子 | Sichuan home style | Stil de casă din Sichuan | Often with minced pork; clearly sweet-sour with pickled chili. | Adesea cu porc tocat; clar dulce-acrișor cu ardei murat. | SPICY=2 SWEET=3 SOUR=3 SALTY=2 | SOY GLUTEN | PORK
+v: GD | 鱼香茄子煲 | Cantonese claypot | Oală de lut cantoneză | Served sizzling in a clay pot with salted fish or pork; milder and saltier. | Servit sfârâind în oală de lut, cu pește sărat sau porc; mai blând și mai sărat. | SPICY=1 SWEET=2 SALTY=3 UMAMI=3 | SOY GLUTEN FISH | PORK FISH
+
+## 麻辣香锅 | Mala Dry Pot | Oală uscată mala | MEAT | CQ
+alias: 香锅
+f: SPICY=4 NUMBING=4 SALTY=3 UMAMI=3 RICH=4
+a: SOY GLUTEN SESAME PEANUTS
+d: -
+en: A stir-fry of ingredients you choose (meat, seafood, tofu, vegetables) tossed in a numbing, spicy, oily sauce. Priced by weight; the result depends on what you pick.
+ro: Un sote din ingredientele alese de tine (carne, fructe de mare, tofu, legume), amestecate într-un sos iute, amorțitor și uleios. Se plătește la greutate; totul depinde de ce alegi.
+i: chosen ingredients, chili bean paste, dried chilies, Sichuan pepper, sesame, peanuts | ingrediente la alegere, pastă iute de fasole, ardei iuți uscați, piper de Sichuan, susan, alune
+
+## 冒菜 | Maocai (Single-Pot Spicy Stew) | Maocai (tocană iute la porție) | HOTPOT | SC
+alias: 成都冒菜
+f: SPICY=4 NUMBING=3 SALTY=3 UMAMI=3 RICH=3
+a: SOY GLUTEN SESAME
+d: BEEF
+en: Like a one-person hotpot: chosen ingredients are cooked in spicy broth in the kitchen and served in a bowl with the broth.
+ro: Ca un hotpot pentru o persoană: ingredientele alese se fierb în supă iute la bucătărie și se servesc într-un castron, cu supă.
+i: chosen meat and vegetables, spicy beef-tallow broth, Sichuan pepper, sesame, garlic | carne și legume la alegere, supă iute cu seu de vită, piper de Sichuan, susan, usturoi
+
+## 钵钵鸡 | Bobo Chicken (Cold Skewers in Chili Oil) | Bobo Ji (frigărui reci în ulei iute) | COLD | SC
+alias: 乐山钵钵鸡, 钵钵鸡串
+f: SPICY=3 NUMBING=3 SWEET=1 SALTY=2 UMAMI=3
+a: SESAME SOY GLUTEN
+d: POULTRY OFFAL
+en: Skewers of cooked chicken, offal and vegetables soaked in a bowl of cold chili-pepper oil; you pay per skewer.
+ro: Frigărui cu pui fiert, organe și legume, înmuiate într-un castron cu ulei rece de ardei iute și piper; plătești la bucată.
+i: chicken, chicken gizzards, lotus root, kelp, chili oil, Sichuan pepper, sesame, soy sauce | pui, pipote de pui, rădăcină de lotus, alge, ulei iute, piper de Sichuan, susan, sos de soia
+h: A speciality of Leshan, Sichuan. | O specialitate din Leshan, Sichuan.
+
+## 串串香 | Chuan Chuan (Hotpot Skewers) | Chuan Chuan (frigărui în supă iute) | HOTPOT | SC
+alias: 串串, 冷锅串串
+f: SPICY=4 NUMBING=3 SALTY=3 RICH=4 UMAMI=3
+a: SOY GLUTEN SESAME
+d: BEEF OFFAL
+en: Hundreds of small skewers (meat, offal, vegetables, tofu) that you cook yourself in a pot of spicy broth at the table; the bill is counted by sticks.
+ro: Sute de frigărui mici (carne, organe, legume, tofu) pe care le fierbi singur într-o oală cu supă iute la masă; nota se face după numărul de bețe.
+i: skewered meat, offal, tofu and vegetables, spicy beef-tallow broth, sesame-oil dip | frigărui cu carne, organe, tofu și legume, supă iute cu seu de vită, sos de ulei de susan
+
+## 宜宾燃面 | Yibin Burning Noodles | Tăiței „care ard” din Yibin | NOODLES | SC
+alias: 燃面
+f: SPICY=3 NUMBING=2 SALTY=3 RICH=3 UMAMI=3
+a: GLUTEN PEANUTS SESAME SOY
+d: PORK
+en: Dry noodles tossed in oil, preserved mustard greens, crushed peanuts and chili; so oily they could be lit, hence the name.
+ro: Tăiței fără supă, amestecați cu ulei, muștar conservat, alune pisate și ardei iute; atât de uleioși încât ar lua foc, de aici numele.
+i: wheat noodles, preserved mustard greens (yacai), peanuts, sesame, chili oil, minced pork, scallion | tăiței de grâu, muștar conservat (yacai), alune, susan, ulei iute, porc tocat, ceapă verde
+
+## 重庆小面 | Chongqing Xiaomian (Spicy Noodles) | Tăiței iuți din Chongqing | NOODLES | CQ
+alias: 小面, 麻辣小面
+f: SPICY=4 NUMBING=3 SALTY=3 UMAMI=2 RICH=2
+a: GLUTEN SOY PEANUTS SESAME
+d: -
+en: The everyday breakfast of Chongqing: wheat noodles in a small amount of fiery, numbing broth with greens and peanuts.
+ro: Micul-dejun zilnic din Chongqing: tăiței de grâu într-o supă puțină, foarte iute și amorțitoare, cu verdețuri și alune.
+i: wheat noodles, chili oil, Sichuan pepper, soy sauce, peanuts, sesame, leafy greens | tăiței de grâu, ulei iute, piper de Sichuan, sos de soia, alune, susan, verdețuri
+v: CQ | 豌杂面 | With peas and minced pork | Cu mazăre și porc tocat | Topped with stewed peas and crispy minced pork (wanza). | Cu mazăre înăbușită și porc tocat crocant (wanza). | SPICY=3 NUMBING=2 SALTY=3 UMAMI=3 RICH=3 | GLUTEN SOY PEANUTS SESAME | PORK
+
+## 钟水饺 | Zhong Dumplings in Red Oil | Colțunași Zhong în ulei roșu | DUMPLINGS | SC
+alias: 红油水饺
+f: SPICY=2 SWEET=3 SALTY=2 UMAMI=3
+a: GLUTEN SOY SESAME
+d: PORK
+en: Small pork dumplings served in sweet, garlicky red chili oil instead of soup. A Chengdu snack.
+ro: Colțunași mici cu porc serviți în ulei roșu iute, dulce și cu usturoi, în loc de supă. O gustare din Chengdu.
+i: wheat wrapper, pork, chili oil, sweet soy sauce, garlic, sesame | foaie de grâu, porc, ulei iute, sos de soia dulce, usturoi, susan
+
+## 龙抄手 | Long Chaoshou (Wonton Soup) | Long Chaoshou (supă de wonton) | DUMPLINGS | SC
+alias: 清汤抄手
+f: SALTY=2 UMAMI=3
+a: GLUTEN SOY
+d: PORK POULTRY
+en: Delicate pork wontons in a clear chicken and pork broth; the mild counterpart of red-oil wontons, from a famous Chengdu shop.
+ro: Wonton delicați cu porc într-o supă limpede de pui și porc; varianta blândă a celor în ulei roșu, de la un local celebru din Chengdu.
+i: wheat wrapper, pork, chicken broth, scallion, soy sauce | foaie de grâu, porc, supă de pui, ceapă verde, sos de soia
+
+## 樟茶鸭 | Tea-Smoked Duck | Rață afumată cu ceai | POULTRY | SC
+alias: 樟茶鸭子
+f: SMOKY=4 SALTY=3 RICH=3 UMAMI=3
+a: -
+d: POULTRY
+en: Duck marinated, smoked over tea leaves and camphor twigs, steamed and then deep-fried, so the skin is crisp and the meat smoky.
+ro: Rață marinată, afumată cu frunze de ceai și crenguțe de camfor, gătită la abur și apoi prăjită, așa că pielea e crocantă și carnea afumată.
+i: duck, tea leaves, camphor twigs, Sichuan pepper, salt | rață, frunze de ceai, crenguțe de camfor, piper de Sichuan, sare
+
+## 蒜泥白肉 | Pork with Garlic Sauce | Porc cu sos de usturoi | COLD | SC
+alias: 蒜泥白肉卷
+f: SPICY=2 SALTY=2 SWEET=1 PUNGENT=4 RICH=3
+a: SOY GLUTEN SESAME
+d: PORK
+en: Paper-thin slices of boiled pork belly, served cold with a sauce of raw garlic, sweet soy and chili oil.
+ro: Felii foarte subțiri de piept de porc fiert, servite reci cu sos de usturoi crud, soia dulce și ulei iute.
+i: pork belly, garlic, sweet soy sauce, chili oil, sesame, cucumber | piept de porc, usturoi, sos de soia dulce, ulei iute, susan, castravete
+
+## 棒棒鸡 | Bang Bang Chicken | Pui Bang Bang | COLD | SC
+alias: 乐山棒棒鸡
+f: SPICY=2 NUMBING=2 SWEET=1 SALTY=2 UMAMI=3 RICH=2
+a: SESAME PEANUTS SOY GLUTEN
+d: POULTRY
+en: Cold shredded chicken in a sesame paste and chili oil sauce; the meat was traditionally loosened by beating it with a stick.
+ro: Pui rece rupt fâșii într-un sos de pastă de susan și ulei iute; carnea era bătută tradițional cu un băț ca să se desfacă.
+i: poached chicken, sesame paste, chili oil, Sichuan pepper, peanuts, soy sauce, cucumber | pui fiert, pastă de susan, ulei iute, piper de Sichuan, alune, sos de soia, castravete
+
+## 怪味鸡 | Strange-Flavour Chicken | Pui cu „gust ciudat” | COLD | SC
+alias: 怪味鸡丝
+f: SPICY=3 NUMBING=3 SWEET=2 SOUR=2 SALTY=2 RICH=2
+a: SESAME SOY GLUTEN PEANUTS
+d: POULTRY
+en: Cold chicken in a sauce that is spicy, numbing, sweet, sour, salty and nutty all at once, the famous Sichuan "strange flavour".
+ro: Pui rece într-un sos care e deodată iute, amorțitor, dulce, acru, sărat și cu gust de nucă, celebrul „gust ciudat” din Sichuan.
+i: poached chicken, sesame paste, chili oil, Sichuan pepper, sugar, vinegar, soy sauce, peanuts | pui fiert, pastă de susan, ulei iute, piper de Sichuan, zahăr, oțet, sos de soia, alune
+
+## 灯影牛肉 | Lantern-Shadow Beef | Vită „umbra felinarului” | COLD | SC
+alias: 灯影牛肉丝
+f: SPICY=3 NUMBING=2 SWEET=2 SALTY=3 SMOKY=1
+a: SESAME
+d: BEEF
+en: Beef sliced so thin it is translucent, dried and fried crisp, then tossed in chili and Sichuan pepper. Sold as a snack in Dazhou and Chongqing.
+ro: Vită tăiată atât de subțire încât e translucidă, uscată și prăjită crocant, apoi amestecată cu ardei iute și piper de Sichuan. Se vinde ca gustare în Dazhou și Chongqing.
+i: beef, chili, Sichuan pepper, sugar, sesame oil | vită, ardei iute, piper de Sichuan, zahăr, ulei de susan
+
+## 酸辣土豆丝 | Hot and Sour Shredded Potato | Cartofi fâșii iuți și acri | VEGETABLE | -
+alias: 炒土豆丝, 醋溜土豆丝, 土豆丝
+f: SOUR=3 SPICY=2 SALTY=2
+a: -
+d: -
+en: Potato cut into thin matchsticks and stir-fried quickly with vinegar and dried chilies so it stays crunchy. Cheap, vegetarian and on almost every menu.
+ro: Cartofi tăiați în bețișoare subțiri și căliți repede cu oțet și ardei iuți uscați, ca să rămână crocanți. Ieftin, vegetarian și aproape în orice meniu.
+i: potato, vinegar, dried chilies, Sichuan pepper, garlic | cartofi, oțet, ardei iuți uscați, piper de Sichuan, usturoi
+v: SC | 酸辣土豆丝 | Sichuan style | Stilul Sichuan | Hot and sour, with dried chilies and Sichuan pepper. | Iute și acru, cu ardei uscați și piper de Sichuan. | SOUR=3 SPICY=3 NUMBING=1 SALTY=2
+v: BJ | 醋溜土豆丝 | Northern vinegar style | Stilul nordic cu oțet | Only vinegar and a little green pepper, no chili heat. | Doar oțet și puțin ardei verde, fără iuțeală. | SOUR=3 SALTY=2
+
+## 虎皮青椒 | Tiger-Skin Peppers | Ardei „piele de tigru” | VEGETABLE | SC
+alias: 擂椒, 虎皮尖椒
+f: SPICY=3 SALTY=2 SOUR=1 SMOKY=2
+a: SOY GLUTEN
+d: -
+en: Whole green chilies fried until blistered and striped like a tiger, then tossed with soy sauce and vinegar.
+ro: Ardei iuți verzi întregi prăjiți până fac bășici și dungi ca un tigru, apoi amestecați cu sos de soia și oțet.
+i: green chilies, soy sauce, vinegar, garlic | ardei iuți verzi, sos de soia, oțet, usturoi
+
+## 鱼香肝片 | Yu-Shiang Pork Liver | Ficat de porc cu aromă de pește | MEAT | SC
+alias: 爆炒猪肝, 炒猪肝
+f: SPICY=2 SWEET=2 SOUR=2 SALTY=2 UMAMI=3
+a: SOY GLUTEN
+d: PORK OFFAL
+en: Thin slices of pork liver flash-fried with wood ear mushroom in the sweet-sour-spicy fish-fragrant sauce. Tender if done right.
+ro: Felii subțiri de ficat de porc călite rapid cu ciuperci urechea-lemnului în sosul dulce-acru-iute cu aromă de pește. Fraged dacă e făcut bine.
+i: pork liver, wood ear mushroom, pickled chilies, garlic, ginger, vinegar, sugar | ficat de porc, ciuperci urechea-lemnului, ardei iuți murați, usturoi, ghimbir, oțet, zahăr
+
+## 尖椒鸡 | Chicken with Green Chilies | Pui cu ardei iuți verzi | POULTRY | SC
+alias: 青椒鸡, 尖椒鸡丁, 双椒鸡
+f: SPICY=3 SALTY=3 UMAMI=2
+a: SOY GLUTEN
+d: POULTRY
+en: Small pieces of chicken stir-fried with plenty of fresh hot green chilies; simple, spicy and good with rice.
+ro: Bucăți mici de pui călite cu mulți ardei iuți verzi proaspeți; simplu, iute și bun cu orez.
+i: chicken, hot green chilies, garlic, ginger, soy sauce | pui, ardei iuți verzi, usturoi, ghimbir, sos de soia
+
+## 泡椒鸡杂 | Chicken Offal with Pickled Chilies | Organe de pui cu ardei murați | MEAT | SC
+alias: 泡椒鸡胗
+f: SPICY=3 SOUR=2 SALTY=3 UMAMI=3
+d: POULTRY OFFAL
+en: Chicken gizzards, hearts and livers stir-fried with sour pickled chilies and celery. Chewy and very savoury.
+ro: Pipote, inimi și ficat de pui călite cu ardei murați acri și țelină. Elastic și foarte gustos.
+i: chicken gizzards, chicken hearts, chicken livers, pickled chilies, celery, ginger | pipote de pui, inimi de pui, ficat de pui, ardei murați, țelină, ghimbir
+a: SOY GLUTEN CELERY
+
+## 干锅肥肠 | Dry-Pot Pork Intestines | Intestine de porc în oală uscată | MEAT | SC
+alias: 干锅肥肠
+f: SPICY=4 NUMBING=2 SALTY=3 RICH=4
+d: PORK OFFAL
+en: Cleaned pork intestines fried with chilies, garlic and vegetables and served sizzling in a small pot over a flame. Rich and chewy.
+ro: Intestine de porc curățate, prăjite cu ardei iuți, usturoi și legume și servite sfârâind într-o oală mică pe flacără. Gras și elastic.
+i: pork intestines, dried chilies, Sichuan pepper, garlic, celery, onion | intestine de porc, ardei iuți uscați, piper de Sichuan, usturoi, țelină, ceapă
+a: SOY GLUTEN SESAME CELERY
+
+## 干锅花菜 | Dry-Pot Cauliflower | Conopidă în oală uscată | VEGETABLE | HN
+alias: 干锅有机花菜, 干锅菜花
+f: SPICY=3 SALTY=3 SMOKY=2 RICH=3
+a: SOY GLUTEN
+d: PORK
+en: Loose-headed cauliflower stir-fried with pork belly, garlic and chilies and served in a dry pot over a flame, slightly charred.
+ro: Conopidă cu buchețele rare călită cu piept de porc, usturoi și ardei iuți, servită într-o oală uscată pe flacără, ușor rumenită.
+i: cauliflower, pork belly, dried chilies, garlic, soy sauce | conopidă, piept de porc, ardei iuți uscați, usturoi, sos de soia
+
+## 豆瓣鱼 | Fish in Chili Bean Sauce | Pește în sos iute de fasole | SEAFOOD | SC
+alias: 豆瓣鲫鱼, 豆瓣鲤鱼
+f: SPICY=3 SALTY=3 SWEET=1 SOUR=1 UMAMI=3
+a: FISH SOY GLUTEN
+d: FISH
+en: A whole fish, fried then braised in a sauce of Pixian chili bean paste with ginger, garlic and scallion.
+ro: Un pește întreg, prăjit și apoi înăbușit într-un sos de pastă iute de fasole Pixian, cu ghimbir, usturoi și ceapă verde.
+i: whole carp or crucian carp, chili bean paste (doubanjiang), ginger, garlic, scallion, vinegar | crap sau caras întreg, pastă iute de fasole (doubanjiang), ghimbir, usturoi, ceapă verde, oțet
+
+## 干烧鱼 | Dry-Braised Fish | Pește înăbușit uscat | SEAFOOD | SC
+alias: 干烧鲤鱼, 干烧鲫鱼
+f: SPICY=3 SALTY=3 SWEET=1 UMAMI=3 RICH=3
+a: FISH SOY GLUTEN
+d: FISH PORK
+en: Whole fish fried, then braised with minced pork, chili bean paste and pickled vegetables until the sauce clings to the fish.
+ro: Pește întreg prăjit, apoi înăbușit cu porc tocat, pastă iute de fasole și legume murate până când sosul se lipește de pește.
+i: whole fish, minced pork, chili bean paste, preserved mustard greens, ginger, garlic | pește întreg, porc tocat, pastă iute de fasole, muștar conservat, ghimbir, usturoi
+
+## 泉水鸡 | Spring Water Chicken | Pui „apă de izvor” | POULTRY | CQ
+alias: 南山泉水鸡
+f: SPICY=4 NUMBING=3 SALTY=3 UMAMI=3
+a: SOY GLUTEN
+d: POULTRY
+en: Free-range chicken cooked in spicy broth and then eaten like a hotpot, with vegetables added to the leftover broth. A Chongqing outing meal from Nanshan.
+ro: Pui de țară gătit în supă iute și apoi mâncat ca un hotpot, cu legume adăugate în supa rămasă. O masă de excursie din Nanshan, Chongqing.
+i: free-range chicken, chili bean paste, dried chilies, Sichuan pepper, vegetables | pui de țară, pastă iute de fasole, ardei iuți uscați, piper de Sichuan, legume
+
+## 尖椒兔 | Spicy Rabbit with Chilies | Iepure cu ardei iuți | MEAT | SC
+alias: 冷吃兔, 鲜锅兔, 麻辣兔丁
+f: SPICY=4 NUMBING=3 SALTY=3 UMAMI=3
+a: SESAME
+d: OTHER_MEAT
+en: Diced rabbit fried with lots of chilies and Sichuan pepper. Rabbit is very popular in Sichuan; "cold-eaten" versions (冷吃兔) are served at room temperature.
+ro: Iepure tăiat cubulețe, prăjit cu mulți ardei iuți și piper de Sichuan. Iepurele e foarte popular în Sichuan; varianta „mâncată rece” (冷吃兔) se servește la temperatura camerei.
+i: rabbit, dried chilies, Sichuan pepper, garlic, sesame | iepure, ardei iuți uscați, piper de Sichuan, usturoi, susan
+
+## 麻辣兔头 | Spicy Rabbit Heads | Capete de iepure iuți | SNACK | SC
+alias: 兔头, 五香兔头
+f: SPICY=4 NUMBING=4 SALTY=3 UMAMI=3
+a: SOY GLUTEN
+d: OTHER_MEAT OFFAL
+en: Braised rabbit heads in a numbing, spicy coating, eaten with the hands (gloves are given). A famous Chengdu snack with beer.
+ro: Capete de iepure înăbușite, într-un strat iute și amorțitor, mâncate cu mâna (se dau mănuși). O gustare celebră din Chengdu, la bere.
+i: rabbit head, chili, Sichuan pepper, spices, soy sauce | cap de iepure, ardei iute, piper de Sichuan, condimente, sos de soia
+
+## 甜水面 | Sweet Water Noodles | Tăiței „apă dulce” | NOODLES | SC
+alias: 甜水麺
+f: SWEET=3 SPICY=2 SALTY=2 PUNGENT=2
+a: GLUTEN SOY SESAME
+d: -
+en: Very thick, chewy wheat noodles served cold in a sweet soy sauce with chili oil, garlic and sesame paste. A Chengdu snack.
+ro: Tăiței de grâu foarte groși și elastici, serviți reci într-un sos de soia dulce cu ulei iute, usturoi și pastă de susan. O gustare din Chengdu.
+i: thick wheat noodles, sweet soy sauce, chili oil, garlic, sesame paste | tăiței groși de grâu, sos de soia dulce, ulei iute, usturoi, pastă de susan
+
+## 叶儿粑 | Ye'er Ba (Sticky Rice Cakes in Leaves) | Ye'er Ba (turte de orez în frunze) | DESSERT | SC
+alias: 艾馍
+f: SWEET=3 RICH=2
+a: SESAME
+d: PORK
+en: Glutinous rice dough filled with sweet sesame or savoury pork, steamed in a leaf. A Sichuan teahouse snack.
+ro: Aluat de orez glutinos umplut cu susan dulce sau porc sărat, gătit la abur într-o frunză. O gustare din ceainăriile din Sichuan.
+i: glutinous rice flour, black sesame and sugar (or pork), leaf | făină de orez glutinos, susan negru și zahăr (sau porc), frunză
+
+## 三大炮 | San Da Pao (Thrown Rice Balls) | San Da Pao (bile de orez aruncate) | DESSERT | SC
+alias: 糖油果子
+f: SWEET=4 RICH=2
+a: SESAME SOY
+d: -
+en: Balls of sticky rice thrown onto a board so they bounce through roasted soybean flour, then drizzled with brown sugar syrup. Named after the "three cannon" sounds.
+ro: Bile de orez lipicios aruncate pe o planșă ca să sară prin făină de soia prăjită, apoi stropite cu sirop de zahăr brun. Numele vine de la cele „trei bubuituri”.
+i: glutinous rice, soybean flour, brown sugar syrup, sesame | orez glutinos, făină de soia, sirop de zahăr brun, susan
+
+## 冰粉 | Bingfen (Ice Jelly) | Bingfen (jeleu rece) | DESSERT | SC
+alias: 红糖冰粉, 手搓冰粉
+f: SWEET=3
+a: PEANUTS SESAME
+d: -
+en: A clear plant-seed jelly served cold with brown sugar syrup and toppings such as peanuts, raisins and hawthorn. The classic way to cool down after hotpot.
+ro: Un jeleu limpede din semințe de plante, servit rece cu sirop de zahăr brun și toppinguri ca alune, stafide și păducel. Clasicul răcoritor după hotpot.
+i: plant-seed jelly, brown sugar syrup, peanuts, raisins, sesame, hawthorn | jeleu din semințe, sirop de zahăr brun, alune, stafide, susan, păducel
+
+## 粉蒸肉 | Steamed Pork in Rice Powder | Porc la abur în făină de orez | MEAT | SC
+alias: 粉蒸排骨, 粉蒸牛肉
+f: SALTY=3 SPICY=2 RICH=4 UMAMI=3
+a: SOY GLUTEN
+d: PORK
+en: Slices of fatty pork coated in coarse spiced rice powder and steamed for hours over sweet potato or pumpkin until meltingly soft.
+ro: Felii de porc gras învelite în făină de orez grunjoasă și condimentată, gătite ore întregi la abur peste cartof dulce sau dovleac, până se topesc.
+i: pork belly, rice powder, chili bean paste, fermented tofu, sweet potato | piept de porc, făină de orez, pastă iute de fasole, tofu fermentat, cartof dulce
+v: SC | 粉蒸肉 | Sichuan style | Stilul Sichuan | Seasoned with chili bean paste and Sichuan pepper; spicy. | Condimentat cu pastă iute de fasole și piper de Sichuan; iute. | SALTY=3 SPICY=2 NUMBING=1 RICH=4
+v: HB | 沔阳三蒸 | Hubei (Mianyang) style | Stilul Hubei (Mianyang) | Not spicy; steamed with other "three steams" of fish and vegetables. | Nu e iute; gătit la abur împreună cu pește și legume („cele trei aburiri”). | SALTY=3 RICH=3 UMAMI=3 | SOY GLUTEN FISH | PORK FISH
+
+## 咸烧白 | Steamed Pork Belly with Preserved Greens | Piept de porc la abur cu muștar conservat | MEAT | SC
+alias: 烧白, 梅菜扣肉
+f: SALTY=4 SWEET=2 RICH=5 UMAMI=3
+a: SOY GLUTEN
+d: PORK
+en: Thick slices of pork belly steamed in a bowl over preserved mustard greens, then turned out. Very rich; eaten with rice at banquets.
+ro: Felii groase de piept de porc gătite la abur într-un castron peste muștar conservat, apoi răsturnate. Foarte gras; se mănâncă cu orez la ospețe.
+i: pork belly, preserved mustard greens, soy sauce, sugar | piept de porc, muștar conservat, sos de soia, zahăr
+v: SC | 咸烧白 | Sichuan salty | Sărat, Sichuan | With yacai preserved greens; salty and savoury. | Cu muștar conservat yacai; sărat și gustos. | SALTY=4 RICH=5 UMAMI=3
+v: GD | 梅菜扣肉 | Hakka meicai style | Stilul Hakka cu meicai | With sweet Hakka dried mustard greens (meicai); sweeter and darker. | Cu muștar uscat Hakka (meicai); mai dulce și mai închis. | SALTY=3 SWEET=3 RICH=5 UMAMI=3
