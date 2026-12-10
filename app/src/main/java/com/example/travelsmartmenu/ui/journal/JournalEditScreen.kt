@@ -189,7 +189,7 @@ fun JournalEditScreen(
                     "permission" -> Text(t("Location permission is off.", "Permisiunea de locație e oprită."), fontSize = 12.sp, color = Amber)
                     "unavailable" -> Text(t("No GPS fix right now.", "Fără semnal GPS acum."), fontSize = 12.sp, color = Amber)
                 }
-                OutlinedButton(onClick = viewModel::useCurrentLocation, enabled = !s.locating) {
+                OutlinedButton(onClick = { viewModel.useCurrentLocation(fresh = true) }, enabled = !s.locating) {
                     if (s.locating) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp, color = DarkGreen)
                     else Icon(Icons.Default.MyLocation, contentDescription = null, tint = DarkGreen)
                     Spacer(Modifier.width(8.dp))

@@ -95,10 +95,11 @@ class JournalEditViewModel(handle: SavedStateHandle, private val container: AppC
 
     fun edit(transform: (JournalForm) -> JournalForm) = _state.update { it.copy(form = transform(it.form)) }
 
-    fun useCurrentLocation() {
+    /** [fresh] asks the sensor again; otherwise a position found in the last few minutes is reused at once. */
+    fun useCurrentLocation(fresh: Boolean = false) {
         _state.update { it.copy(locating = true, locationMessage = null) }
         viewModelScope.launch {
-            when (val loc = container.location.refresh()) {
+            when (val loc = if (fresh) container.location.refresh() else container.location.current()) {
                 is LocationState.Found -> edit {
                     it.copy(latitude = loc.latitude, longitude = loc.longitude, provinceCode = loc.provinceCode ?: it.provinceCode)
                 }
