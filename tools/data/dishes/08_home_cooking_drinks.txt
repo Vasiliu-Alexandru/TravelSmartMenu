@@ -1,0 +1,245 @@
+# Everyday home-style dishes found on most menus, and drinks. Please review allergens.
+
+## 青椒肉丝 | Shredded Pork with Green Pepper | Porc fâșii cu ardei verde | MEAT | -
+alias: 青椒肉丝, 尖椒肉丝, 甜椒肉丝, 杭椒肉丝
+f: SALTY=3 SPICY=1 UMAMI=3
+a: SOY GLUTEN
+d: PORK
+en: Thin strips of pork stir-fried with green peppers. One of the most ordered simple dishes; mild unless made with hot chilies (尖椒).
+ro: Fâșii subțiri de porc călite cu ardei verzi. Unul dintre cele mai comandate feluri simple; blând, dacă nu e făcut cu ardei iuți (尖椒).
+i: pork, green bell pepper, soy sauce, garlic | porc, ardei gras verde, sos de soia, usturoi
+
+## 木须肉 | Muxu Pork | Porc Muxu | MEAT | SD
+alias: 木须肉, 木樨肉, 木耳肉片, 木耳炒肉
+f: SALTY=3 UMAMI=3
+a: EGGS SOY GLUTEN
+d: PORK
+en: Sliced pork stir-fried with scrambled egg, wood ear mushroom and cucumber. Northern home cooking, mild.
+ro: Felii de porc călite cu ou jumări, ciuperci urechea-lemnului și castravete. Mâncare de casă din Nord, blândă.
+i: pork, eggs, wood ear, cucumber, soy sauce | porc, ouă, urechea-lemnului, castravete, sos de soia
+
+## 蚝油牛肉 | Beef in Oyster Sauce | Vită în sos de stridii | MEAT | GD
+alias: 蚝油牛肉, 黑椒牛柳, 黑椒牛肉, 黑椒牛仔骨, 小炒黄牛肉, 鲜椒牛肉
+f: SALTY=3 UMAMI=4 SWEET=1
+a: MOLLUSCS SOY GLUTEN
+d: BEEF
+en: Tender sliced beef stir-fried in oyster sauce (or black pepper sauce, 黑椒) with onion and peppers.
+ro: Felii fragede de vită călite în sos de stridii (sau sos de piper negru, 黑椒) cu ceapă și ardei.
+i: beef, oyster sauce, onion, bell pepper, soy sauce | vită, sos de stridii, ceapă, ardei gras, sos de soia
+v: HN | 小炒黄牛肉 | Hunan stir-fried beef | Vită călită din Hunan | With lots of fresh chilies, coriander and garlic; hot. | Cu mulți ardei iuți proaspeți, coriandru și usturoi; iute. | SPICY=4 SALTY=3 UMAMI=3 PUNGENT=2 | SOY GLUTEN | BEEF
+
+## 可乐鸡翅 | Cola Chicken Wings | Aripioare de pui cu cola | POULTRY | -
+alias: 可乐鸡翅, 红烧鸡翅, 蜜汁鸡翅, 奥尔良鸡翅
+f: SWEET=3 SALTY=2 RICH=3
+a: SOY GLUTEN
+d: POULTRY
+en: Chicken wings braised in cola and soy sauce until sticky and sweet. A favourite with children; 奥尔良 is a sweet-spicy grilled version.
+ro: Aripioare de pui înăbușite în cola și sos de soia până devin lipicioase și dulci. Preferate de copii; 奥尔良 e o variantă dulce-iute la grătar.
+i: chicken wings, cola, soy sauce, ginger | aripioare de pui, cola, sos de soia, ghimbir
+
+## 黄焖鸡米饭 | Braised Chicken Rice (Huangmen Ji) | Pui înăbușit cu orez (Huangmen Ji) | RICE | SD
+alias: 黄焖鸡米饭, 黄焖鸡, 黄焖排骨, 黄焖牛肉
+f: SALTY=3 SWEET=1 UMAMI=3 SPICY=1 RICH=3
+a: SOY GLUTEN
+d: POULTRY
+en: Chicken braised in a clay pot with mushrooms, potato and green pepper in a dark soy sauce, served with rice. A national fast-food chain dish.
+ro: Pui înăbușit în oală de lut cu ciuperci, cartofi și ardei verde, într-un sos închis de soia, servit cu orez. Un fel de lanț de fast-food din toată țara.
+i: chicken, shiitake, potato, green pepper, soy sauce, rice | pui, shiitake, cartofi, ardei verde, sos de soia, orez
+
+## 盖浇饭 | Rice with a Topping | Orez cu topping | RICE | -
+alias: 盖饭, 盖浇饭, 快餐, 套餐饭, 木桶饭, 煲仔
+f: SALTY=3 UMAMI=3
+a: SOY GLUTEN
+d: -
+en: A plate of rice with a stir-fried dish poured over it (e.g. 鱼香肉丝盖饭). Read the first part of the name to know the topping.
+ro: O farfurie de orez cu un fel călit turnat deasupra (de exemplu 鱼香肉丝盖饭). Citește prima parte a numelui ca să afli toppingul.
+i: rice, stir-fried topping | orez, topping călit
+
+## 炒面 | Fried Noodles | Tăiței prăjiți | NOODLES | -
+alias: 炒面, 肉丝炒面, 鸡蛋炒面, 豉油皇炒面, 炒乌冬
+f: SALTY=3 UMAMI=3 RICH=2
+a: GLUTEN SOY EGGS
+d: PORK
+en: Wheat noodles stir-fried with vegetables, egg and usually shredded pork. 豉油皇炒面 is the Cantonese soy-sauce version with bean sprouts.
+ro: Tăiței de grâu căliți cu legume, ou și de obicei porc fâșii. 豉油皇炒面 e varianta cantoneză cu sos de soia și germeni de fasole.
+i: wheat noodles, egg, cabbage, pork, soy sauce | tăiței de grâu, ou, varză, porc, sos de soia
+
+## 炒河粉 | Fried Rice Noodles | Tăiței de orez prăjiți | NOODLES | GD
+alias: 炒河粉, 炒米粉, 星洲炒米, 炒粉, 鸡蛋炒粉
+f: SALTY=3 UMAMI=3 RICH=2 SMOKY=1
+a: SOY GLUTEN EGGS
+d: -
+en: Flat or thin rice noodles stir-fried with egg, bean sprouts and a meat. 星洲炒米 (Singapore noodles) are thin and yellow with curry powder.
+ro: Tăiței plați sau subțiri de orez căliți cu ou, germeni de fasole și carne. 星洲炒米 (tăiței Singapore) sunt subțiri și galbeni, cu pudră de curry.
+i: rice noodles, egg, bean sprouts, soy sauce, scallion | tăiței de orez, ou, germeni de fasole, sos de soia, ceapă verde
+
+## 蛋炒饭 | Egg Fried Rice | Orez prăjit cu ou | RICE | -
+alias: 蛋炒饭, 鸡蛋炒饭, 炒饭, 什锦炒饭, 酱油炒饭
+f: SALTY=2 UMAMI=2 RICH=2
+a: EGGS
+d: -
+en: Rice fried with egg and scallion; the base of most fried-rice dishes on a menu (the first part of the name tells you what is added).
+ro: Orez prăjit cu ou și ceapă verde; baza majorității felurilor de orez prăjit din meniu (prima parte a numelui îți spune ce se adaugă).
+i: rice, eggs, scallion, oil | orez, ouă, ceapă verde, ulei
+
+## 红烧排骨 | Braised Pork Ribs | Coaste de porc înăbușite | MEAT | -
+alias: 红烧排骨, 土豆烧排骨, 椒盐排骨, 豆角烧排骨, 玉米排骨汤
+f: SALTY=3 SWEET=2 RICH=3 UMAMI=3
+a: SOY GLUTEN
+d: PORK
+en: Chopped pork ribs braised in soy sauce and sugar, often with potato or long beans. 椒盐排骨 is fried with salt and pepper instead.
+ro: Coaste de porc tăiate bucăți, înăbușite în sos de soia și zahăr, adesea cu cartofi sau fasole lungă. 椒盐排骨 sunt prăjite cu sare și piper.
+i: pork ribs, soy sauce, sugar, star anise, potato | coaste de porc, sos de soia, zahăr, anason stelat, cartofi
+
+## 土豆烧牛肉 | Beef and Potato Stew | Tocană de vită cu cartofi | MEAT | -
+alias: 土豆烧牛肉, 红烧牛肉, 红烧牛腩, 番茄牛腩
+f: SALTY=3 UMAMI=4 RICH=3
+a: SOY GLUTEN
+d: BEEF
+en: Beef chunks braised slowly with potato in soy sauce and spices; 番茄牛腩 is the tomato version, sour-sweet.
+ro: Bucăți de vită înăbușite încet cu cartofi în sos de soia și condimente; 番茄牛腩 e varianta cu roșii, acrișoară-dulce.
+i: beef, potato, soy sauce, star anise, ginger | vită, cartofi, sos de soia, anason stelat, ghimbir
+
+## 红烧鱼 | Red-Braised Fish | Pește înăbușit roșu | SEAFOOD | -
+alias: 红烧鱼, 红烧鲤鱼, 红烧鲫鱼, 红烧带鱼, 糖醋鱼, 红烧黄花鱼
+f: SALTY=3 SWEET=2 UMAMI=3 RICH=2
+a: FISH SOY GLUTEN
+d: FISH
+en: A whole fish (or cutlass fish pieces) fried then braised in soy sauce, sugar and vinegar. Watch for bones.
+ro: Un pește întreg (sau bucăți de pește-sabie) prăjit și apoi înăbușit în sos de soia, zahăr și oțet. Atenție la oase.
+i: whole carp or cutlass fish, soy sauce, sugar, vinegar, ginger | crap întreg sau pește-sabie, sos de soia, zahăr, oțet, ghimbir
+
+## 香菇青菜 | Bok Choy with Shiitake | Bok choy cu shiitake | VEGETABLE | -
+alias: 香菇青菜, 香菇油菜, 香菇菜心, 冬菇菜心
+f: SALTY=2 UMAMI=3
+a: SOY GLUTEN MOLLUSCS
+d: -
+en: Baby bok choy blanched and topped with braised shiitake in a light oyster-sauce gravy. Vegetarian except for the oyster sauce.
+ro: Bok choy tânăr opărit, cu shiitake înăbușite deasupra într-un sos ușor de stridii. Vegetarian, cu excepția sosului de stridii.
+i: bok choy, shiitake, oyster sauce, garlic | bok choy, shiitake, sos de stridii, usturoi
+
+## 干锅千页豆腐 | Dry-Pot Thousand-Leaf Tofu | Tofu „o mie de foi” în oală uscată | TOFU | HN
+alias: 干锅千页豆腐, 千页豆腐, 铁板千页豆腐
+f: SPICY=3 SALTY=3 RICH=3
+a: SOY GLUTEN
+d: PORK
+en: Spongy, chewy "thousand-leaf" tofu (made with starch) fried with pork belly, chili and peppers in a pot over a flame.
+ro: Tofu spongios și elastic „o mie de foi” (făcut cu amidon), prăjit cu piept de porc, ardei iute și ardei gras într-o oală pe flacără.
+i: thousand-leaf tofu, pork belly, chili, bell pepper, soy sauce | tofu „o mie de foi”, piept de porc, ardei iute, ardei gras, sos de soia
+
+## 豆角焖面 | Braised Noodles with Long Beans | Tăiței înăbușiți cu fasole lungă | NOODLES | HA
+alias: 豆角焖面, 焖面
+f: SALTY=3 UMAMI=3 RICH=2
+a: GLUTEN SOY
+d: PORK
+en: Fresh noodles steamed on top of braised long beans and pork so they absorb the sauce. Northern home dish.
+ro: Tăiței proaspeți gătiți la abur deasupra fasolei lungi înăbușite cu porc, ca să absoarbă sosul. Fel de casă din Nord.
+i: wheat noodles, long beans, pork, soy sauce | tăiței de grâu, fasole lungă, porc, sos de soia
+
+## 疙瘩汤 | Flour Dumpling Soup | Supă cu găluște de făină | SOUP | -
+alias: 疙瘩汤, 西红柿疙瘩汤, 面片汤
+f: SALTY=2 SOUR=1 UMAMI=2
+a: GLUTEN EGGS
+d: -
+en: Tiny lumps of flour dough cooked in a tomato and egg soup. Northern comfort food.
+ro: Găluște mici de aluat fierte într-o supă de roșii cu ou. Mâncare de suflet din Nord.
+i: wheat flour, tomato, egg, scallion | făină de grâu, roșii, ou, ceapă verde
+
+## 冬瓜汤 | Winter Melon Soup | Supă de pepene de iarnă | SOUP | -
+alias: 冬瓜排骨汤, 冬瓜汤, 冬瓜丸子汤, 丸子汤
+f: SALTY=1 UMAMI=2
+a: -
+d: PORK
+en: A light, clear soup of winter melon with pork ribs or meatballs. Cooling in summer.
+ro: O supă ușoară și limpede de pepene de iarnă cu coaste sau chiftele de porc. Răcoritoare vara.
+i: winter melon, pork ribs or meatballs, ginger | pepene de iarnă, coaste sau chiftele de porc, ghimbir
+
+## 酸梅汤 | Sour Plum Drink | Băutură de prune acre | DRINK | BJ
+alias: 酸梅汤, 酸梅汁
+f: SOUR=3 SWEET=3 SMOKY=1
+a: -
+d: -
+en: Cold drink of smoked plums, hawthorn and osmanthus with sugar; sweet, sour and slightly smoky. Goes well with spicy food.
+ro: Băutură rece din prune afumate, păducel și osmanthus cu zahăr; dulce, acră și ușor afumată. Merge bine cu mâncarea iute.
+i: smoked plum, hawthorn, osmanthus, rock sugar | prune afumate, păducel, osmanthus, zahăr candel
+
+## 王老吉 | Herbal Tea Drink (Wanglaoji) | Ceai din plante (Wanglaoji) | DRINK | GD
+alias: 王老吉, 加多宝, 凉茶
+f: SWEET=3 BITTER=1
+a: -
+d: -
+en: Sweet Cantonese herbal tea in a red can, believed to "cool" the body; often drunk with hotpot. Traditional 凉茶 shops serve bitterer versions.
+ro: Ceai cantonez dulce din plante, într-o doză roșie, despre care se crede că „răcorește” corpul; se bea des la hotpot. Prăvăliile tradiționale 凉茶 au variante mai amare.
+i: herbal infusion, sugar | infuzie de plante, zahăr
+
+## 椰汁 | Coconut Juice | Suc de cocos | DRINK | HI
+alias: 椰汁, 椰子汁, 椰树椰汁, 鲜椰子水, 椰子水
+f: SWEET=3 RICH=1
+a: -
+d: -
+en: Sweet coconut milk drink (椰树牌 in cans) or fresh coconut water drunk from the shell.
+ro: Băutură dulce din lapte de cocos (椰树牌 la doză) sau apă proaspătă de cocos băută din nucă.
+i: coconut milk or coconut water, sugar | lapte de cocos sau apă de cocos, zahăr
+
+## 豆奶 | Vitasoy / Soy Milk Drink | Vitasoy / băutură de soia | DRINK | -
+alias: 豆奶, 维他奶, 维他柠檬茶
+f: SWEET=3
+a: SOY
+d: -
+en: Sweetened soy milk drink in a carton or bottle. Vitasoy is a Hong Kong brand that also sells lemon tea.
+ro: Băutură de soia îndulcită, în cutie sau sticlă. Vitasoy e o marcă din Hong Kong care vinde și ceai cu lămâie.
+i: soybeans, water, sugar | boabe de soia, apă, zahăr
+
+## 杏仁露 | Almond Milk Drink | Băutură de migdale | DRINK | HE
+alias: 杏仁露, 露露, 六个核桃, 核桃露
+f: SWEET=3
+a: TREE_NUTS
+d: -
+en: Sweet canned apricot-kernel drink (露露), or walnut drink (六个核桃). Popular with meals in the north.
+ro: Băutură dulce la doză din sâmburi de caise (露露), sau băutură de nuci (六个核桃). Populară la masă în Nord.
+i: apricot kernels or walnuts, water, sugar | sâmburi de caise sau nuci, apă, zahăr
+
+## 青岛啤酒 | Tsingtao Beer | Bere Tsingtao | DRINK | SD
+alias: 青岛啤酒, 青岛纯生, 啤酒, 扎啤, 精酿, 雪花啤酒, 哈尔滨啤酒, 燕京啤酒
+f: BITTER=2
+a: GLUTEN
+d: ALCOHOL
+en: Light Chinese lager; Tsingtao, Snow, Harbin and Yanjing are the big brands. Often served cold (冰) or at room temperature (常温): say which you want.
+ro: Bere blondă chinezească ușoară; Tsingtao, Snow, Harbin și Yanjing sunt mărcile mari. Se servește rece (冰) sau la temperatura camerei (常温): spune pe care o vrei.
+i: barley malt, hops, rice | malț de orz, hamei, orez
+
+## 白酒 | Baijiu | Baijiu | DRINK | -
+alias: 茅台, 五粮液, 二锅头, 汾酒, 泸州老窖, 牛栏山
+f: PUNGENT=4 BITTER=1
+a: -
+d: ALCOHOL
+en: Strong clear grain spirit (40–55%), drunk in small glasses with toasts at banquets. Maotai is the famous expensive one; Erguotou is cheap.
+ro: Tărie limpede din cereale (40–55%), băută în pahare mici cu toasturi la ospețe. Maotai e cea celebră și scumpă; Erguotou e ieftină.
+i: sorghum or other grains | sorg sau alte cereale
+
+## 黄酒 | Yellow Rice Wine | Vin galben de orez | DRINK | ZJ
+alias: 黄酒, 绍兴黄酒, 花雕, 加饭酒, 女儿红
+f: SWEET=2 UMAMI=2
+a: GLUTEN
+d: ALCOHOL
+en: Amber rice wine from Shaoxing (around 15%), often served warm, sometimes with ginger or dried plum.
+ro: Vin de orez chihlimbariu din Shaoxing (în jur de 15%), servit adesea cald, uneori cu ghimbir sau prune uscate.
+i: glutinous rice, wheat yeast | orez glutinos, drojdie de grâu
+
+## 柠檬水 | Lemonade / Lemon Water | Limonadă / apă cu lămâie | DRINK | -
+alias: 柠檬水, 冰柠檬水, 柠檬绿茶, 柠檬红茶, 蜜雪冰城
+f: SOUR=3 SWEET=3
+a: -
+d: -
+en: Iced lemon water or lemon tea, very cheap at chains like Mixue. You can choose sugar and ice levels.
+ro: Apă sau ceai cu lămâie cu gheață, foarte ieftine la lanțuri ca Mixue. Poți alege nivelul de zahăr și de gheață.
+i: lemon, water or tea, sugar, ice | lămâie, apă sau ceai, zahăr, gheață
+
+## 芝士奶盖茶 | Cheese Foam Tea | Ceai cu spumă de brânză | DRINK | GD
+alias: 芝士奶盖, 奶盖茶, 芝士莓莓, 芝芝莓莓, 多肉葡萄, 喜茶, 奈雪
+f: SWEET=3 SALTY=1 RICH=3
+a: MILK
+d: -
+en: Fruit or green tea topped with a salty-sweet cream-cheese foam that you drink through. Made famous by the chains Heytea and Nayuki.
+ro: Ceai de fructe sau verde cu o spumă dulce-sărată de cremă de brânză prin care bei. Făcut celebru de lanțurile Heytea și Nayuki.
+i: tea, fresh fruit, cream cheese, cream, sugar | ceai, fructe proaspete, cremă de brânză, smântână, zahăr

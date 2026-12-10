@@ -67,8 +67,8 @@ class MenuRegressionTest {
         assertTrue(keys.none { it.startsWith("说好话") })
         // Fixed misreads: 妙饭 -> 炒饭, 主豆 -> 土豆, 牛莠 -> 牛蒡.
         assertTrue(keys.containsAll(listOf("福田炒饭", "清炒土豆丝", "牛蒡茶")))
-        // 银丝 (fine strands) is explained, not "corrected" to 鸡丝 (chicken).
-        assertEquals(MatchType.BREAKDOWN, line("u01", "银丝炒面").match.type)
+        // 银丝 (fine strands) is not "corrected" to 鸡丝 (chicken): the line is the plain fried-noodle dish.
+        assertEquals("炒面", dishOf("u01", "银丝炒面"))
     }
 
     @Test
