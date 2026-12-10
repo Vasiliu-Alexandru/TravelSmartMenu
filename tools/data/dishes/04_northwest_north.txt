@@ -1,0 +1,276 @@
+# Northwest (Xinjiang, Shaanxi, Gansu, Ningxia), North (Beijing, Shandong, Shanxi, Henan) and Northeast. Please review allergens.
+
+## 拉条子 | Laghman (Xinjiang Pulled Noodles) | Laghman (tăiței trași din Xinjiang) | NOODLES | XJ
+alias: 拌面, 新疆拌面, 过油肉拌面, 拉条子拌面
+f: SALTY=3 SPICY=2 UMAMI=3 RICH=3
+a: GLUTEN SOY
+d: LAMB
+en: Thick hand-pulled noodles topped with a stir-fry of lamb, peppers, tomato and onion. The everyday meal of Xinjiang Uyghur restaurants; extra noodles (加面) are usually cheap.
+ro: Tăiței groși trași cu mâna, cu un sote de miel, ardei, roșii și ceapă deasupra. Masa zilnică în restaurantele uigure din Xinjiang; o porție în plus de tăiței (加面) e de obicei ieftină.
+i: wheat noodles, lamb, bell pepper, tomato, onion, garlic | tăiței de grâu, miel, ardei gras, roșii, ceapă, usturoi
+
+## 烤包子 | Samsa (Baked Lamb Pastry) | Samsa (plăcintă coaptă cu miel) | BREAD | XJ
+alias: 烤包子
+f: SALTY=3 RICH=4 UMAMI=3 PUNGENT=1
+a: GLUTEN
+d: LAMB
+en: Square pastries filled with chopped lamb, fat and onion, baked against the wall of a tandoor oven.
+ro: Plăcinte pătrate umplute cu miel tocat, grăsime și ceapă, coapte pe peretele unui cuptor tandoor.
+i: wheat dough, lamb, lamb fat, onion, cumin | aluat de grâu, miel, grăsime de miel, ceapă, chimion
+
+## 馕 | Naan (Xinjiang Flatbread) | Nan (lipie din Xinjiang) | BREAD | XJ
+alias: 馕, 烤馕, 馕坑肉, 馕包肉
+f: SALTY=1
+a: GLUTEN SESAME MILK
+d: -
+en: Round flatbread baked in a tandoor, often stamped with patterns and sesame. Lasts for days; 馕包肉 is lamb stew served on naan.
+ro: Lipie rotundă coaptă în tandoor, adesea cu modele și susan. Ține zile întregi; 馕包肉 e tocană de miel servită pe lipie.
+i: wheat flour, milk, onion, sesame | făină de grâu, lapte, ceapă, susan
+
+## 椒麻鸡 | Jiaoma Chicken (Cold Pepper Chicken) | Pui Jiaoma (rece, cu piper) | COLD | XJ
+alias: 椒麻鸡
+f: SPICY=3 NUMBING=4 SOUR=1 SALTY=2
+a: -
+d: POULTRY
+en: Cold poached chicken tossed with green Sichuan pepper, onion and chili; very numbing. Popular in northern Xinjiang.
+ro: Pui fiert rece amestecat cu piper verde de Sichuan, ceapă și ardei iute; foarte amorțitor. Popular în nordul Xinjiangului.
+i: chicken, green Sichuan pepper, onion, chili | pui, piper verde de Sichuan, ceapă, ardei iute
+
+## 丁丁炒面 | Dingding Chaomian (Diced Fried Noodles) | Dingding Chaomian (tăiței tăiați cubulețe, prăjiți) | NOODLES | XJ
+alias: 炒面片, 丁丁炒面
+f: SALTY=3 SPICY=2 UMAMI=3 RICH=3
+a: GLUTEN SOY
+d: LAMB
+en: Noodles cut into small cubes and stir-fried with lamb, tomato and peppers. 炒面片 uses torn flat pieces instead.
+ro: Tăiței tăiați în cubulețe mici și căliți cu miel, roșii și ardei. 炒面片 folosește bucăți plate rupte.
+i: wheat noodles, lamb, tomato, bell pepper, onion | tăiței de grâu, miel, roșii, ardei gras, ceapă
+
+## 羊肉泡馍 | Lamb Paomo (Bread in Lamb Soup) | Paomo cu miel (pâine în supă de miel) | SOUP | SN
+alias: 牛羊肉泡馍, 泡馍, 牛肉泡馍
+f: SALTY=2 UMAMI=4 RICH=3
+a: GLUTEN
+d: LAMB
+en: You tear unleavened bread into tiny pieces yourself, then it is cooked in rich lamb or beef soup with glass noodles. Served with pickled garlic and chili paste. Xi'an's signature dish.
+ro: Rupi singur pâinea nedospită în bucăți foarte mici, apoi e gătită în supă bogată de miel sau vită cu tăiței de sticlă. Se servește cu usturoi murat și pastă de ardei. Felul emblematic din Xi'an.
+i: unleavened wheat bread, lamb, lamb broth, glass noodles, pickled garlic | pâine nedospită de grâu, miel, supă de miel, tăiței de sticlă, usturoi murat
+v: SN | 牛肉泡馍 | Beef version | Varianta cu vită | Same soup made with beef. | Aceeași supă, făcută cu vită. | SALTY=2 UMAMI=4 RICH=3 | GLUTEN | BEEF
+
+## biangbiang面 | Biangbiang Noodles | Tăiței Biangbiang | NOODLES | SN
+alias: 油泼面, 裤带面, 扯面, 油泼扯面, 𰻝𰻝面
+f: SPICY=3 SALTY=3 SOUR=1 RICH=3 PUNGENT=2
+a: GLUTEN SOY
+d: -
+en: Belt-wide hand-pulled noodles topped with chili flakes, garlic and scallion, then doused with smoking hot oil (油泼). Shaanxi.
+ro: Tăiței lați cât o curea, trași cu mâna, cu fulgi de ardei, usturoi și ceapă verde deasupra, apoi stropiți cu ulei încins (油泼). Shaanxi.
+i: wheat noodles, chili flakes, garlic, scallion, hot oil, vinegar, soy sauce | tăiței de grâu, fulgi de ardei, usturoi, ceapă verde, ulei încins, oțet, sos de soia
+
+## 臊子面 | Saozi Noodles | Tăiței Saozi | NOODLES | SN
+alias: 岐山臊子面
+f: SOUR=3 SPICY=2 SALTY=2 RICH=3
+a: GLUTEN EGGS SOY
+d: PORK
+en: Thin noodles in a sour and spicy red broth with diced pork, egg, tofu and vegetables. From Qishan, Shaanxi; usually small bowls.
+ro: Tăiței subțiri într-o supă roșie, acră și iute, cu porc tăiat cubulețe, ou, tofu și legume. Din Qishan, Shaanxi; de obicei boluri mici.
+i: wheat noodles, pork, vinegar, chili oil, egg, tofu, wood ear | tăiței de grâu, porc, oțet, ulei iute, ou, tofu, urechea-lemnului
+
+## 刀削面 | Knife-Shaved Noodles | Tăiței tăiați cu cuțitul | NOODLES | SX
+alias: 山西刀削面, 刀削面
+f: SALTY=3 SOUR=1 UMAMI=3
+a: GLUTEN SOY
+d: PORK BEEF
+en: Thick, uneven noodles shaved straight from a dough block into boiling water, served with a meat sauce and Shanxi aged vinegar.
+ro: Tăiței groși și neregulați, tăiați direct dintr-un bloc de aluat în apă clocotită, serviți cu sos de carne și oțet vechi din Shanxi.
+i: wheat noodles, pork or beef sauce, tomato, egg, Shanxi vinegar | tăiței de grâu, sos de porc sau vită, roșii, ou, oțet de Shanxi
+a: GLUTEN SOY EGGS
+
+## 莜面栲栳栳 | Oat Noodle Rolls | Rulouri de tăiței din ovăz | NOODLES | SX
+alias: 莜面, 莜面窝窝, 莜面鱼鱼
+f: SALTY=2 SOUR=2 UMAMI=2
+a: GLUTEN
+d: -
+en: Thin rolls of naked-oat dough steamed upright in a basket like a honeycomb, dipped in a sour tomato or mutton sauce. Shanxi and Inner Mongolia.
+ro: Rulouri subțiri din aluat de ovăz golaș, gătite în picioare la abur într-un coș ca un fagure, înmuiate într-un sos acru de roșii sau de oaie. Shanxi și Mongolia Interioară.
+i: oat flour, tomato and vinegar dip | făină de ovăz, sos de roșii și oțet
+
+## 手抓羊肉 | Hand-Grabbed Lamb | Miel „luat cu mâna” | MEAT | NX
+alias: 手抓肉, 清炖羊肉, 羊排
+f: SALTY=2 UMAMI=4 RICH=3
+a: -
+d: LAMB
+en: Big pieces of lamb on the bone simply boiled with salt and eaten by hand, dipped in salt, garlic or chili. Ningxia, Qinghai and Inner Mongolia.
+ro: Bucăți mari de miel cu os fierte simplu cu sare și mâncate cu mâna, înmuiate în sare, usturoi sau ardei iute. Ningxia, Qinghai și Mongolia Interioară.
+i: lamb on the bone, salt, garlic, chili | miel cu os, sare, usturoi, ardei iute
+
+## 羊杂汤 | Lamb Offal Soup | Supă de organe de miel | SOUP | NX
+alias: 羊杂碎, 羊杂汤, 牛杂汤
+f: SALTY=2 SPICY=2 UMAMI=3 RICH=3
+a: -
+d: LAMB OFFAL
+en: Lamb tripe, lung, liver and intestine in a peppery broth with chili oil and coriander; breakfast in the Northwest.
+ro: Burtă, plămân, ficat și intestin de miel într-o supă piperată cu ulei iute și coriandru; mic-dejun în Nord-Vest.
+i: lamb tripe, lamb lung, lamb liver, chili oil, coriander | burtă de miel, plămân de miel, ficat de miel, ulei iute, coriandru
+
+## 甑糕 | Zenggao (Steamed Sticky Rice with Dates) | Zenggao (orez lipicios la abur cu curmale) | DESSERT | SN
+alias: 甑糕, 镜糕, 黄桂柿子饼
+f: SWEET=4
+a: -
+d: -
+en: Glutinous rice and red dates steamed for hours in a large pot until sticky and sweet, sold by the slab. Xi'an breakfast.
+ro: Orez glutinos și curmale chinezești gătite ore întregi la abur într-o oală mare până devin lipicioase și dulci, vândute la felie. Mic-dejun în Xi'an.
+i: glutinous rice, red dates, kidney beans | orez glutinos, curmale chinezești, fasole roșie
+
+## 烤全羊 | Whole Roast Lamb | Miel întreg la proțap | BBQ | NM
+alias: 烤羊腿, 烤羊排
+f: SALTY=3 SMOKY=3 RICH=4 PUNGENT=2
+a: -
+d: LAMB
+en: A whole lamb, leg or rack roasted with cumin and chili; ordered for groups in Inner Mongolia and Xinjiang. Priced by the piece or kilo.
+ro: Miel întreg, pulpă sau coaste fripte cu chimion și ardei iute; se comandă pentru grupuri în Mongolia Interioară și Xinjiang. Preț la bucată sau la kilogram.
+i: lamb, cumin, chili, salt | miel, chimion, ardei iute, sare
+
+## 炒肝 | Beijing Stewed Liver and Intestine | Ficat și intestin înăbușite (Beijing) | SOUP | BJ
+alias: 炒肝, 卤煮, 卤煮火烧
+f: SALTY=3 UMAMI=3 RICH=3 PUNGENT=2
+a: SOY GLUTEN
+d: PORK OFFAL
+en: Not fried: pork liver and intestines in a thick garlicky gravy, eaten at breakfast. 卤煮 is a related stew of intestines, lung and bread.
+ro: Nu e prăjit: ficat și intestine de porc într-un sos gros cu usturoi, mâncate la micul-dejun. 卤煮 e o tocană înrudită cu intestine, plămân și pâine.
+i: pork liver, pork intestines, garlic, starch, soy sauce | ficat de porc, intestine de porc, usturoi, amidon, sos de soia
+
+## 爆肚 | Beijing Quick-Boiled Tripe | Burtă opărită (Beijing) | COLD | BJ
+alias: 爆肚, 羊肚, 爆肚仁
+f: SALTY=2 UMAMI=2 RICH=2
+a: SESAME SOY GLUTEN
+d: LAMB OFFAL
+en: Lamb or beef tripe boiled for seconds so it stays crunchy, dipped in sesame sauce. A Beijing Muslim snack.
+ro: Burtă de miel sau vită fiartă câteva secunde ca să rămână crocantă, înmuiată în sos de susan. O gustare musulmană din Beijing.
+i: lamb tripe, sesame paste, soy sauce, coriander | burtă de miel, pastă de susan, sos de soia, coriandru
+
+## 豆汁 | Douzhi (Fermented Mung Bean Drink) | Douzhi (băutură fermentată din fasole mung) | DRINK | BJ
+alias: 豆汁儿, 焦圈
+f: SOUR=4 FERMENTED=4
+a: -
+d: -
+en: A grey, sour, fermented drink made from mung bean starch, served hot with pickles and fried dough rings. Famous for being hard to like.
+ro: O băutură gri, acră și fermentată din amidon de fasole mung, servită fierbinte cu murături și covrigi prăjiți. Celebră pentru că e greu de îndrăgit.
+i: fermented mung bean starch water | apă fermentată de amidon de fasole mung
+
+## 驴打滚 | Lü Da Gun (Rolling Donkey) | Lü Da Gun („măgarul care se tăvălește”) | DESSERT | BJ
+alias: 驴打滚, 豌豆黄, 艾窝窝
+f: SWEET=3
+a: SOY
+d: -
+en: Glutinous rice rolls filled with red bean paste and coated in toasted soybean flour. No donkey inside: the name comes from the dusty coating.
+ro: Rulouri de orez glutinos umplute cu pastă de fasole roșie și tăvălite în făină de soia prăjită. Nu conține măgar: numele vine de la stratul prăfos.
+i: glutinous rice, red bean paste, soybean flour | orez glutinos, pastă de fasole roșie, făină de soia
+
+## 糖葫芦 | Tanghulu (Candied Hawthorn) | Tanghulu (păducel glazurat) | DESSERT | BJ
+alias: 冰糖葫芦
+f: SWEET=4 SOUR=3
+a: -
+d: -
+en: Hawthorn berries (or other fruit) on a skewer coated in hard, clear sugar glass. A winter street snack.
+ro: Fructe de păducel (sau alte fructe) pe băț, învelite într-un strat tare și transparent de zahăr. O gustare de stradă iarna.
+i: hawthorn, sugar | păducel, zahăr
+
+## 京酱肉丝 | Shredded Pork in Sweet Bean Sauce | Porc fâșii în sos dulce de fasole | MEAT | BJ
+alias: 京酱肉丝
+f: SWEET=3 SALTY=3 UMAMI=3
+a: SOY GLUTEN
+d: PORK
+en: Shredded pork stir-fried in sweet bean sauce, eaten wrapped in thin tofu sheets or pancakes with raw scallion.
+ro: Porc fâșii călit în sos dulce de fasole, mâncat învelit în foi subțiri de tofu sau clătite, cu ceapă verde crudă.
+i: pork, sweet bean sauce, scallion, tofu skin | porc, sos dulce de fasole, ceapă verde, piele de tofu
+
+## 葱爆羊肉 | Lamb Stir-Fried with Scallion | Miel călit cu ceapă verde | MEAT | BJ
+alias: 葱爆羊肉, 葱爆牛肉, 孜然羊肉, 孜然牛肉
+f: SALTY=3 UMAMI=3 PUNGENT=3 RICH=3
+a: SOY GLUTEN
+d: LAMB
+en: Thin lamb slices flash-fried with a lot of scallion. The cumin version (孜然羊肉) is dry and spicy, Xinjiang style.
+ro: Felii subțiri de miel călite rapid cu multă ceapă verde. Varianta cu chimion (孜然羊肉) e uscată și iute, în stil Xinjiang.
+i: lamb, scallion, soy sauce, garlic | miel, ceapă verde, sos de soia, usturoi
+v: XJ | 孜然羊肉 | Cumin lamb | Miel cu chimion | Dry-fried with lots of cumin and chili. | Prăjit uscat cu mult chimion și ardei iute. | SALTY=3 SPICY=3 PUNGENT=3 RICH=3
+
+## 九转大肠 | Nine-Turn Intestines | Intestine „în nouă pași” | MEAT | SD
+alias: 九转大肠
+f: SWEET=3 SOUR=2 SALTY=2 RICH=4
+a: SOY GLUTEN
+d: PORK OFFAL
+en: Pork intestine blanched, fried and braised in a sweet, sour and peppery sauce. A classic of Shandong (Lu) cuisine.
+ro: Intestin de porc opărit, prăjit și înăbușit într-un sos dulce, acru și piperat. Un clasic al bucătăriei din Shandong (Lu).
+i: pork intestine, vinegar, sugar, soy sauce, cinnamon | intestin de porc, oțet, zahăr, sos de soia, scorțișoară
+
+## 葱烧海参 | Braised Sea Cucumber with Scallion | Castravete de mare înăbușit cu ceapă verde | SEAFOOD | SD
+alias: 葱烧海参, 海参
+f: SALTY=3 UMAMI=4 RICH=3
+a: MOLLUSCS SOY GLUTEN
+d: SEAFOOD
+en: Soaked sea cucumber braised with fried scallion in a glossy brown sauce. Expensive banquet dish; its texture is soft and gelatinous.
+ro: Castravete de mare înmuiat, înăbușit cu ceapă verde prăjită într-un sos brun lucios. Fel scump de banchet; textura e moale și gelatinoasă.
+i: sea cucumber, scallion, soy sauce, oyster sauce | castravete de mare, ceapă verde, sos de soia, sos de stridii
+
+## 烩面 | Henan Braised Noodles | Tăiței înăbușiți din Henan | NOODLES | HA
+alias: 羊肉烩面, 河南烩面, 牛肉烩面
+f: SALTY=2 UMAMI=4 RICH=3
+a: GLUTEN
+d: LAMB
+en: Wide, stretched noodles in a milky lamb bone soup with kelp, tofu skin and coriander. Zhengzhou's favourite.
+ro: Tăiței lați întinși, într-o supă lăptoasă de oase de miel cu alge, piele de tofu și coriandru. Preferatul din Zhengzhou.
+i: wheat noodles, lamb, lamb broth, kelp, tofu skin, coriander | tăiței de grâu, miel, supă de miel, alge, piele de tofu, coriandru
+a: GLUTEN SOY
+
+## 胡辣汤 | Hulatang (Peppery Soup) | Hulatang (supă piperată) | SOUP | HA
+alias: 胡辣汤, 逍遥镇胡辣汤
+f: SPICY=3 SALTY=3 SOUR=1 PUNGENT=3 UMAMI=2
+a: GLUTEN SOY PEANUTS
+d: BEEF
+en: A thick, black-peppery breakfast soup with gluten, glass noodles, peanuts and a little beef. Henan; vinegar is added at the table.
+ro: O supă groasă și foarte piperată de mic-dejun, cu gluten, tăiței de sticlă, alune și puțină vită. Henan; oțetul se adaugă la masă.
+i: wheat gluten, glass noodles, black pepper, peanuts, beef, wood ear | gluten de grâu, tăiței de sticlă, piper negru, alune, vită, urechea-lemnului
+
+## 杀猪菜 | Pig-Slaughter Stew | Tocana „de la tăiatul porcului” | MEAT | HL
+alias: 杀猪菜, 酸菜白肉, 酸菜炖白肉
+f: SOUR=3 SALTY=2 RICH=4 UMAMI=3
+a: -
+d: PORK OFFAL
+en: Northeastern winter stew of sour fermented cabbage with boiled pork belly and blood sausage.
+ro: Tocană de iarnă din Nord-Est cu varză acră fermentată, piept de porc fiert și cârnat cu sânge.
+i: fermented napa cabbage, pork belly, blood sausage | varză chinezească fermentată, piept de porc, cârnat cu sânge
+
+## 猪肉炖粉条 | Pork Stewed with Glass Noodles | Porc înăbușit cu tăiței de sticlă | MEAT | HL
+alias: 猪肉炖粉条, 小鸡炖蘑菇, 铁锅炖
+f: SALTY=3 UMAMI=3 RICH=4
+a: SOY GLUTEN
+d: PORK
+en: Northeastern stew of pork and thick potato-starch noodles in soy sauce. Big portions; 小鸡炖蘑菇 is the chicken and mushroom version, 铁锅炖 a big iron-pot stew for groups.
+ro: Tocană din Nord-Est cu porc și tăiței groși din amidon de cartof, în sos de soia. Porții mari; 小鸡炖蘑菇 e varianta cu pui și ciuperci, 铁锅炖 o tocană mare în ceaun pentru grupuri.
+i: pork belly, potato starch noodles, soy sauce, star anise | piept de porc, tăiței din amidon de cartof, sos de soia, anason stelat
+
+## 拔丝地瓜 | Candied Sweet Potato | Cartof dulce caramelizat | DESSERT | SD
+alias: 拔丝地瓜, 拔丝香蕉, 拔丝苹果, 拔丝山药
+f: SWEET=5 RICH=3
+a: -
+d: -
+en: Fried sweet potato coated in hot caramel that pulls into long threads when you lift a piece. Dip it in cold water to harden the sugar.
+ro: Cartof dulce prăjit, învelit în caramel fierbinte care se întinde în fire lungi când ridici o bucată. Înmoaie-l în apă rece ca să se întărească zahărul.
+i: sweet potato, sugar, oil | cartof dulce, zahăr, ulei
+
+## 东北大拉皮 | Northeastern Glass Noodle Salad | Salată de tăiței de sticlă din Nord-Est | COLD | LN
+alias: 大拉皮, 拉皮, 东北拉皮
+f: SOUR=2 SALTY=2 PUNGENT=2 UMAMI=2
+a: SESAME SOY GLUTEN
+d: -
+en: Wide sheets of potato-starch noodle with cucumber, carrot and egg, dressed with sesame paste, vinegar and garlic. Cold and refreshing.
+ro: Foi late de tăiței din amidon de cartof cu castravete, morcov și ou, cu sos de pastă de susan, oțet și usturoi. Rece și răcoritor.
+i: potato starch sheets, cucumber, carrot, egg, sesame paste, vinegar, garlic | foi din amidon de cartof, castravete, morcov, ou, pastă de susan, oțet, usturoi
+a: SESAME SOY GLUTEN EGGS
+
+## 溜肉段 | Fried Pork in Brown Sauce | Bucăți de porc prăjite în sos brun | MEAT | LN
+alias: 溜肉段, 熘肉段, 焦熘肉段
+f: SALTY=3 SWEET=2 SOUR=1 RICH=3
+a: SOY GLUTEN
+d: PORK
+en: Battered pork pieces fried crisp and tossed in a glossy savoury-sweet sauce with peppers. Northeastern counterpart of guobaorou.
+ro: Bucăți de porc în aluat prăjite crocant și amestecate într-un sos lucios, sărat-dulce, cu ardei. Ruda din Nord-Est a felului guobaorou.
+i: pork, starch, soy sauce, vinegar, sugar, bell pepper | porc, amidon, sos de soia, oțet, zahăr, ardei gras

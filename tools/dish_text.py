@@ -41,9 +41,9 @@ ALLERGEN_HINTS = [
     (r"\bcelery", "CELERY"),
 ]
 # Words that look like a hint but are not (rice noodles have no wheat, "egg noodles" do...).
-NOT_GLUTEN = re.compile(r"\b(rice noodle|rice vermicelli|glass noodle|sweet-potato starch noodle|mung-bean|"
+NOT_GLUTEN = re.compile(r"\b(rice-flour wrapper|rice noodle|rice vermicelli|glass noodle|sweet-potato starch noodle|mung-bean|"
                         r"rice flour|glutinous rice flour|rice batter|rice sheet|rice-flour|rice cake|potato starch|"
-                        r"tapioca|corn flour|buckwheat|starch noodle|konjac|mung bean|soybean flour|bean flour|sweet potato flour)", re.I)
+                        r"tapioca|corn flour|buckwheat|starch noodle|konjac|mung bean|rice-flour wrapper|rice paper|soybean flour|bean flour|sweet potato flour)", re.I)
 NOT_MILK = re.compile(r"\b(coconut milk|soy milk|coconut cream|peanut butter|sesame butter)", re.I)
 NOT_EGG = re.compile(r"\b(eggplant)", re.I)
 
@@ -52,7 +52,7 @@ DIET_HINTS = [
     (r"\b(beef|brisket|oxtail|ox tongue|veal)", "BEEF"),
     (r"\b(lamb|mutton|goat)", "LAMB"),
     (r"\b(chicken|duck|goose|pigeon|squab|quail)(?! egg)", "POULTRY"),
-    (r"\b(tripe|intestine|kidney|liver|blood|gizzard|offal|tongue|brain|aorta)", "OFFAL"),
+    (r"\b(tripe|intestine|kidney(?! bean)|liver|blood|gizzard|offal|tongue|brain|aorta)", "OFFAL"),
     (r"\b(rice wine|shaoxing|baijiu|beer|liquor|huadiao)", "ALCOHOL"),
 ]
 

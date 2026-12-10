@@ -1,0 +1,222 @@
+# Yunnan, Guizhou, Guangxi, Fujian and Taiwan. Please review allergens.
+
+## 汽锅鸡 | Steam-Pot Chicken | Pui în oală cu abur | SOUP | YN
+alias: 汽锅鸡, 三七汽锅鸡
+f: SALTY=1 UMAMI=4
+a: -
+d: POULTRY
+en: Chicken cooked slowly in a special clay pot with a chimney, so the soup is made only from condensed steam. Very clear and pure; from Jianshui, Yunnan.
+ro: Pui gătit încet într-o oală specială de lut cu horn, așa că supa se face doar din aburul condensat. Foarte limpede și curată; din Jianshui, Yunnan.
+i: chicken, ginger, salt, sometimes notoginseng | pui, ghimbir, sare, uneori notoginseng
+
+## 野生菌 | Wild Mushroom Stir-Fry | Ciuperci sălbatice călite | VEGETABLE | YN
+alias: 炒牛肝菌, 鸡枞, 炒鸡枞, 干巴菌, 见手青, 菌子
+f: UMAMI=5 SALTY=2 SPICY=1
+a: -
+d: -
+en: Seasonal Yunnan wild mushrooms (porcini, termite mushrooms and more) stir-fried with garlic and dried chili. Summer only; some species are toxic if undercooked, so eat them only in restaurants and well done.
+ro: Ciuperci sălbatice de sezon din Yunnan (hribi, ciuperci de termite și altele) călite cu usturoi și ardei iute uscat. Doar vara; unele specii sunt toxice dacă nu sunt gătite bine, așa că mănâncă-le doar la restaurant și bine făcute.
+i: wild mushrooms, garlic, dried chili, green pepper | ciuperci sălbatice, usturoi, ardei iute uscat, ardei verde
+d: PORK
+
+## 宣威火腿 | Xuanwei Ham | Șuncă Xuanwei | MEAT | YN
+alias: 火腿炒饭, 云腿, 云腿月饼
+f: SALTY=4 UMAMI=4 RICH=3
+a: -
+d: PORK
+en: Dry-cured Yunnan ham, sliced and steamed or stir-fried; also used in fried rice and in savoury mooncakes (云腿月饼).
+ro: Șuncă maturată uscat din Yunnan, feliată și gătită la abur sau călită; se folosește și în orezul prăjit și în turtele lunii sărate (云腿月饼).
+i: cured pork leg | pulpă de porc maturată
+
+## 饵块 | Erkuai (Yunnan Rice Cake) | Erkuai (turtă de orez din Yunnan) | RICE | YN
+alias: 炒饵块, 烧饵块, 饵丝, 大救驾
+f: SALTY=2 SWEET=1 UMAMI=2
+a: SOY GLUTEN
+d: PORK
+en: Pounded rice cake, either grilled flat and spread with sauce, sliced and stir-fried, or cut into noodles (饵丝).
+ro: Turtă de orez bătută, fie coaptă pe grătar și unsă cu sos, fie feliată și călită, fie tăiată în tăiței (饵丝).
+i: rice cake, soy sauce, ham or pork, vegetables, chili | turtă de orez, sos de soia, șuncă sau porc, legume, ardei iute
+
+## 傣味 | Dai-Style Dishes | Feluri în stil Dai | MEAT | YN
+alias: 傣味, 香茅草烤鱼, 菠萝饭, 傣族手抓饭, 撒撇
+f: SOUR=3 SPICY=3 PUNGENT=3 SALTY=2
+a: FISH
+d: FISH
+en: Food of the Dai people of Xishuangbanna: lemongrass-grilled fish, pineapple rice, sour and herby salads. Close to Thai and Lao cooking.
+ro: Mâncarea poporului Dai din Xishuangbanna: pește la grătar cu lemongrass, orez în ananas, salate acre cu ierburi. Apropiată de bucătăria thailandeză și laoțiană.
+i: fish, lemongrass, lime, chili, coriander, mint | pește, lemongrass, lime, ardei iute, coriandru, mentă
+
+## 丝娃娃 | Siwawa (Guiyang Wraps) | Siwawa (rulouri din Guiyang) | COLD | GZ
+alias: 丝娃娃, 素春卷
+f: SOUR=3 SPICY=2 SALTY=2
+a: SOY PEANUTS GLUTEN
+d: -
+en: Tiny thin rice-flour wrappers you fill yourself with a dozen shredded raw and pickled vegetables, then spoon in a sour-spicy dip. Guiyang street food.
+ro: Foițe mici de făină de orez pe care le umpli singur cu o duzină de legume crude și murate tăiate fâșii, apoi torni un sos acru-iute. Mâncare de stradă din Guiyang.
+i: rice paper, shredded vegetables, pickled radish, peanuts, sour-spicy dip, soy sauce | foițe de făină de orez, legume tăiate fâșii, ridiche murată, alune, sos acru-iute, sos de soia
+
+## 肠旺面 | Changwang Noodles | Tăiței Changwang | NOODLES | GZ
+alias: 肠旺面, 羊肉粉, 花溪牛肉粉
+f: SPICY=3 SALTY=2 RICH=4 UMAMI=3
+a: GLUTEN EGGS
+d: PORK OFFAL
+en: Egg noodles in red chili oil broth with pork intestines, blood tofu and crispy pork. Guiyang breakfast.
+ro: Tăiței cu ou în supă cu ulei iute roșu, cu intestine de porc, tofu din sânge și porc crocant. Mic-dejun în Guiyang.
+i: egg noodles, pork intestines, pork blood, crispy pork, chili oil | tăiței cu ou, intestine de porc, sânge de porc, porc crocant, ulei iute
+
+## 老友粉 | Laoyou Noodles | Tăiței Laoyou | NOODLES | GX
+alias: 老友粉, 老友面, 生榨米粉
+f: SOUR=3 SPICY=3 SALTY=2 UMAMI=3 FERMENTED=2
+a: SOY FISH
+d: PORK
+en: Rice noodles in a sour-spicy broth of pickled bamboo shoots, fermented black beans and chili with pork. Nanning's favourite, said to cure colds.
+ro: Tăiței de orez într-o supă acră și iute din muguri de bambus murați, fasole neagră fermentată și ardei iute, cu porc. Preferatul din Nanning, despre care se spune că vindecă răceala.
+i: rice noodles, pork, pickled bamboo shoots, fermented black beans, chili, garlic | tăiței de orez, porc, muguri de bambus murați, fasole neagră fermentată, ardei iute, usturoi
+
+## 沙县小吃 | Shaxian Snacks | Gustări Shaxian | DUMPLINGS | FJ
+alias: 拌面扁肉, 沙县拌面, 扁肉, 炖罐, 沙县
+f: SALTY=2 UMAMI=3 RICH=2
+a: GLUTEN PEANUTS SOY
+d: PORK
+en: China's most common cheap chain: peanut-sauce noodles (拌面), tiny pork wontons (扁肉) and small steamed soups in jars (炖罐).
+ro: Cel mai răspândit lanț ieftin din China: tăiței cu sos de arahide (拌面), wonton mici cu porc (扁肉) și supe mici la abur în borcane (炖罐).
+i: wheat noodles, peanut sauce, pork wontons, soy sauce | tăiței de grâu, sos de arahide, wonton cu porc, sos de soia
+
+## 土笋冻 | Sea Worm Jelly | Aspic de viermi de mare | COLD | FJ
+alias: 土笋冻
+f: SALTY=2 SOUR=1 UMAMI=3
+a: -
+d: SEAFOOD
+en: Small sea worms cooked until their natural gelatin sets, served cold in little jellies with vinegar, garlic and mustard. A Xiamen speciality, not for everyone.
+ro: Viermi mici de mare gătiți până gelatina lor naturală se închegă, serviți reci în mici aspicuri cu oțet, usturoi și muștar. O specialitate din Xiamen, nu pentru oricine.
+i: sea worms, vinegar, garlic, mustard | viermi de mare, oțet, usturoi, muștar
+a: MUSTARD
+
+## 海蛎煎 | Oyster Omelette | Omletă cu stridii | SEAFOOD | FJ
+alias: 蚵仔煎, 海蛎煎, 蚝烙, 蚵仔
+f: SALTY=2 SWEET=2 UMAMI=3 RICH=3
+a: MOLLUSCS EGGS
+d: SEAFOOD
+en: Small oysters fried with egg and a sticky sweet-potato starch batter, topped with a sweet red sauce in Taiwan. Night-market classic in Fujian, Taiwan and Chaoshan.
+ro: Stridii mici prăjite cu ou și un aluat lipicios din amidon de cartof dulce, cu un sos roșu dulce deasupra în Taiwan. Clasic de piață de noapte în Fujian, Taiwan și Chaoshan.
+i: small oysters, eggs, sweet potato starch, greens, sweet chili sauce | stridii mici, ouă, amidon de cartof dulce, verdețuri, sos dulce de ardei
+v: TW | 蚵仔煎 | Taiwanese night-market | Piață de noapte din Taiwan | Gooier batter with a sweet pink sauce. | Aluat mai lipicios, cu sos roz dulce. | SWEET=3 SALTY=2 UMAMI=3 RICH=3
+v: GD | 蚝烙 | Chaoshan oyster cake | Turtă de stridii Chaoshan | Crisper, fried in lard, eaten with fish sauce. | Mai crocantă, prăjită în untură, mâncată cu sos de pește. | SALTY=3 UMAMI=4 RICH=4 | MOLLUSCS EGGS FISH | SEAFOOD PORK
+
+## 卤肉饭 | Lu Rou Fan (Braised Pork Rice) | Lu Rou Fan (orez cu porc înăbușit) | RICE | TW
+alias: 滷肉饭, 卤肉饭, 肉燥饭, 爌肉饭, 焢肉饭
+f: SALTY=3 SWEET=2 UMAMI=3 RICH=4
+a: SOY GLUTEN
+d: PORK
+en: Rice topped with finely chopped pork belly braised in soy sauce and fried shallots. Taiwan's everyday comfort food; 焢肉饭 uses a whole slab of belly.
+ro: Orez cu piept de porc tocat mărunt, înăbușit în sos de soia, și șalotă prăjită. Mâncarea zilnică de suflet din Taiwan; 焢肉饭 folosește o felie întreagă de piept.
+i: rice, pork belly, soy sauce, fried shallots, five-spice | orez, piept de porc, sos de soia, șalotă prăjită, cinci condimente
+
+## 牛肉面 | Taiwanese Beef Noodle Soup | Supă taiwaneză de vită cu tăiței | NOODLES | TW
+alias: 红烧牛肉面, 清炖牛肉面, 台湾牛肉面, 半筋半肉面
+f: SALTY=3 SPICY=1 UMAMI=4 RICH=3
+a: GLUTEN SOY
+d: BEEF
+en: Thick wheat noodles in a dark, aromatic braised beef broth with beef shank and tendon (半筋半肉 = half tendon, half meat). Different from Lanzhou beef noodles.
+ro: Tăiței groși de grâu într-o supă închisă și aromată de vită înăbușită, cu rasol și tendoane (半筋半肉 = jumătate tendon, jumătate carne). Diferită de tăițeii de vită din Lanzhou.
+i: wheat noodles, beef shank, beef tendon, chili bean paste, soy sauce, star anise | tăiței de grâu, rasol de vită, tendon de vită, pastă iute de fasole, sos de soia, anason stelat
+
+## 大肠包小肠 | Sausage in Sticky-Rice Sausage | Cârnat în cârnat de orez | SNACK | TW
+alias: 大肠包小肠, 台湾香肠
+f: SWEET=2 SALTY=2 RICH=3 PUNGENT=1
+a: -
+d: PORK
+en: A grilled sweet Taiwanese pork sausage tucked inside a grilled sticky-rice sausage like a hot dog, with garlic and pickles.
+ro: Un cârnat taiwanez dulce de porc la grătar, pus într-un cârnat de orez lipicios la grătar ca un hot dog, cu usturoi și murături.
+i: pork sausage, glutinous rice sausage, garlic, pickled cucumber | cârnat de porc, cârnat de orez glutinos, usturoi, castraveți murați
+
+## 盐酥鸡 | Taiwanese Popcorn Chicken | Pui popcorn taiwanez | SNACK | TW
+alias: 盐酥鸡, 鸡排, 炸鸡排
+f: SALTY=3 SPICY=1 RICH=4 PUNGENT=2
+a: GLUTEN SOY
+d: POULTRY
+en: Bite-size chicken fried crisp with basil and dusted with pepper salt; 鸡排 is a whole fried chicken cutlet the size of your face.
+ro: Bucăți mici de pui prăjite crocant cu busuioc și presărate cu sare cu piper; 鸡排 e un șnițel întreg de pui cât fața ta.
+i: chicken, sweet potato starch, Thai basil, garlic, pepper salt, soy sauce | pui, amidon de cartof dulce, busuioc thailandez, usturoi, sare cu piper, sos de soia
+
+## 刈包 | Gua Bao (Pork Belly Bun) | Gua Bao (chiflă cu piept de porc) | BREAD | TW
+alias: 割包, 刈包, 虎咬猪
+f: SWEET=2 SALTY=2 RICH=4
+a: GLUTEN PEANUTS SOY
+d: PORK
+en: A folded steamed bun filled with braised pork belly, pickled mustard greens, coriander and crushed sweet peanuts.
+ro: O chiflă la abur pliată, umplută cu piept de porc înăbușit, muștar murat, coriandru și alune dulci pisate.
+i: steamed wheat bun, pork belly, pickled mustard greens, peanut powder, coriander | chiflă de grâu la abur, piept de porc, muștar murat, pudră de alune, coriandru
+
+## 珍珠奶茶 | Bubble Tea | Bubble tea (ceai cu lapte și perle) | DRINK | TW
+alias: 波霸奶茶, 珍奶, 珍珠奶绿, 黑糖珍珠鲜奶
+f: SWEET=4 RICH=2
+a: MILK
+d: -
+en: Sweet milk tea with chewy tapioca pearls. You usually choose sugar (全糖/半糖/微糖/无糖) and ice (正常冰/少冰/去冰) levels.
+ro: Ceai cu lapte dulce și perle elastice de tapioca. De obicei alegi nivelul de zahăr (全糖/半糖/微糖/无糖) și de gheață (正常冰/少冰/去冰).
+i: black tea, milk or creamer, tapioca pearls, sugar | ceai negru, lapte sau frișcă vegetală, perle de tapioca, zahăr
+
+## 芒果冰 | Mango Shaved Ice | Gheață rasă cu mango | DESSERT | TW
+alias: 芒果冰, 雪花冰, 刨冰, 绵绵冰
+f: SWEET=4
+a: MILK
+d: -
+en: A mountain of fine shaved (or milk "snow") ice covered with fresh mango, condensed milk and often mango ice cream.
+ro: Un munte de gheață rasă fin (sau „zăpadă” de lapte) acoperit cu mango proaspăt, lapte condensat și adesea înghețată de mango.
+i: shaved ice, mango, condensed milk | gheață rasă, mango, lapte condensat
+
+## 担仔面 | Danzai Noodles | Tăiței Danzai | NOODLES | TW
+alias: 擔仔麵, 度小月
+f: SALTY=2 UMAMI=4 SWEET=1
+a: GLUTEN CRUSTACEANS SOY
+d: PORK SEAFOOD
+en: A small bowl of noodles in shrimp broth topped with minced pork, a shrimp and garlic. From Tainan, originally a fishermen's off-season snack.
+ro: Un bol mic de tăiței în supă de creveți, cu porc tocat, un crevete și usturoi deasupra. Din Tainan, la origine o gustare a pescarilor în extrasezon.
+i: wheat noodles, shrimp broth, minced pork, shrimp, garlic | tăiței de grâu, supă de creveți, porc tocat, crevete, usturoi
+
+## 蚵仔面线 | Oyster Vermicelli | Fidea fină cu stridii | NOODLES | TW
+alias: 大肠面线, 蚵仔面线, 面线
+f: SALTY=2 SOUR=1 UMAMI=4
+a: GLUTEN MOLLUSCS FISH
+d: SEAFOOD PORK OFFAL
+en: Thin wheat vermicelli in a thick, bonito-flavoured broth with oysters or pork intestine, topped with garlic, vinegar and coriander.
+ro: Fidea fină de grâu într-o supă groasă cu gust de bonito, cu stridii sau intestin de porc, cu usturoi, oțet și coriandru.
+i: wheat vermicelli, oysters, pork intestine, bonito broth, garlic, coriander | fidea de grâu, stridii, intestin de porc, supă de bonito, usturoi, coriandru
+
+## 三杯鸡 | Three-Cup Chicken | Pui „trei căni” | POULTRY | TW
+alias: 三杯鸡, 三杯中卷, 三杯杏鲍菇
+f: SALTY=3 SWEET=2 RICH=3 PUNGENT=2
+a: SOY GLUTEN SESAME
+d: POULTRY ALCOHOL
+en: Chicken braised in equal parts sesame oil, rice wine and soy sauce with garlic and Thai basil, served sizzling in a clay pot.
+ro: Pui înăbușit în părți egale de ulei de susan, vin de orez și sos de soia, cu usturoi și busuioc thailandez, servit sfârâind în oală de lut.
+i: chicken, sesame oil, rice wine, soy sauce, garlic, Thai basil | pui, ulei de susan, vin de orez, sos de soia, usturoi, busuioc thailandez
+v: JX | 三杯鸡 | Jiangxi original | Originalul din Jiangxi | Said to come from Jiangxi; without basil and less sweet. | Se spune că vine din Jiangxi; fără busuioc și mai puțin dulce. | SALTY=3 SWEET=1 RICH=3 | SOY GLUTEN SESAME | POULTRY ALCOHOL
+
+## 菜脯蛋 | Dried Radish Omelette | Omletă cu ridiche uscată | VEGETABLE | TW
+alias: 菜脯蛋, 菜脯煎蛋
+f: SALTY=3 RICH=2
+a: EGGS
+d: -
+en: A thick omelette with chopped salted dried radish, crisp at the edges. Taiwanese home cooking.
+ro: O omletă groasă cu ridiche uscată sărată tocată, crocantă pe margini. Mâncare de casă taiwaneză.
+i: eggs, dried salted radish, scallion | ouă, ridiche uscată sărată, ceapă verde
+
+## 地瓜球 | Sweet Potato Balls | Bile de cartof dulce | SNACK | TW
+alias: 地瓜球, QQ蛋
+f: SWEET=3 RICH=2
+a: -
+d: -
+en: Hollow, chewy fried balls of sweet potato and tapioca dough. Night-market snack.
+ro: Bile goale și elastice, prăjite, din aluat de cartof dulce și tapioca. Gustare de piață de noapte.
+i: sweet potato, tapioca starch, sugar | cartof dulce, amidon de tapioca, zahăr
+
+## 凤梨酥 | Pineapple Cake | Prăjitură cu ananas | DESSERT | TW
+alias: 凤梨酥, 土凤梨酥
+f: SWEET=4 RICH=3
+a: GLUTEN EGGS MILK
+d: -
+en: A small square buttery shortbread filled with pineapple jam; Taiwan's typical souvenir.
+ro: O prăjitură pătrată mică din aluat fraged cu unt, umplută cu gem de ananas; suvenirul tipic din Taiwan.
+i: wheat flour, butter, eggs, pineapple jam | făină de grâu, unt, ouă, gem de ananas
